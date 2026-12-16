@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:17:53.255Z",
+  "checked_at": "2026-12-16T18:20:35.677Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -59,13 +59,13 @@
       "id": "starlight-news",
       "name": "少女歌剧新闻",
       "url": "https://revuestarlight.com/news/",
-      "state": "empty",
-      "last_attempt_at": "2026-12-16T18:04:24.463Z",
-      "last_success_at": "2026-12-16T18:04:24.463Z",
-      "pages": 0,
-      "discovered": 0,
+      "state": "success",
+      "last_attempt_at": "2026-12-16T18:20:35.677Z",
+      "last_success_at": "2026-12-16T18:20:35.677Z",
+      "pages": 12,
+      "discovered": 12,
       "deferred": 0,
-      "retained": 11,
+      "retained": 3,
       "issues": []
     },
     {
@@ -240,8 +240,6 @@
     }
   ],
   "unread_announcement_ids": [
-    "500a1119098c7b7fcd3ef8c8",
-    "c09a0d4615311cd599a17596",
     "6c22247413ff4d8c2c212b09",
     "d507a8397d5b899272b84600",
     "6e2351cd044a8967f55cafaf",
@@ -316,22 +314,16 @@
     "d7aa807ac7272d64679c41dc",
     "ff8ed48f453e5c6d3cb7c48d",
     "5a2f9a7aa3c0c12371c1d981",
-    "68cdd470d3fcbc4d743d32c5",
     "08d360d60e091c36f6276bc4",
-    "27126eacd27fd1d0884913c0",
     "352f82cb3f7861f691e4659c",
     "3e4377f79d9b13a6cabd2406",
     "460293924341f571b3abae18",
-    "52bd179ab4c4166f1fa89f5f",
     "63e9f9ae966e1ff95609391c",
     "6742ea1e9447868ab462ab22",
-    "9b8ea6b59ec88f7868880520",
     "a1f3cfebfcf4fac0832daee9",
     "b0b1dd28461a3857a1fb917a",
     "b2f9cf322c26af286926d3b7",
     "b4ecb38087da7c5d83354e73",
-    "d619118620b989d8d6da2979",
-    "de78d60fbbe4f9ed2b568e39",
     "3343638c4bc492da6585902d",
     "056bc7026c1178cd372bd3f4",
     "750b3c12f1bb5fec5dbbb9f2",

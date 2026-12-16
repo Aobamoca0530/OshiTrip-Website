@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "revision": "cc58efcff67f336c97ab3816c027c0b4db9905b6898974d2636528ff3b0b9430",
-  "publishedAt": "2026-12-16T18:19:45.979Z",
+  "revision": "085cb771051d5b16894e2fc5e3acc0e59ea7e8db6751480a898f561e63bd6b5f",
+  "publishedAt": "2026-12-16T18:23:14.781Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -13500,8 +13500,8 @@
             "2027年1月18日16:45至18:15预定现场手售；仅限同日连映会持票者，入场 Rebellion 时每人发1张购票整理券并按号优先购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T14:36:50.572Z",
-          "updated_at": "2026-12-16T14:36:50.572Z",
+          "verified_at": "2026-12-16T18:20:35.677Z",
+          "updated_at": "2026-12-16T18:20:35.677Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13536,7 +13536,7 @@
               "id": "auto-c09a0d4615311cd5-source",
               "url": "https://revuestarlight.com/news/11347/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T14:36:50.572Z"
+              "checked_at": "2026-12-16T18:20:35.677Z"
             }
           ]
         },
@@ -16744,6 +16744,108 @@
               "url": "https://bang-dream.com/events/yumemita_yunos_party_lv3/",
               "label": "官方正文 · 机器辅助整理",
               "checked_at": "2026-12-16T18:07:30.422Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-390bf3255a665580",
+          "slug": "official-390bf3255a665580",
+          "title_ja": "オーケストラライブ“Starry Tales” ステージプラン確定に伴う解放席 チケット販売のお知らせ",
+          "title_zh": "管弦乐Live「Starry Tales」舞台方案确定后解放席抽选售票",
+          "category": "音乐和声优活动",
+          "summary": "Starlight九九组管弦乐Live「Starry Tales」将于2027年1月23日在东京SGC HALL ARIAKE举行午、晚两场。因舞台方案确定而新增的解放席将进行抽选售票，报名期为2026年11月28日20:00至12月14日23:59。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-390bf3255a665580-rule-0",
+              "kind": "参加",
+              "title": "场次与时长",
+              "text_zh": "2027年1月23日午场12:30开场、13:30开演，晚场17:30开场、18:30开演；每场演出时长预计约2小时20分钟。",
+              "evidence_ja": "2027年1月23日（土）\n【昼公演】12:30開場 13:30開演\n【夜公演】17:30開場 18:30開演\n＊公演時間は各公演2時間20分程度を予定しております。",
+              "source_url": "https://revuestarlight.com/news/11338/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-390bf3255a665580-rule-1",
+              "kind": "参加",
+              "title": "抽选结果与付款",
+              "text_zh": "抽选结果于2026年12月17日19:00后公布，付款手续期为2026年12月17日19:00至12月20日23:59；报名人数过多时进行抽选。",
+              "evidence_ja": "抽選結果発表： 2026/12/17(木) 19:00以降\n支払手続期間： 2026/12/17(木) 19:00 ～ 2026/12/20(日) 23:59\n※申込多数の場合は抽選となります",
+              "source_url": "https://revuestarlight.com/news/11338/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-390bf3255a665580-rule-2",
+              "kind": "参加",
+              "title": "限购与发券",
+              "text_zh": "每人每场限购任一票种最多2张；本轮仅通过Pony Canyon电子票App「ポニキャン」发券，报名需安装该免费App。",
+              "evidence_ja": "枚数制限： お一人様 各公演 どちらか1券種 2枚まで\n発券方法： アプリ（電子チケット）\n・本受付の発券はポニーキャニオンの電子チケットアプリ「ポニキャン」のみとなります。\n・お申し込みには「ポニキャン」アプリ（無料）のインストールが必要です。",
+              "source_url": "https://revuestarlight.com/news/11338/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-390bf3255a665580-rule-3",
+              "kind": "参加",
+              "title": "票价与附带周边",
+              "text_zh": "附周边票15,500日元（含税），一般席11,000日元（含税）。非卖品周边包括带九九组复制留言的管弦乐总谱，以及限定生写真9种套装，内容与图案因场次而异。",
+              "evidence_ja": "・グッズ付きチケット：15,500円（税込）\n・一般席：11,000円（税込）\n【グッズ内容】 ※非売品\n・スタァライト九九組 複製コメント入り オーケストラスコア（楽譜） ※内容は公演ごとに異なります。\n・スタァライト九九組 限定ブロマイド9種セット（キャストソロカット使用） ※絵柄は公演ごとに異なります。",
+              "source_url": "https://revuestarlight.com/news/11338/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "本轮为舞台方案确定后解放席的抽选售票；报名需安装「ポニキャン」App，发券也仅通过该App。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T18:20:35.677Z",
+          "updated_at": "2026-12-16T18:20:35.677Z",
+          "franchise_ids": [
+            "starlight"
+          ],
+          "venues": [
+            {
+              "id": "auto-390bf3255a665580-venue-0921821fdf",
+              "city": "东京",
+              "name": "SGC HALL ARIAKE",
+              "address": null,
+              "start_date": "2027-01-23",
+              "end_date": "2027-01-23",
+              "rounds": [
+                {
+                  "id": "auto-390bf3255a665580-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2026-11-28T20:00:00+09:00",
+                  "closes_at": "2026-12-14T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://revuestarlight.com/news/11338/",
+                  "note": "本轮为舞台方案确定后解放席的抽选售票；报名需安装「ポニキャン」App，发券也仅通过该App。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-390bf3255a665580-source",
+              "url": "https://revuestarlight.com/news/11338/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T18:20:35.677Z"
             }
           ]
         }
