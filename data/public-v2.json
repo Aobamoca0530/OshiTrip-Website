@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "1f6846f01ea812c39474acc6801d4b9b3b2e61e3c946c65607cc0e63ff3bc6b0",
-  "publishedAt": "2026-12-16T18:40:12.726Z",
+  "revision": "0dd9f8e8fb7a4bd24d960815eb25f33bacf12d6e5527cd3a6129d051900b6b25",
+  "publishedAt": "2026-12-16T18:43:06.324Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -13500,8 +13500,8 @@
             "2027年1月18日16:45至18:15预定现场手售；仅限同日连映会持票者，入场 Rebellion 时每人发1张购票整理券并按号优先购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:41:04.775Z",
+          "updated_at": "2026-12-16T18:41:04.775Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13536,7 +13536,7 @@
               "id": "auto-c09a0d4615311cd5-source",
               "url": "https://revuestarlight.com/news/11347/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:41:04.775Z"
             }
           ]
         },
@@ -16809,8 +16809,8 @@
             "本轮为舞台方案确定后解放席的抽选售票；报名需安装「ポニキャン」App，发券也仅通过该App。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:41:04.775Z",
+          "updated_at": "2026-12-16T18:41:04.775Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -16845,7 +16845,7 @@
               "id": "auto-390bf3255a665580-source",
               "url": "https://revuestarlight.com/news/11338/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:41:04.775Z"
             }
           ]
         }
@@ -23427,7 +23427,7 @@
         "source_url": "https://revuestarlight.com/news/11338/",
         "title": "オーケストラライブ“Starry Tales” ステージプラン確定に伴う解放席 チケット販売のお知らせ",
         "first_seen_at": "2026-12-16T18:20:35.677Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-12-16T18:20:35.677Z",
         "content_hash": "ae8c4dbffafa91e6e375c491eedadccc2cad1cf3ccce41521f95f0194d1f3e31",
         "related_event_ids": [
@@ -24084,7 +24084,7 @@
         "source_url": "https://revuestarlight.com/news/11352/",
         "title": "「少女☆歌劇 レヴュースタァライト -The MUSICAL-」の公演日程と劇場が決定！",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "3efbc5d6b928069de818649ab2f1c21051180afc8cb89ec1504dc7719abb31c5",
         "related_event_ids": [],
@@ -24124,7 +24124,7 @@
         "source_url": "https://revuestarlight.com/news/11347/",
         "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "3ff08ac72f734864f83e6f0aea819afe33cd31fc9881dc973dac18d0872e4409",
         "related_event_ids": [
@@ -28141,7 +28141,7 @@
         "source_url": "https://revuestarlight.com/news/11073/",
         "title": "「少女☆歌劇 レヴュースタァライト -The MUSICAL-」新作舞台上演決定！",
         "first_seen_at": "2026-10-27T22:29:18.836Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:29:18.836Z",
         "content_hash": "e6944a60361d9068511622d58575ccc2ee09d261434b6bc4610e355f10578208",
         "related_event_ids": [],
@@ -28153,7 +28153,7 @@
         "source_url": "https://revuestarlight.com/news/11036/",
         "title": "舞台「遙かなるエルドラド」公演に関するお知らせ",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "15d9a96085ffc5649f84cfd237cdf486d1209b4fe746987805afb2e488adae15",
         "related_event_ids": [],
@@ -28176,7 +28176,7 @@
         "source_url": "https://revuestarlight.com/news/11223/",
         "title": "「少女☆歌劇 レヴュースタァライト」9周年記念！アニメイト池袋本店衣裳展・衣裳展開催記念フェアの開催決定！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "4acdf4381385cf1b3978884446dceb6d912929812a0f4afb9275ac90a5563d60",
         "related_event_ids": [],
@@ -28188,7 +28188,7 @@
         "source_url": "https://revuestarlight.com/news/10889/",
         "title": "舞台「遙かなるエルドラド」メインビジュアル＆キャスト全身ビジュアル公開！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "f44b875474267d22af8985292f488897d0253b5d253cc63300fa86d8e4932a42",
         "related_event_ids": [],
@@ -28271,7 +28271,7 @@
         "source_url": "https://revuestarlight.com/news/11142/",
         "title": "劇場版スタァライト リバイバル上映決定！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "2e6700e2d40f3e8254cdca62cff959405c6bc0de73f10f84a553400b92956986",
         "related_event_ids": [],
@@ -28352,7 +28352,7 @@
         "source_url": "https://revuestarlight.com/news/11055/",
         "title": "劇場版 スタァライト 舞台挨拶付き上映＆来場者特典情報公開！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "008399a80fbffaa5b35377dae544fb6cc51e223ae345203b5e952a749f976b5d",
         "related_event_ids": [],
@@ -28370,7 +28370,7 @@
         "source_url": "https://revuestarlight.com/news/10970/",
         "title": "舞台「遙かなるエルドラド」 見切れ席販売決定！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "0b62dfeda40c0c01910817a7d2b1e77a0aafa81443280717c5ec71e4b0c8eadc",
         "related_event_ids": [],
@@ -28567,7 +28567,7 @@
         "source_url": "https://revuestarlight.com/news/11070/",
         "title": "スタァライト九九組 オーケストラライブ開催決定！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "790a40f6a741824a0d91c07c95d9cef8c563c79b83742feb39aed2853455e492",
         "related_event_ids": [],
@@ -28579,7 +28579,7 @@
         "source_url": "https://revuestarlight.com/news/11122/",
         "title": "スペシャルライブ \"Starry Horizon\" Blu-ray発売記念！パネル展・抽選会の開催決定！",
         "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:41:04.775Z",
         "changed_at": "2026-10-27T22:24:46.418Z",
         "content_hash": "bf48f21719173b1ad7859a95f105884a2d3e50b13353df0362f9e8b248d1434c",
         "related_event_ids": [],
