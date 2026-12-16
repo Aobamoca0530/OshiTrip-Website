@@ -23,8 +23,10 @@ export function createProjectMatcher(input) {
   }) }));
   return title => patterns.filter(project => project.patterns.some(pattern => pattern.test(normalize(title)))).map(project => project.id);
 }
-export function relevantAnnouncement(sourceId, title, projectFilter) {
-  if (sourceId === 'gakuen-idolmaster-portal' && !/学園アイドルマスター|学マス|初星学園|Gakuen\s*Idolmaster/i.test(title)) return false;
+export function relevantAnnouncement(sourceId, title, projectFilter, body = '') {
+  // The portal mixes idolmaster brands; some gakuen headlines omit the brand
+  // name (e.g. a goods/popup headline), so the body may establish the brand.
+  if (sourceId === 'gakuen-idolmaster-portal' && !/学園アイドルマスター|学マス|初星学園|Gakuen\s*Idolmaster/i.test(`${title}\n${body}`)) return false;
   if (!projectFilter(sourceId, title)) return false;
   return sourceId !== 'bang-dream-news' || /展示|POP.?UP|ポップアップ|コラボ|カフェ|グッズ|物販|会場|フェア|出展|開催|公演|抽選|先行|チケット|ライブ.*決定/i.test(title) && !/Pre-add|Pre-save|プレイリスト|放送|デジタルリリース/i.test(title);
 }

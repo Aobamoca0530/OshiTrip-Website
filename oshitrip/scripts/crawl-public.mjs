@@ -23,7 +23,7 @@ const configured = JSON.parse(await fs.readFile('scripts/crawler/sources.json', 
 const projects = JSON.parse(await fs.readFile('scripts/crawler/project-keywords.json', 'utf8'));
 const projectFilter = createProjectFilter(projects);
 const matchProjects = createProjectMatcher(projects);
-const relevant = (sourceId, title) => relevantAnnouncement(sourceId, title, projectFilter);
+const relevant = (sourceId, title, body) => relevantAnnouncement(sourceId, title, projectFilter, body);
 const pruneOnly = process.argv.includes('--prune-only');
 const replay = process.argv.includes('--replay');
 const continuing = process.argv.includes('--continue-updates');
@@ -60,7 +60,7 @@ const stoppedOrigins = new Map(Object.entries(planner?.blockedOrigins || {}));
 const continuationSources = planner?.summary().continuation_source_ids || [];
 if (continuing) report.sources = lastReport.sources.map(s => ({ ...s, checked_at: s.checked_at || lastReport.checked_at }));
 for (const { observation: o } of observations) observedUrls.add(o.source_url);
-observations = observations.filter(({ source, observation: o }) => relevant(source.id, o.title) && classifyAnnouncement(source, o));
+observations = observations.filter(({ source, observation: o }) => relevant(source.id, o.title, o.body_text) && classifyAnnouncement(source, o));
 for (const source of pruneOnly || replay ? [] : sources.filter(s => !continuing || continuationSources.includes(s.id))) {
   const result = stoppedOrigins.has(source.origin)
     ? { observations: [], status: 'blocked', errors: [`HTTP ${stoppedOrigins.get(source.origin)}：同站点已停止本轮访问`], deferred_urls: source.urls, discovered: source.urls.length, transport: source.transport || 'http' }
@@ -82,8 +82,8 @@ for (const source of pruneOnly || replay ? [] : sources.filter(s => !continuing 
   for (const o of incoming) observedUrls.add(o.source_url);
   if (result.robots_rules) policies.set(source.id, result.robots_rules);
   if (continuing) report.sources = report.sources.filter(s => s.id !== source.id);
-  report.sources.push({ id: source.id, transport: result.transport, browser_mode: result.browser_mode, status: result.status, robots: result.robots_status || 'not-checked', pages: result.observations.length, index_pages: result.index_pages || 0, scope: planner ? 'updates' : 'full', continuation: continuing, discovered: result.discovered, deferred_urls: result.deferred_urls || [], excluded: result.observations.filter(o => !relevant(source.id, o.title)).length, errors: result.errors, access_diagnostics: result.access_diagnostics || [] });
-  for (const observation of incoming) if (relevant(source.id, observation.title) && classifyAnnouncement(source, observation)) observations.push({ source, observation, observed_at: stamp });
+  report.sources.push({ id: source.id, transport: result.transport, browser_mode: result.browser_mode, status: result.status, robots: result.robots_status || 'not-checked', pages: result.observations.length, index_pages: result.index_pages || 0, scope: planner ? 'updates' : 'full', continuation: continuing, discovered: result.discovered, deferred_urls: result.deferred_urls || [], excluded: result.observations.filter(o => !relevant(source.id, o.title, o.body_text)).length, errors: result.errors, access_diagnostics: result.access_diagnostics || [] });
+  for (const observation of incoming) if (relevant(source.id, observation.title, observation.body_text) && classifyAnnouncement(source, observation)) observations.push({ source, observation, observed_at: stamp });
 }
 observations = deduplicateSeriesNews(observations, existing);
 if (planner) {

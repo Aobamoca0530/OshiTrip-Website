@@ -36,6 +36,14 @@ describe("public crawler project whitelist", () => {
     expect(result.observations).toHaveLength(1);
     expect(fetched).not.toContain("https://bang-dream.com/news/1/");
   });
+  it("accepts a gakuen portal headline without the brand when the body establishes it", () => {
+    // Gearbeat Concerto headline names only the goods/popup; the body names
+    // the gakuen popup store. Other idolmaster brands stay excluded.
+    expect(relevantAnnouncement("gakuen-idolmaster-portal", "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！", filter,
+      "「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～")).toBe(true);
+    expect(relevantAnnouncement("gakuen-idolmaster-portal", "新作グッズ発売決定！", filter,
+      "シンデレラガールズのポップアップストア")).toBe(false);
+  });
   it("still rejects unrelated article titles even if a directory label matched", () => {
     expect(relevantAnnouncement("sweets-paradise", "STPR 新店舗", filter)).toBe(false);
   });
