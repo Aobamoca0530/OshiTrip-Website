@@ -5511,7 +5511,7 @@
     "release_on": null,
     "summary": "初回生产分附申込券；每个序列号可申请DAY1及DAY2，每次最多4张。该轮已经结束，当前一般先着不使用这张附券。",
     "status": "published",
-    "updated_at": "2026-10-29T13:33:33.947Z",
+    "updated_at": "2026-12-16T18:15:11.765983Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -5554,7 +5554,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/mygo_9th_hyogo/",
-        "checked_on": "2026-10-29"
+        "checked_on": "2026-12-16"
       }
     ]
   },
@@ -5569,7 +5569,7 @@
     "release_on": null,
     "summary": "初回生产分附申込券；每序列号可申请DAY1及DAY2，每次最多2张。演出和附券受理均已结束。",
     "status": "published",
-    "updated_at": "2026-10-29T13:33:33.947Z",
+    "updated_at": "2026-12-16T18:15:11.765983Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -5612,7 +5612,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/avemujica_7th/",
-        "checked_on": "2026-10-29"
+        "checked_on": "2026-12-16"
       }
     ]
   },
@@ -5800,7 +5800,7 @@
     "release_on": null,
     "summary": "第16张单曲初回生产分封入2027巡演最速先行抽选申请券；本演出页未写商品发售日。",
     "status": "published",
-    "updated_at": "2026-11-03T20:03:58.463Z",
+    "updated_at": "2026-12-16T18:15:11.765983Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -5938,7 +5938,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/ras-tour2027/",
-        "checked_on": "2026-11-03"
+        "checked_on": "2026-12-16"
       }
     ]
   },
@@ -5953,7 +5953,7 @@
     "release_on": null,
     "summary": "初回生产分附Roselia十周年巡演最速先行申请券，同一序列号可报名两个不同公演。东京11月30日截止，其余三站12月7日截止。",
     "status": "published",
-    "updated_at": "2026-11-07T14:08:21.161Z",
+    "updated_at": "2026-12-16T18:15:24.831732Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -5990,7 +5990,7 @@
       },
       {
         "id": "ticket-roselia-10th-lehre-der-rose-1",
-        "title": "Roselia十周年巡演 · 名古屋场最速先行",
+        "title": "Roselia十周年巡演 · 爱知场最速先行",
         "edition_ids": [
           "enclosed-ticket"
         ],
@@ -6067,7 +6067,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/roselia-10th-anniversary-live-tour/",
-        "checked_on": "2026-11-07"
+        "checked_on": "2026-12-16"
       }
     ]
   },
@@ -6137,9 +6137,9 @@
       "mygo"
     ],
     "release_on": null,
-    "summary": "MyGO!!!!!第9张单曲《世点彩》初回生产份附10周年Live最速先行抽选申请券；正文未公布发行日、价格或具体SKU。",
+    "summary": "MyGO!!!!!第9张单曲《世点彩》初回生产分附MyGO!!!!! 10th LIVE最速先行抽选申请券；正文未公布该商品的发行日、价格或具体SKU。",
     "status": "published",
-    "updated_at": "2026-11-16T03:03:02.119Z",
+    "updated_at": "2026-12-16T18:15:24.831732Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -6182,7 +6182,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/mygo_10th/",
-        "checked_on": "2026-11-16"
+        "checked_on": "2026-12-16"
       }
     ]
   },
