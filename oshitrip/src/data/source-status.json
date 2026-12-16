@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-16T18:41:04.775Z",
+  "checked_at": "2026-12-16T18:48:23.454Z",
   "sources": [
     {
       "id": "bang-dream-live",
       "name": "BanG Dream! Live / Event",
       "url": "https://bang-dream.com/events/",
-      "state": "success",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T18:43:58.738Z",
       "last_success_at": "2026-12-16T18:32:23.199Z",
-      "pages": 39,
-      "discovered": 39,
-      "deferred": 0,
-      "retained": 5,
+      "pages": 40,
+      "discovered": 41,
+      "deferred": 1,
+      "retained": 4,
       "issues": []
     },
     {
@@ -32,12 +32,12 @@
       "name": "Bushiroad Creative",
       "url": "https://bushiroad-creative.com/",
       "state": "success",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
-      "last_success_at": "2026-12-16T18:32:23.199Z",
-      "pages": 5,
-      "discovered": 5,
+      "last_attempt_at": "2026-12-16T18:48:23.454Z",
+      "last_success_at": "2026-12-16T18:48:23.454Z",
+      "pages": 6,
+      "discovered": 6,
       "deferred": 0,
-      "retained": 3,
+      "retained": 2,
       "issues": []
     },
     {
@@ -304,9 +304,8 @@
     "35517508cbd07a8f008e9faf",
     "2f1c6028ffd8703477e6a01e",
     "4f3fd300a004b4d74a31d2e6",
-    "609276e522d1cc05a03f3995",
+    "a73cada99860ec2d84cd60b2",
     "d7aa807ac7272d64679c41dc",
-    "ff8ed48f453e5c6d3cb7c48d",
     "3e4377f79d9b13a6cabd2406",
     "460293924341f571b3abae18",
     "63e9f9ae966e1ff95609391c",
@@ -314,7 +313,6 @@
     "b0b1dd28461a3857a1fb917a",
     "b2f9cf322c26af286926d3b7",
     "b4ecb38087da7c5d83354e73",
-    "3343638c4bc492da6585902d",
     "a216c08c0bdd5b5a38f27d1b"
   ]
 }

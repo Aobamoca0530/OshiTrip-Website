@@ -1,7 +1,7 @@
 {
   "formatVersion": 4,
-  "revision": "6c4224a6e99efe0c8560b3d640fdcdf0013c700fcf8598c2ff9e38477dcae72e",
-  "publishedAt": "2026-12-16T18:43:06.324Z",
+  "revision": "c8138e4eefe3edfbf1c5c1b04a201add1a28732ac695644b8a71abda3504c79a",
+  "publishedAt": "2026-12-16T18:49:48.802Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -3110,8 +3110,8 @@
             "票务详情及受理期间待公布，不能据此判断报名已开放。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -3147,7 +3147,7 @@
               "id": "auto-c96213b334859fe4-source",
               "url": "https://bang-dream.com/events/miyako_atelier/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -3225,8 +3225,8 @@
             "尚未完成各场次参与方式的结构化核实，请阅读中文规则及官方公告。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -3406,7 +3406,7 @@
               "id": "auto-63e890fb109ff84b-source",
               "url": "https://bang-dream.com/events/ymmt-tour2027/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -3600,8 +3600,8 @@
             "已结束演出，此处为历史一般先着记录；不表示当前有票。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "raise-a-suilen"
@@ -3637,7 +3637,7 @@
               "id": "auto-b7a138e18395468e-source",
               "url": "https://bang-dream.com/events/13th-live-day3/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -3843,8 +3843,8 @@
             "已结束演出，此处为历史一般先着记录；不表示当前有票。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -3880,7 +3880,7 @@
               "id": "auto-ca706770d1403c47-source",
               "url": "https://bang-dream.com/events/13th-live-day2/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -4074,8 +4074,8 @@
             "已结束演出，此处为历史一般先着记录；不表示当前有票。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "poppin-party"
@@ -4111,7 +4111,7 @@
               "id": "auto-9bce97b29ef2200a-source",
               "url": "https://bang-dream.com/events/13th-live-day1/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -4265,8 +4265,8 @@
             "已结束演出，历史报名记录；请勿为此轮购买附券商品。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "morfonica"
@@ -4302,7 +4302,7 @@
               "id": "auto-0c80a1d8f835ab8a-source",
               "url": "https://bang-dream.com/events/morfonica_live_2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -4510,8 +4510,8 @@
             "已结束演出，历史报名记录；请勿为此轮购买附券商品。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "roselia"
@@ -4571,7 +4571,7 @@
               "id": "auto-ab15a4c0651f6ca2-source",
               "url": "https://bang-dream.com/events/lehre-der-rose/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -8106,8 +8106,8 @@
             "本条出演公告仅指向主办官网 https://www.lisani.jp/live/ 查询售票信息，未列报名轮次、抽选或先着方式、受理时段、票价、年龄及张数限制；不能据此认定无需预约、正在售票或有余票。未公布任何购买附券商品的要求。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "poppin-party",
             "millsage",
@@ -8168,7 +8168,7 @@
               "id": "auto-87404a8ec7a81453-source",
               "url": "https://bang-dream.com/events/29304/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -9032,8 +9032,8 @@
             "已结束的历史公演；此来源未给出可据以办理的完整票务方式，请查官方票务入口。不表示无需预约或当前仍可购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "raise-a-suilen"
@@ -9069,7 +9069,7 @@
               "id": "auto-4fdf47aa644e427e-source",
               "url": "https://bang-dream.com/events/fest-inazuma2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -9431,8 +9431,8 @@
             "已结束的历史公演；此来源未给出可据以办理的完整票务方式，请查官方票务入口。不表示无需预约或当前仍可购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "raise-a-suilen"
@@ -9468,7 +9468,7 @@
               "id": "auto-6d0e9817399ab81c-source",
               "url": "https://bang-dream.com/events/anierafesta2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -9513,8 +9513,8 @@
             "已结束的历史公演；此来源未给出可据以办理的完整票务方式，请查官方票务入口。不表示无需预约或当前仍可购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita",
@@ -9551,7 +9551,7 @@
               "id": "auto-77f22c48c8435b09-source",
               "url": "https://bang-dream.com/events/bushiroad-fashion-journey/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -10149,8 +10149,8 @@
             "已结束的历史公演；此来源未给出可据以办理的完整票务方式，请查官方票务入口。不表示无需预约或当前仍可购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -10210,7 +10210,7 @@
               "id": "auto-c4b20905d91bcf5a-source",
               "url": "https://bang-dream.com/events/bm-echoes-festival-2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -10555,8 +10555,8 @@
             "已结束的历史公演；此来源未给出可据以办理的完整票务方式，请查官方票务入口。不表示无需预约或当前仍可购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ave-mujica"
@@ -10616,7 +10616,7 @@
               "id": "auto-fe2514bec06115a1-source",
               "url": "https://bang-dream.com/events/summer-sonic-2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -10696,8 +10696,8 @@
             "这篇出演公告未列票价、开场/开演时刻、购票方式、报名轮次或参与限制。请在购票和出行前查阅ANISAMA FUKUOKA 2027官方页面 https://anisama.tv/2027/fukuoka/；不能据此认定无需预约、仍有余票或需要购买附券商品。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "mygo",
@@ -10758,7 +10758,7 @@
               "id": "auto-1c1071d3e690470e-source",
               "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -12601,8 +12601,8 @@
             "第4张单曲初回生产份附券；每序列号限申请1张，购商品不保证中选。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ave-mujica"
@@ -12638,7 +12638,7 @@
               "id": "auto-81848aee066a3525-source",
               "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -13127,8 +13127,8 @@
             "最速先行抽选，须凭第2张单曲《白夜奏曲》初回生产分申込券；报名期间与票价正文未公布，详情后日公开。购买商品不保证中选。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "millsage"
@@ -13164,7 +13164,7 @@
               "id": "auto-12a6373a5f39c4c7-source",
               "url": "https://bang-dream.com/events/millsage_2nd/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -13592,8 +13592,8 @@
             "最速先行抽选，须凭第2张单曲初回生产分申込券；报名期间正文未公布，详情后日公开。购买商品不保证中选。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ikka-dumb-rock"
@@ -13629,7 +13629,7 @@
               "id": "auto-cd58121d53f5ad5e-source",
               "url": "https://bang-dream.com/events/ikka-dumb-rock_2nd/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -13702,8 +13702,8 @@
             "正文未公布票务与报名方式，请查 MEGA VEGAS 2027 官方站确认，不能据此认定可直接入场。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "raise-a-suilen"
@@ -13739,7 +13739,7 @@
               "id": "auto-e49c91038d7ea083-source",
               "url": "https://bang-dream.com/events/megavegas2027/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -13973,8 +13973,8 @@
             "一般先着销售与プレイガイド先行均已受理结束，官网未给出实际截止时刻或后续轮次，后续售票方式尚未公布。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -14010,7 +14010,7 @@
               "id": "auto-04c73e062516c03a-source",
               "url": "https://bang-dream.com/events/nakamachiarale_live2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -14232,8 +14232,8 @@
             "一般先着销售与最速先行抽选均已受理结束，官网未给出一般销售实际截止时刻或后续轮次，后续售票方式尚未公布；官方门票交易为单独渠道，见规则。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ikka-dumb-rock"
@@ -14269,7 +14269,7 @@
               "id": "auto-0d9f7fdb753dc318-source",
               "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -14432,8 +14432,8 @@
             "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "raise-a-suilen"
@@ -14565,7 +14565,7 @@
               "id": "auto-16ad5931165da640-source",
               "url": "https://bang-dream.com/events/ras-tour2027/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -14793,8 +14793,8 @@
             "一般发售先到先得、达到上限即止，仅电子票，每人最多2张；正文未列截止时刻。11月21日0时起切换当日券价7,000日元。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -14830,7 +14830,7 @@
               "id": "auto-574a22a1d83b735f-source",
               "url": "https://bang-dream.com/events/yumemita_kinntorebu2026/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -15003,8 +15003,8 @@
             "结构化时刻为一般发售开始时间，先到先得、达到上限即结束，正文未写结束时刻；此前的两次 Play Guide 先行已结束，配信票另行销售。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "roselia"
@@ -15040,7 +15040,7 @@
               "id": "auto-7d8c4e716fb8a6fc-source",
               "url": "https://bang-dream.com/events/radioshout_prost/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -15342,8 +15342,8 @@
             "已结束演出，历史报名记录。一般发售2026年9月20日12:00起先到先得、达到上限即止，DAY1已售罄；仅电子票，每人最多4张，S席与A席仅先行受理未入金取消分、少量受理。另有Playguide先行（2026年8月4日18:00至9月2日23:59，每人最多2张，正文未写抽选或先到先得）、DAY1见切席受理（10月22日21:00起先到先得）、DAY2限定配信，以及当日券前日售罄则不发售等条件，详见规则。另有官方票券交易（DAY1受理2026年10月15日12:00至10月20日11:59、DAY2受理至10月21日11:59，日本时间；期间每日12时抽选决定购买者，详见规则）。请勿为此轮购买附券商品。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ave-mujica"
@@ -15403,7 +15403,7 @@
               "id": "auto-876f26dd0c37de44-source",
               "url": "https://bang-dream.com/events/avemujica_7th/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -15503,8 +15503,8 @@
             "各站窗口分别列于场次：最速先行抽选均于2026年11月6日12:00开放，东京站11月30日23:59截止，爱知、宫城、福冈站12月7日23:59截止；东京站另有12月9日18:00至12月14日23:59的票务平台先行，正文未写明抽选或先到先得。凭「Lehre der Rose」初回生产分内附申请券报名。时间均为日本时间。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "roselia"
@@ -15612,7 +15612,7 @@
               "id": "auto-97ebcc1904e05cee-source",
               "url": "https://bang-dream.com/events/roselia-10th-anniversary-live-tour/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -15767,8 +15767,8 @@
             "一般发售已结束受理：2026年11月21日12:00起先到先得，仅释放最速先行抽选付款取消的少量票，每人最多2张，正文未写截止时刻。此前最速先行抽选为2026年9月30日10:00至11月8日23:59，需millsage 1st Single「鳴らす」初回生产分内附申请券。时间均为日本时间。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "millsage"
@@ -15804,7 +15804,7 @@
               "id": "auto-a0d13aed98742dfb-source",
               "url": "https://bang-dream.com/events/millsage_1st/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -15910,8 +15910,8 @@
             "须使用迷你专辑「神の名を」初回生产分内附申请券；附周边S/A席、一般指定席、两日通票三类受理可分别对各公演申请1次，抽选优先级见规则。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ave-mujica"
@@ -15971,7 +15971,7 @@
               "id": "auto-aab9c2d03dc15575-source",
               "url": "https://bang-dream.com/events/avemujica-8th/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -16133,8 +16133,8 @@
             "一般发售及注釈付き看台指定席先着受理，日本时间，正文未写截止时刻，达到上限即结束；后方站席区另自2026年12月17日20:00起先着受理。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "morfonica"
@@ -16170,7 +16170,7 @@
               "id": "auto-ca26a0cb7e16bb32-source",
               "url": "https://bang-dream.com/events/eleganza/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -16254,8 +16254,8 @@
             "须使用第9张单曲「世点彩」初回生产分内附申请券；附周边S/A席、一般指定席、两日通票三类受理可分别对各公演申请1次，抽选优先级见规则。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "mygo"
@@ -16315,7 +16315,7 @@
               "id": "auto-cdbb0c27414fe986-source",
               "url": "https://bang-dream.com/events/mygo_10th/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -16433,8 +16433,8 @@
             "本公告未列出票务轮次、售价与申请时段，票务信息见公告所附主办方官网；余票未确认。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "ave-mujica"
@@ -16494,7 +16494,7 @@
               "id": "auto-deac21c214072d05-source",
               "url": "https://bang-dream.com/events/evanescence_avemujica/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -16706,8 +16706,8 @@
             "一般销售先着受理、达上限即结束，正文未公布截止时刻，故closes_at为null；仅限电子票，昼夜附特典2F女性限定区已售罄。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
           "franchise_ids": [
             "bang-dream",
             "yumemita"
@@ -16743,7 +16743,7 @@
               "id": "auto-f065242309b768b9-source",
               "url": "https://bang-dream.com/events/yumemita_yunos_party_lv3/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         },
@@ -16846,6 +16846,342 @@
               "url": "https://revuestarlight.com/news/11338/",
               "label": "官方正文 · 机器辅助整理",
               "checked_at": "2026-12-16T18:41:04.775Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-609276e522d1cc05",
+          "slug": "official-609276e522d1cc05",
+          "title_ja": "KIMCHIKURA Fes '26",
+          "title_zh": "KIMCHIKURA Fes 2026：Morfonica与千石ユノ出演（已结束）",
+          "category": "音乐和声优活动",
+          "summary": "公告称活动于2026年8月8日在首尔庆熙大学Grand Peace Palace举办，Morfonica及夢限大みゅーたいぷ的千石ユノ出演；详情原定后日公布，正文未公布票务方式，该日期已过。",
+          "image": {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/08/03183135/17882d9c-67b6fc0f-02ef743b-5420e080.png",
+            "alt": "KIMCHIKURA Fes 2026：Morfonica与千石ユノ出演（已结束）",
+            "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+            "checked_on": "2026-12-16"
+          },
+          "gallery": [
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/08/03183135/17882d9c-67b6fc0f-02ef743b-5420e080.png",
+              "alt": "KIMCHIKURA Fes ",
+              "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/08/02104628/c7b78c14-ca7fcb01-9dd8b336-b1ae4f7e.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/08/02104933/794eed3d-c1609537-9090fe03-ec990d43.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-609276e522d1cc05-rule-0",
+              "kind": "参加",
+              "title": "出演阵容",
+              "text_zh": "BanG Dream!项目旗下Morfonica，以及夢限大みゅーたいぷ的千石ユノ出演。",
+              "evidence_ja": "概要\nMorfonica、夢限大みゅーたいぷ 千石ユノ出演\n「KIMCHIKURA Fes '26」にBanG Dream!プロジェクトより、Morfonicaと、夢限大みゅーたいぷ 千石ユノの出演が決定！",
+              "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-609276e522d1cc05-rule-1",
+              "kind": "参加",
+              "title": "详情公布",
+              "text_zh": "公告发布时称详细内容后日公布，请查看官方X确认。",
+              "evidence_ja": "※詳細は後日発表となります。\n会場\nSeoul, Grand Peace Palace (at Kyung Hee University)\n公式X\n김치쿠라公式X： https://x.com/kimchikura\n詳細は公式Xをご確認ください。",
+              "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布票价、售票方式或受理时段，仅称详情后日公布；不推断海外票务时区。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
+          "franchise_ids": [
+            "bang-dream",
+            "morfonica",
+            "yumemita"
+          ],
+          "venues": [
+            {
+              "id": "auto-609276e522d1cc05-venue-eebe7554f8",
+              "city": "首尔",
+              "name": "Grand Peace Palace (at Kyung Hee University)",
+              "address": null,
+              "start_date": "2026-08-08",
+              "end_date": "2026-08-08",
+              "rounds": [
+                {
+                  "id": "auto-609276e522d1cc05-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/kimchikura-fes-26/",
+                  "note": "正文未公布票价、售票方式或受理时段，仅称详情后日公布；不推断海外票务时区。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-609276e522d1cc05-source",
+              "url": "https://bang-dream.com/events/kimchikura-fes-26/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T18:43:58.738Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-ff8ed48f453e5c6d",
+          "slug": "official-ff8ed48f453e5c6d",
+          "title_ja": "MyGO!!!!!の「迷子集会」出張版 第三弾 - 日常の築葉書 -",
+          "title_zh": "MyGO!!!!!「迷子集会」出张版第3弹：日常の築葉書（已结束）",
+          "category": "音乐和声优活动",
+          "summary": "MyGO!!!!!广播节目现场活动第3弹，2026年5月9日在大阪、8月8日在埼玉县鸿巢市举办，各有昼夜两场；两场日期均已过，正文保留历史票务、配信与物贩规则。",
+          "image": {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/24113811/6126b582-cb01b248-8bd874de-9525aeba.png",
+            "alt": "MyGO!!!!!「迷子集会」出张版第3弹：日常の築葉書（已结束）",
+            "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+            "checked_on": "2026-12-16"
+          },
+          "gallery": [
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/24113811/6126b582-cb01b248-8bd874de-9525aeba.png",
+              "alt": "MyGO!!!!!の「迷子集会」出張版 第三弾 - 日常の築葉書 -",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/24092244/076d00e0-9c964608-c2a0fa5f-0238c67b-895x1024.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/30184931/82bb64bd-62acdfd4-4b989792-11231e61-724x1024.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/30173421/d6fd787f-cc938790-1be3d45b-18641957-724x1024.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/23172954/2005d108-67bfbd48-2923b99d-65c6ece2-724x1024.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/31114050/ff5eb57c-56100b7c-52a055ab-5e11b1f4-724x1024.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/30172926/641c9c0a-dfa25b85-03f0723b-f28f3c89-724x1024.png",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-0",
+              "kind": "参加",
+              "title": "场次与时间",
+              "text_zh": "大阪场2026年5月9日昼场14:00、夜场17:00开演；埼玉场8月8日昼场15:00、夜场18:00开演，开场时间均为开演前45分钟。",
+              "evidence_ja": "大阪公演\n日程：2026年5月9日(土)\n昼の部 開場13:15／開演14:00（予定）\n夜の部 開場16:15／開演17:00（予定）\n会場：COOL JAPAN PARK OSAKA WWホール\n埼玉公演\n日程：2026年8月8日(土)\n昼の部 開場14:15／開演15:00（予定）\n夜の部 開場17:15／開演18:00（予定）\n会場：鴻巣市文化センター(クレアこうのす) 大ホール",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-1",
+              "kind": "参加",
+              "title": "票价与特典",
+              "text_zh": "全席指定。前方指定席附特制周边11,000日元、一般指定席附周边8,800日元、一般指定席4,400日元；埼玉场3F指定席附周边8,250日元、无周边3,850日元，机材开放席4,400日元；大阪当日一般指定席5,500日元。附周边票昼场特典为特制合皮钥匙圈、夜场为特制刺绣钥匙圈，大阪与埼玉颜色不同。",
+              "evidence_ja": "料金\n前方指定席(特製グッズ付き)：11,000円(税込)\n一般指定席(特製グッズ付き)：8,800円(税込)\n一般指定席：4,400円(税込)\n3F指定席(特製グッズ付き)：8,250円(税込) ※埼玉公演のみ\n3F指定席：3,850円(税込) ※埼玉公演のみ\n一般指定席(当日券)：5,500円(税込) ※大阪公演のみ\n機材開放席：4,400円(税込) ※埼玉公演のみ\n※全席指定となります。\n※埼玉公演の3F指定席は、一部演出が見えにくい場合がございます。\n※特製グッズ付き・特製グッズ無しで座席の前方後方の優劣はございません。\nグッズ付きチケット特典\n・昼の部：特製合皮キーリング\n・夜の部：特製刺繍キーリング\n※大阪公演・埼玉公演でカラーが異なります。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-2",
+              "kind": "参加",
+              "title": "历史售票轮次",
+              "text_zh": "各轮均已受理结束：最速先行抽选为2025年12月6日21:00至2026年1月5日23:59，须用指定两部剧场版Blu-ray初回生产分申请券，同一序列号只能申请大阪或埼玉其中一场；其后有プレイガイド先行、二次先行、一般先着发售。机材开放席自2026年7月20日12:00先着受理，大阪当日券5月9日0时起切换当日价。",
+              "evidence_ja": "機材開放席発売（受付終了）\n受付期間：2026年7月20日(月･祝) 12:00 ～\n※スマチケのみの受付となります。\n※先着順・上限数に達し次第終了となります。\n※お一人様につき4枚までお申し込みいただけます。\n当日券（大阪公演）\n※スマチケのみの受付となります。\n※5月9日(土) 0時より当日券価格に切り替わります。\n※先着順・上限数に達し次第終了となります。\n【当日券価格】\n一般指定席(当日券)：5,500円(税込)\n一般発売（受付終了）\n受付期間：2026年4月25日(土) 12:00 ～\n※スマチケのみの受付となります。\n※先着順・上限数に達し次第終了となります。\n※お一人様につき大阪公演は4枚まで、埼玉公演は2枚までお申し込みいただけます。\n※下記席種は完売のため販売がございませんので、予めご了承下さい。\n大阪公演：前方指定席(特製グッズ付き)、一般指定席(特製グッズ付き)\n埼玉公演：前方指定席(特製グッズ付き)、一般指定席(特製グッズ付き)、一般指定席\nプレイガイド二次先行（受付終了）\n受付期間：2026年3月25日(水) 19:00 ～ 2026年4月5日(日) 23:59\n※お一人様につき4枚までお申し込みいただけます。（ただし、埼玉公演の一般指定席(特製グッズ付き)・一般指定席は2枚までの受付となります。）\n※前方指定席(特製グッズ付き)の受付はございません。\nプレイガイド先行（受付終了）\n受付期間：2026年2月4日(水) 19:00 ～ 2026年3月8日(日) 23:59\n※お一人様につき、前方指定席(特製グッズ付き)は2枚まで、その他券種は4枚までお申込みいただけます。\n最速先行抽選（受付終了）\n受付期間：2025年12月6日(土) 21:00 ～ 2026年1月5日(月) 23:59\n※下記2商品の初回生産分に封入の申込券でご応募いただけます。\n・ 劇場版「BanG Dream! It's MyGO!!!!! 前編 : 春の陽だまり、迷い猫」Blu-ray\n・ 劇場版「BanG Dream! It's MyGO!!!!! 後編 : うたう、僕らになれるうた & FILM LIVE」Blu-ray\n※同一シリアルNo.にて大阪・埼玉いずれか1公演、昼の部・夜の部それぞれに1回4枚までお申込みが可能です。\nシステムの仕様上、同一シリアルNo.にて別公演との組合せでご応募いただくこともできますが、その場合は抽選時に対象から除外させていただきます。\n例1）同一シリアルNo.にて大阪公演の昼の部・夜の部を申込み →◯\n例2）同一シリアルNo.にて大阪公演の昼の部と埼玉公演の昼の部を申込み →✕",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-3",
+              "kind": "参加",
+              "title": "埼玉场配信票",
+              "text_zh": "埼玉场各部配信票1,650日元，销售期为2026年8月1日12:00至8月15日21:00，配信至8月15日23:59。",
+              "evidence_ja": "配信チケット（埼玉公演）\n料金\n各部 1,650円(税込)\n販売情報\n受付URL： https://eplus.jp/maigocenter-event3/st/\n販売期間：2026年8月1日(土) 12:00～2026年8月15日(土) 21:00\n配信期間：～2026年8月15日(土) 23:59",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-4",
+              "kind": "参加",
+              "title": "埼玉场物贩",
+              "text_zh": "2026年8月8日先行物贩11:30至14:00，无票也可购买；开场中物贩仅限持票者，夜场终演后不售。每人每单每种最多3个，交易类商品最多3盒等量包数；可能发放整理券，禁止彻夜或清早排队。",
+              "evidence_ja": "グッズ販売\n埼玉公演\n販売商品一覧\n販売場所\n鴻巣市文化センター（クレアこうのす） 大ホール\n販売日時\n2026年8月8日(土)\n・先行販売 11:30～14:00\n・昼の部開場中物販 14:15～15:00 / 昼の部終了後～17:00\n・夜の部開場中物販 17:15～18:00\n※先行物販はチケットをお持ちでないお客様もご利用いただけます。\n※開場中物販はチケットをお持ちの方のみご利用いただけます。\n※夜の部終演後の販売はございません。\n※各部での在庫の取り置きはございません。\n※公演時間中のグッズ販売はございません。\n購入制限について\nお一人様1会計あたり各種【3個】までのご購入とさせていただきます。\n※トレーディング商品につきましては3BOX(相当分PACK数)までとさせていただきます。\n※多くのお客様のお手元に届くように、ご理解とご協力をよろしくお願いいたします。\n※当日の状況によっては、購入数制限を変更する場合がございます。\nグッズ購入待機列について\n購入待機列についての注意事項\n・会場周辺は公共の場所です。 前日深夜からの徹夜待ち・早朝からの待機は近隣へのご迷惑となりますのでお止めください。\n・グッズ購入列の形成はスタッフの指示によって行います。整列、列移動についてはスタッフの指示にしたがっていただくようお願いいたします。\n・会場内での仕切り行為、場所取り、割り込み、危険行為等、他のお客様のご迷惑となる行為を禁止します。\n・スタッフによる整列開始前に形成された待機列等に関しては無効となります。\n・混雑状況によっては整理券配布を実施する可能性がございます。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-5",
+              "kind": "参加",
+              "title": "大阪场物贩",
+              "text_zh": "大阪场已结束；2026年5月9日先行物贩11:00至13:00，无票也可购买，开场中物贩仅限持票者，夜场终演后不售，限购规则与埼玉场相同。",
+              "evidence_ja": "大阪公演 ※終了しました\n販売商品一覧\n販売場所\nCOOL JAPAN PARK OSAKA WWホール\n販売日時\n2026年5月9日(土)\n・先行販売 11:00～13:00\n・昼の部開場中物販 13:15～14:00 / 昼の部終了後～16:00\n・夜の部開場中物販 16:15～17:00\n※先行物販はチケットをお持ちでないお客様もご利用いただけます。\n※開場中物販はチケットをお持ちの方のみご利用いただけます。\n※夜の部終演後の販売はございません。\n※各部での在庫の取り置きはございません。\n※公演時間中のグッズ販売はございません。\n購入制限について\nお一人様1会計あたり各種【3個】までのご購入とさせていただきます。\n※トレーディング商品につきましては3BOX(相当分PACK数)までとさせていただきます。\n※多くのお客様のお手元に届くように、ご理解とご協力をよろしくお願いいたします。\n※当日の状況によっては、購入数制限を変更する場合がございます。\nグッズ購入待機列について\n購入待機列についての注意事項\n・会場周辺は公共の場所です。 前日深夜からの徹夜待ち・早朝からの待機は近隣へのご迷惑となりますのでお止めください。\n・グッズ購入列の形成はスタッフの指示によって行います。整列、列移動についてはスタッフの指示にしたがっていただくようお願いいたします。\n・会場内での仕切り行為、場所取り、割り込み、危険行為等、他のお客様のご迷惑となる行為を禁止します。\n・スタッフによる整列開始前に形成された待機列等に関しては無効となります。\n・混雑状況によっては整理券配布を実施する可能性がございます。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-6",
+              "kind": "参加",
+              "title": "埼玉场CD特典与抽选",
+              "text_zh": "埼玉场购买BanG Dream!相关CD或Blu-ray每满2,000日元赠特制Logo贴纸1张，并可参加1次抽选，奖品为MyGO!!!!!全员亲笔签名B2海报；抽选最多20次，中奖后即结束，签名奖品仅寄送日本国内。",
+              "evidence_ja": "CD販売（埼玉公演）\n会場購入特典が決定！\n会場のCD・Blu-ray販売ブースにて、BanG Dream!関連商品(CD,Blu-ray商品)をご購入いただいたお客様へ MyGO!!!!!の「迷子集会」出張版 第三弾 特製ロゴステッカー（全1種）をプレゼントいたします。\nさらに！ BanG Dream!関連商品(CD,Blu-ray商品)2,000円(税込)ご購入ごとに1回、MyGO!!!!!メンバー全員の直筆サイン入りポスターが当たる抽選会にご参加いただけます。\n特典受取方法\nBanG Dream!関連商品（CD,Blu-ray商品）を会場にて2,000円(税込)ご購入ごとにMyGO!!!!!の「迷子集会」出張版 第三弾特製ロゴステッカー（全1種）を1枚その場でお渡しさせていただきます。\n※1会計での特典のお渡し上限はございません。\n※特典は会場先着順(整列)で無くなり次第終了となります。予めご了承ください。\n【注意事項】\n※抽選会でご当選された場合に関しても、MyGO!!!!!の「迷子集会」出張版 第三弾 特製ロゴステッカー（全1種）は対象商品2,000円（税込）ご購入ごとに1枚をお渡しさせていただきます。\n※いかなる場合であっても不良品以外の商品のキャンセル・返品はできません。また当日の特典の交換もできません。\n※特典をお受け取りの際は、必ずその場で枚数をご確認ください。\nお受け取り後に不足などをお申し出いただいても、ご対応いたしかねますのであらかじめご了承ください。\n※特典物は包装がない状態でお渡しします。予めご了承ください。\n※本特典の譲渡、転売は禁止とさせていただきます。\n※本キャンペーンに関しまして、不正に特典を受け取っていることが判明しました場合、今後のサービス利用を制限させていただく場合がございます。\n抽選会詳細\nBanG Dream!関連商品(CD,Blu-ray商品)を2,000円(税込)ご購入ごとに1回、MyGO!!!!!メンバー全員の直筆サイン入りポスターが当たる抽選会にご参加いただけます。\n《景品》\nメンバー全員の直筆サイン入りB2告知ポスター(MyGO!!!!! 3rd Album「致並跡」)\n【注意事項】\n※抽選回数は20回までとさせていただきます。\n※抽選に当選された場合、抽選残数が残っていた場合でも抽選は終了となります。\n※いかなる場合であっても不良品以外の商品のキャンセル・返品はできません。また当日の特典の交換もできません。\n※抽選会にて直筆サイン入り特典物がご当選されました場合、景品は後日発送の為、お客様情報（お名前・住所・電話番号）を控えさせていただきます。予めご了承ください。\n※直筆サイン入り特典物の発送は日本国内に限らせていただきます。当選後に、発送先が海外であることが判明した場合には、当該当選を無効とさせていただきます。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-7",
+              "kind": "参加",
+              "title": "埼玉场餐车",
+              "text_zh": "埼玉场会场停车场设餐车，2026年8月8日11:00至18:00左右营业；食物请尽快食用、不要带走，垃圾投入餐车旁垃圾箱。",
+              "evidence_ja": "キッチンカー（埼玉公演）\n会場にキッチンカーの出店が決定。ぜひお立ち寄りください。\n出店場所\n鴻巣市文化センター クレアこうのす 併設駐車場\n販売日時\n2026年8月8日(土) 11:00〜18:00頃\n注意事項\n※出店情報は予告なく変更になる場合がございます。\n※メニューと価格は変更になる可能性がございます。\n※写真と実際の商品は若干異なる場合がございます。\n※当日はお早めにお召し上がりください。\n※食品のお持ち帰りはしないでください。\n※お食事後のゴミは、キッチンカー横のゴミ箱へお入れください。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-rule-8",
+              "kind": "参加",
+              "title": "现场注意事项",
+              "text_zh": "场内不售酒精且禁止携带酒精入场；不接受礼物和粉丝信，也不设礼物箱；不接受祝贺花篮与后台花。须遵守工作人员指示，违规可被要求退场且不退票。",
+              "evidence_ja": "・会場内ではアルコール販売無し、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。\n・上記の注意事項の他にも、会場やイベントその他の状況により演出の妨げや、\n周りのお客様のご迷惑になると判断した場合は、スタッフからお声がけさせていただきます。その際は指示に従っていただきますようお願いいたします。\n係員の指示に従わず自ら混乱を招き怪我など生じた場合、主催者・会館及び出演者は、一切の責任を負いません。\n・係員の指示に従っていただけない場合は退場処分とさせていただくこともございます。その際のチケット代金の払い戻しは一切いたしかねます。\n以上の事が守られず器物破損及び事故につながる危険な場合は、公演を一時中断、もしくは中止させていただきますので、予めご了承ください。\n以上の対策を講じ、お客様のご協力のもと、安全にイベントを開催いたします。\n主催：株式会社ブシロードミュージック\nお祝い花について\n本公演でのスタンド花・楽屋花の受付は実施いたしません。",
+              "source_url": "https://bang-dream.com/events/maigocenter-event3/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "历史一般发售先着受理，日本时间，正文未写截止时刻且已受理结束；此前另有抽选及先行轮次，其后有大阪当日券与埼玉机材开放席，均见规则。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T18:43:58.738Z",
+          "updated_at": "2026-12-16T18:43:58.738Z",
+          "franchise_ids": [
+            "bang-dream",
+            "mygo"
+          ],
+          "venues": [
+            {
+              "id": "auto-ff8ed48f453e5c6d-venue-557760aa75",
+              "city": "大阪",
+              "name": "COOL JAPAN PARK OSAKA WWホール",
+              "address": null,
+              "start_date": "2026-05-09",
+              "end_date": "2026-05-09",
+              "rounds": [
+                {
+                  "id": "auto-ff8ed48f453e5c6d-round-0",
+                  "label": "官方参加方式",
+                  "method": "先着预约",
+                  "kind": "fixed",
+                  "opens_at": "2026-04-25T12:00:00+09:00",
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/maigocenter-event3/",
+                  "note": "历史一般发售先着受理，日本时间，正文未写截止时刻且已受理结束；此前另有抽选及先行轮次，其后有大阪当日券与埼玉机材开放席，均见规则。"
+                }
+              ]
+            },
+            {
+              "id": "auto-ff8ed48f453e5c6d-venue-2ab5dc8a4b",
+              "city": "鸿巢",
+              "name": "鴻巣市文化センター（クレアこうのす） 大ホール",
+              "address": null,
+              "start_date": "2026-08-08",
+              "end_date": "2026-08-08",
+              "rounds": [
+                {
+                  "id": "auto-ff8ed48f453e5c6d-round-1",
+                  "label": "官方参加方式",
+                  "method": "先着预约",
+                  "kind": "fixed",
+                  "opens_at": "2026-04-25T12:00:00+09:00",
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/maigocenter-event3/",
+                  "note": "历史一般发售先着受理，日本时间，正文未写截止时刻且已受理结束；此前另有抽选及先行轮次，其后有大阪当日券与埼玉机材开放席，均见规则。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-ff8ed48f453e5c6d-source",
+              "url": "https://bang-dream.com/events/maigocenter-event3/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
         }
@@ -23473,7 +23809,7 @@
         "source_url": "https://bang-dream.com/events/nakamachiarale_live2026/",
         "title": "NAKAMACHI ARALE LIVE 2026「RESONEXT」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "55960618f3a767cc5d02afbff0745901f4836f6f341e001a741fa8932e468ad6",
         "related_event_ids": [
@@ -23605,7 +23941,7 @@
         "source_url": "https://bang-dream.com/events/ikka-dumb-rock_1st/",
         "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "a096eef94690dfe421eb679a4d1b84a95e063625aaa2cb47c751e88cdde2cf0e",
         "related_event_ids": [
@@ -23727,7 +24063,7 @@
         "source_url": "https://bang-dream.com/events/ras-tour2027/",
         "title": "RAISE A SUILEN LIVE TOUR 2027",
         "first_seen_at": "2026-10-28T08:49:18.295Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "5841d09f27b7ccbd9982bdac95ed7d516dece081279e5aaae78d5d27917d6ed2",
         "related_event_ids": [
@@ -23829,7 +24165,7 @@
         "source_url": "https://bang-dream.com/events/yumemita_kinntorebu2026/",
         "title": "集え！ゆめみた筋トレ部 ～輝け！上腕二頭筋～",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "a85938d1a00fca7a75a05b801a902c54b94b026a392acb094fa9b7f1012a7f7c",
         "related_event_ids": [
@@ -23956,7 +24292,7 @@
         "source_url": "https://bang-dream.com/events/ymmt-tour2027/",
         "title": "夢限大みゅーたいぷ LIVE TOUR 2027「YMMTric COUNTER POINT」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "2f03d0cd65cbf3d0f56b3d5e40f18d6a3638f51c5f7c6b2a00a91bc5e7047c8b",
         "related_event_ids": [
@@ -24008,7 +24344,7 @@
         "source_url": "https://bang-dream.com/events/mygo_9th_hyogo/",
         "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 神戸再景編 -",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "f44d85c3345d4bba9ca026c6fe2247037e8a891084171b95f5f1c890b7b68c84",
         "related_event_ids": [
@@ -24200,7 +24536,7 @@
         "source_url": "https://bang-dream.com/events/avemujica_7th/",
         "title": "Ave Mujica 7th LIVE「Virtus」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "4d27b6906f26b1ba5a9a0dd067367a9092b8c7d5402cbff73cf29c11cad75ca5",
         "related_event_ids": [
@@ -24397,7 +24733,7 @@
         "source_url": "https://bang-dream.com/events/roselia-10th-anniversary-live-tour/",
         "title": "Roselia 10th Anniversary LIVE TOUR「Rosen-Dekade: Zueignung」",
         "first_seen_at": "2026-10-28T08:49:18.295Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "9333863f15657a50120f8c53aece22c6019af3102fca74b4214fbdb745351a4b",
         "related_event_ids": [
@@ -24459,7 +24795,7 @@
         "source_url": "https://bang-dream.com/events/millsage_ikka-dumb-rock/",
         "title": "millsage×一家Dumb Rock! SPECIAL LIVE",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "e22960c7a8ae9938b125dc31aa37abc501ca5b901d24dc21ef10ca8d89e752eb",
         "related_event_ids": [
@@ -24536,7 +24872,7 @@
         "source_url": "https://bang-dream.com/events/millsage_1st/",
         "title": "millsage LIVE 001「極夜」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "ac3a2b0d5c4a2e6ae38b73be8014ca55dfd0e545fdc813f488df87840af1ce2f",
         "related_event_ids": [
@@ -24623,7 +24959,7 @@
         "source_url": "https://bang-dream.com/events/avemujica-8th/",
         "title": "Ave Mujica 8th LIVE「Discrimen Fati」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "f658cfcf2b271a43c3e4f02d22e28fd9b801c6f12e4d4d4af23b440a69ce5f60",
         "related_event_ids": [
@@ -24690,7 +25026,7 @@
         "source_url": "https://bang-dream.com/events/mygo_9th_hongkong/",
         "title": "MyGO!!!!! 9th LIVE「つなぎ目の向こうに」- 香港還想編 -",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "22849f308eaf87d787e331c0a1a71362e1a0bf8a29f83d5cee32c14c6e1f4aab",
         "related_event_ids": [],
@@ -24775,7 +25111,7 @@
         "source_url": "https://bang-dream.com/events/eleganza/",
         "title": "Morfonica LIVE「eleganza」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "5f3b4296d6da539595505bd9ba2d8b54af78755ab260da9fb8356b9a1d8cba39",
         "related_event_ids": [
@@ -24872,7 +25208,7 @@
         "source_url": "https://bang-dream.com/events/mygo_10th/",
         "title": "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」",
         "first_seen_at": "2026-11-15T13:59:48.330Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "b859892de516229b971bdacc6c11be291a207c14e12f27285878cd8b5fc2e018",
         "related_event_ids": [
@@ -24929,7 +25265,7 @@
         "source_url": "https://bang-dream.com/events/evanescence_avemujica/",
         "title": "EVANESCENCE 2026 JAPAN",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "531084b8747caf7af9a345761368258d01ce822201819aed3fb2dece4d5bf5c4",
         "related_event_ids": [
@@ -25006,7 +25342,7 @@
         "source_url": "https://bang-dream.com/events/yumemita_yunos_party_lv3/",
         "title": "千石ユノ主催DJイベント「YUNO’s PARTY Lv.3」",
         "first_seen_at": "2026-10-28T08:55:22.990Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T18:07:30.422Z",
         "content_hash": "cb9ad8781a4cbbe1ab63cceb4b137b3c7295f8b47c0d5a17b1ccb4f8aea96770",
         "related_event_ids": [
@@ -25128,7 +25464,7 @@
         "source_url": "https://bang-dream.com/events/millsage_2nd/",
         "title": "millsage LIVE 002",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "7d6587f56fceb5ebc94122e41355881ee32ae3b5b173c0c5b1c68aa3ebff63ce",
         "related_event_ids": [
@@ -25432,7 +25768,7 @@
         "source_url": "https://bang-dream.com/events/ikka-dumb-rock_2nd/",
         "title": "一家Dumb Rock! 単独ライブ",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "0fd717a3f9e6cbfe03a74454cfe2a368dad44e620e24395cc3a54ccbc2271ce4",
         "related_event_ids": [
@@ -25474,7 +25810,7 @@
         "source_url": "https://bang-dream.com/events/megavegas2027/",
         "title": "MEGA VEGAS 2027",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "a3a559a2eb0f10af5164fce44360f958c44792a37f21b8dbb32014003bfeca0c",
         "related_event_ids": [
@@ -25831,7 +26167,7 @@
         "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
         "title": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」",
         "first_seen_at": "2026-11-13T21:41:29.816Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-11-13T21:41:29.816Z",
         "content_hash": "50b1fae8b38fb0cb48e19b8d2b0631d5a9da294db7f6bc30e45717c28bcde660",
         "related_event_ids": [
@@ -27440,7 +27776,7 @@
         "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
         "title": "ANISAMA FUKUOKA 2027",
         "first_seen_at": "2026-11-04T15:44:10.921Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-11-04T15:44:10.921Z",
         "content_hash": "0cd1c8884485d08ca92320bef6007d0f9dd41c4a55c0a9d40a8465076a2c9d60",
         "related_event_ids": [
@@ -28410,7 +28746,7 @@
         "source_url": "https://bang-dream.com/events/29304/",
         "title": "LISANI！TOKYO 2027",
         "first_seen_at": "2026-11-01T14:03:15.951Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-11-01T14:03:15.951Z",
         "content_hash": "ebf01dad79db69b31131b2e1ba7f0b4239b3357362271456696c7098939b9dcc",
         "related_event_ids": [
@@ -30640,7 +30976,7 @@
         "source_url": "https://bang-dream.com/events/fujimiyako_exhibition/",
         "title": "藤都子展～16歳～",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "ad11c03ec40d3140e91767269b62dfe2ff10e6d0d0cbb745daf7ef4f5cabd1e5",
         "related_event_ids": [],
@@ -30710,7 +31046,7 @@
         "source_url": "https://bang-dream.com/events/morfonica_live_2026/",
         "title": "Morfonica LIVE「Movement」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "07b8f5359e094c6d2fcf0d0bfbb2fd93ce8c785ed4dd471a6aa3fc4299431151",
         "related_event_ids": [
@@ -31233,7 +31569,7 @@
         "source_url": "https://bang-dream.com/events/fest-inazuma2026/",
         "title": "FEST. INAZUMA 2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "6cc53330032a5f8fa6bf748ee02f5e0a3869e90d16995fe6467ea73a7212f938",
         "related_event_ids": [
@@ -31280,10 +31616,12 @@
         "source_url": "https://bang-dream.com/events/kimchikura-fes-26/",
         "title": "KIMCHIKURA Fes '26",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "219906f5825613c25b66c1e8195d9e3c26b277fbdf23fd8c57975d92f05d7c34",
-        "related_event_ids": [],
+        "related_event_ids": [
+          "auto-609276e522d1cc05"
+        ],
         "images": [
           {
             "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/08/03183135/17882d9c-67b6fc0f-02ef743b-5420e080.png",
@@ -31304,13 +31642,24 @@
         "image_readings": [],
         "activity": {
           "kind": "live",
-          "state": "needs_review",
-          "title_zh": "KIMCHIKURA Fes 2026：Morfonica与千石ユノ出演",
-          "summary_zh": "2026年8月8日在首尔庆熙大学和平殿堂举办，Morfonica及夢限大みゅーたいぷ的千石ユノ出演。 此处为中文公告摘要，完整参与及物贩规则请查官方原文。",
+          "state": "ready",
+          "title_zh": "KIMCHIKURA Fes 2026：Morfonica与千石ユノ出演（已结束）",
+          "summary_zh": "公告称活动于2026年8月8日在首尔庆熙大学Grand Peace Palace举办，Morfonica及夢限大みゅーたいぷ的千石ユノ出演；详情原定后日公布，正文未公布票务方式，该日期已过。",
           "source_hash": "46a8fc7275af31c54a015943ae85e3515daa04b8f6c5830dd123822142d66993",
           "model": "source-reviewed",
-          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；完整读取：2026年8月8日首尔庆熙大学和平殿演出已结束；海外时间和票务未完整适配，不新增可参加活动。",
-          "rules": []
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "出演阵容",
+              "text_zh": "BanG Dream!项目旗下Morfonica，以及夢限大みゅーたいぷ的千石ユノ出演。",
+              "evidence_ja": "概要\nMorfonica、夢限大みゅーたいぷ 千石ユノ出演\n「KIMCHIKURA Fes '26」にBanG Dream!プロジェクトより、Morfonicaと、夢限大みゅーたいぷ 千石ユノの出演が決定！"
+            },
+            {
+              "title": "详情公布",
+              "text_zh": "公告发布时称详细内容后日公布，请查看官方X确认。",
+              "evidence_ja": "※詳細は後日発表となります。\n会場\nSeoul, Grand Peace Palace (at Kyung Hee University)\n公式X\n김치쿠라公式X： https://x.com/kimchikura\n詳細は公式Xをご確認ください。"
+            }
+          ]
         }
       },
       {
@@ -31319,7 +31668,7 @@
         "source_url": "https://bang-dream.com/events/anierafesta2026/",
         "title": "ナガノアニエラフェスタ2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "0c742e539105629e8ed0131dffc4a8ab327e525584ba8ff26860cf8d5af180e2",
         "related_event_ids": [
@@ -31361,7 +31710,7 @@
         "source_url": "https://bang-dream.com/events/bushiroad-fashion-journey/",
         "title": "Bushiroad Fashion Journey",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "118228413b77468548bfe524260bcbcfb23ee33eba0f4d85c73734c7923e9f7d",
         "related_event_ids": [
@@ -31398,7 +31747,7 @@
         "source_url": "https://bang-dream.com/events/radioshout_prost/",
         "title": "RoseliaのRADIO SHOUT! -Prost-",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "9c32a4b88ac7a9ab15627053c5de31c875fc5c2300c837f47edce900405aa64a",
         "related_event_ids": [
@@ -31620,7 +31969,7 @@
         "source_url": "https://bang-dream.com/events/13th-live-day1/",
         "title": "BanG Dream! 13th☆LIVE DAY1 : Poppin'Party「Now Roading♪♪」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "16ce87b60c844d81441d13373f21075867c1f006d680e2ed76c400f175b3ce53",
         "related_event_ids": [
@@ -31827,7 +32176,7 @@
         "source_url": "https://bang-dream.com/events/lehre-der-rose/",
         "title": "Roselia「Lehre der Rose」 - Roselia 10th Anniversary Best Album「Lehre der Rose」リリース記念ライブ",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "d2c2601f1a6bf458f7f0f65b1ba2d2a3e0d0b6287b056c310cf80b9f7c74cb4e",
         "related_event_ids": [
@@ -31979,7 +32328,7 @@
         "source_url": "https://bang-dream.com/events/wonderlivet-2026/",
         "title": "WONDERLIVET 2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "1c44aef186d950e81f6fe73262d52360a4c379cdc62183978885d92c8e488927",
         "related_event_ids": [],
@@ -32034,7 +32383,7 @@
         "source_url": "https://bang-dream.com/events/machiasobi_vol31/",
         "title": "マチ★アソビ vol.31",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "fe94adceb4aa47d684050550a8c230546f270f555322dc06dff0e28188866f65",
         "related_event_ids": [],
@@ -32129,7 +32478,7 @@
         "source_url": "https://bang-dream.com/events/13th-live-day3/",
         "title": "BanG Dream! 13th☆LIVE DAY3 : RAISE A SUILEN「EXTREME EXPRESS」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "e8e11e0891c8a6d99166029b6f76988d80cfc2d51222f861d5ee839e3a0d8ef4",
         "related_event_ids": [
@@ -32261,7 +32610,7 @@
         "source_url": "https://bang-dream.com/events/kimuchikura-anisama-seoul-2027/",
         "title": "KIMCHIKURA×ANISAMA SEOUL 2027",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "29b15aa3cfdb158a77cb18050f3cf87149b9cf85c07beaf68ceddbeb9d0e062a",
         "related_event_ids": [],
@@ -32311,7 +32660,7 @@
         "source_url": "https://bang-dream.com/events/bm-echoes-festival-2026/",
         "title": "BM-ECHOES FESTIVAL 2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "9a28eee911cc91d8b0bb9280831a7c3f7f505c71f0e70f58801cac389a40a7fb",
         "related_event_ids": [
@@ -32348,7 +32697,7 @@
         "source_url": "https://bang-dream.com/events/miyako_atelier/",
         "title": "みやこのアトリエ",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "45153e6e70313c4fd3de7eeb74d224020672e21270f8a2d9e8826d63f5c4c3d2",
         "related_event_ids": [
@@ -32385,7 +32734,7 @@
         "source_url": "https://bang-dream.com/events/13th-live-day2/",
         "title": "BanG Dream! 13th☆LIVE DAY2 : 夢限大みゅーたいぷ「DIMENSIONAL OVERLAP」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "ef457ff71898d2051ec63c64e498c2605693a93f9091cd8ec034df152957ad0a",
         "related_event_ids": [
@@ -32834,7 +33183,7 @@
         "source_url": "https://bang-dream.com/events/summer-sonic-2026/",
         "title": "SUMMER SONIC 2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "afea21f05f39a15e8d5812ccb6c5769a08a39d1b31b6316f59be76f3289348cc",
         "related_event_ids": [
@@ -32886,10 +33235,12 @@
         "source_url": "https://bang-dream.com/events/maigocenter-event3/",
         "title": "MyGO!!!!!の「迷子集会」出張版 第三弾 - 日常の築葉書 -",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:43:58.738Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "9f09d7c4555d01ba21d22adf0e912179672cc4374b9959f3255ab4cd72af6402",
-        "related_event_ids": [],
+        "related_event_ids": [
+          "auto-ff8ed48f453e5c6d"
+        ],
         "images": [
           {
             "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/24113811/6126b582-cb01b248-8bd874de-9525aeba.png",
@@ -32930,13 +33281,59 @@
         "image_readings": [],
         "activity": {
           "kind": "offline",
-          "state": "needs_review",
-          "title_zh": "MyGO!!!!!「迷子集会」出张版第3弹：日常の築葉書",
-          "summary_zh": "2026年5月9日大阪、8月8日埼玉举办广播节目现场活动，各有昼夜场；这些是已经结束的现场日期。 此处为中文公告摘要，完整参与及物贩规则请查官方原文。",
+          "state": "ready",
+          "title_zh": "MyGO!!!!!「迷子集会」出张版第3弹：日常の築葉書（已结束）",
+          "summary_zh": "MyGO!!!!!广播节目现场活动第3弹，2026年5月9日在大阪、8月8日在埼玉县鸿巢市举办，各有昼夜两场；两场日期均已过，正文保留历史票务、配信与物贩规则。",
           "source_hash": "8977b9249634b09af792a3231c79fc25edf88f233952b2414dc7f5c3e12f1efc",
           "model": "source-reviewed",
-          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；已对照原文翻译并复核",
-          "rules": []
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "场次与时间",
+              "text_zh": "大阪场2026年5月9日昼场14:00、夜场17:00开演；埼玉场8月8日昼场15:00、夜场18:00开演，开场时间均为开演前45分钟。",
+              "evidence_ja": "大阪公演\n日程：2026年5月9日(土)\n昼の部 開場13:15／開演14:00（予定）\n夜の部 開場16:15／開演17:00（予定）\n会場：COOL JAPAN PARK OSAKA WWホール\n埼玉公演\n日程：2026年8月8日(土)\n昼の部 開場14:15／開演15:00（予定）\n夜の部 開場17:15／開演18:00（予定）\n会場：鴻巣市文化センター(クレアこうのす) 大ホール"
+            },
+            {
+              "title": "票价与特典",
+              "text_zh": "全席指定。前方指定席附特制周边11,000日元、一般指定席附周边8,800日元、一般指定席4,400日元；埼玉场3F指定席附周边8,250日元、无周边3,850日元，机材开放席4,400日元；大阪当日一般指定席5,500日元。附周边票昼场特典为特制合皮钥匙圈、夜场为特制刺绣钥匙圈，大阪与埼玉颜色不同。",
+              "evidence_ja": "料金\n前方指定席(特製グッズ付き)：11,000円(税込)\n一般指定席(特製グッズ付き)：8,800円(税込)\n一般指定席：4,400円(税込)\n3F指定席(特製グッズ付き)：8,250円(税込) ※埼玉公演のみ\n3F指定席：3,850円(税込) ※埼玉公演のみ\n一般指定席(当日券)：5,500円(税込) ※大阪公演のみ\n機材開放席：4,400円(税込) ※埼玉公演のみ\n※全席指定となります。\n※埼玉公演の3F指定席は、一部演出が見えにくい場合がございます。\n※特製グッズ付き・特製グッズ無しで座席の前方後方の優劣はございません。\nグッズ付きチケット特典\n・昼の部：特製合皮キーリング\n・夜の部：特製刺繍キーリング\n※大阪公演・埼玉公演でカラーが異なります。"
+            },
+            {
+              "title": "历史售票轮次",
+              "text_zh": "各轮均已受理结束：最速先行抽选为2025年12月6日21:00至2026年1月5日23:59，须用指定两部剧场版Blu-ray初回生产分申请券，同一序列号只能申请大阪或埼玉其中一场；其后有プレイガイド先行、二次先行、一般先着发售。机材开放席自2026年7月20日12:00先着受理，大阪当日券5月9日0时起切换当日价。",
+              "evidence_ja": "機材開放席発売（受付終了）\n受付期間：2026年7月20日(月･祝) 12:00 ～\n※スマチケのみの受付となります。\n※先着順・上限数に達し次第終了となります。\n※お一人様につき4枚までお申し込みいただけます。\n当日券（大阪公演）\n※スマチケのみの受付となります。\n※5月9日(土) 0時より当日券価格に切り替わります。\n※先着順・上限数に達し次第終了となります。\n【当日券価格】\n一般指定席(当日券)：5,500円(税込)\n一般発売（受付終了）\n受付期間：2026年4月25日(土) 12:00 ～\n※スマチケのみの受付となります。\n※先着順・上限数に達し次第終了となります。\n※お一人様につき大阪公演は4枚まで、埼玉公演は2枚までお申し込みいただけます。\n※下記席種は完売のため販売がございませんので、予めご了承下さい。\n大阪公演：前方指定席(特製グッズ付き)、一般指定席(特製グッズ付き)\n埼玉公演：前方指定席(特製グッズ付き)、一般指定席(特製グッズ付き)、一般指定席\nプレイガイド二次先行（受付終了）\n受付期間：2026年3月25日(水) 19:00 ～ 2026年4月5日(日) 23:59\n※お一人様につき4枚までお申し込みいただけます。（ただし、埼玉公演の一般指定席(特製グッズ付き)・一般指定席は2枚までの受付となります。）\n※前方指定席(特製グッズ付き)の受付はございません。\nプレイガイド先行（受付終了）\n受付期間：2026年2月4日(水) 19:00 ～ 2026年3月8日(日) 23:59\n※お一人様につき、前方指定席(特製グッズ付き)は2枚まで、その他券種は4枚までお申込みいただけます。\n最速先行抽選（受付終了）\n受付期間：2025年12月6日(土) 21:00 ～ 2026年1月5日(月) 23:59\n※下記2商品の初回生産分に封入の申込券でご応募いただけます。\n・ 劇場版「BanG Dream! It's MyGO!!!!! 前編 : 春の陽だまり、迷い猫」Blu-ray\n・ 劇場版「BanG Dream! It's MyGO!!!!! 後編 : うたう、僕らになれるうた & FILM LIVE」Blu-ray\n※同一シリアルNo.にて大阪・埼玉いずれか1公演、昼の部・夜の部それぞれに1回4枚までお申込みが可能です。\nシステムの仕様上、同一シリアルNo.にて別公演との組合せでご応募いただくこともできますが、その場合は抽選時に対象から除外させていただきます。\n例1）同一シリアルNo.にて大阪公演の昼の部・夜の部を申込み →◯\n例2）同一シリアルNo.にて大阪公演の昼の部と埼玉公演の昼の部を申込み →✕"
+            },
+            {
+              "title": "埼玉场配信票",
+              "text_zh": "埼玉场各部配信票1,650日元，销售期为2026年8月1日12:00至8月15日21:00，配信至8月15日23:59。",
+              "evidence_ja": "配信チケット（埼玉公演）\n料金\n各部 1,650円(税込)\n販売情報\n受付URL： https://eplus.jp/maigocenter-event3/st/\n販売期間：2026年8月1日(土) 12:00～2026年8月15日(土) 21:00\n配信期間：～2026年8月15日(土) 23:59"
+            },
+            {
+              "title": "埼玉场物贩",
+              "text_zh": "2026年8月8日先行物贩11:30至14:00，无票也可购买；开场中物贩仅限持票者，夜场终演后不售。每人每单每种最多3个，交易类商品最多3盒等量包数；可能发放整理券，禁止彻夜或清早排队。",
+              "evidence_ja": "グッズ販売\n埼玉公演\n販売商品一覧\n販売場所\n鴻巣市文化センター（クレアこうのす） 大ホール\n販売日時\n2026年8月8日(土)\n・先行販売 11:30～14:00\n・昼の部開場中物販 14:15～15:00 / 昼の部終了後～17:00\n・夜の部開場中物販 17:15～18:00\n※先行物販はチケットをお持ちでないお客様もご利用いただけます。\n※開場中物販はチケットをお持ちの方のみご利用いただけます。\n※夜の部終演後の販売はございません。\n※各部での在庫の取り置きはございません。\n※公演時間中のグッズ販売はございません。\n購入制限について\nお一人様1会計あたり各種【3個】までのご購入とさせていただきます。\n※トレーディング商品につきましては3BOX(相当分PACK数)までとさせていただきます。\n※多くのお客様のお手元に届くように、ご理解とご協力をよろしくお願いいたします。\n※当日の状況によっては、購入数制限を変更する場合がございます。\nグッズ購入待機列について\n購入待機列についての注意事項\n・会場周辺は公共の場所です。 前日深夜からの徹夜待ち・早朝からの待機は近隣へのご迷惑となりますのでお止めください。\n・グッズ購入列の形成はスタッフの指示によって行います。整列、列移動についてはスタッフの指示にしたがっていただくようお願いいたします。\n・会場内での仕切り行為、場所取り、割り込み、危険行為等、他のお客様のご迷惑となる行為を禁止します。\n・スタッフによる整列開始前に形成された待機列等に関しては無効となります。\n・混雑状況によっては整理券配布を実施する可能性がございます。"
+            },
+            {
+              "title": "大阪场物贩",
+              "text_zh": "大阪场已结束；2026年5月9日先行物贩11:00至13:00，无票也可购买，开场中物贩仅限持票者，夜场终演后不售，限购规则与埼玉场相同。",
+              "evidence_ja": "大阪公演 ※終了しました\n販売商品一覧\n販売場所\nCOOL JAPAN PARK OSAKA WWホール\n販売日時\n2026年5月9日(土)\n・先行販売 11:00～13:00\n・昼の部開場中物販 13:15～14:00 / 昼の部終了後～16:00\n・夜の部開場中物販 16:15～17:00\n※先行物販はチケットをお持ちでないお客様もご利用いただけます。\n※開場中物販はチケットをお持ちの方のみご利用いただけます。\n※夜の部終演後の販売はございません。\n※各部での在庫の取り置きはございません。\n※公演時間中のグッズ販売はございません。\n購入制限について\nお一人様1会計あたり各種【3個】までのご購入とさせていただきます。\n※トレーディング商品につきましては3BOX(相当分PACK数)までとさせていただきます。\n※多くのお客様のお手元に届くように、ご理解とご協力をよろしくお願いいたします。\n※当日の状況によっては、購入数制限を変更する場合がございます。\nグッズ購入待機列について\n購入待機列についての注意事項\n・会場周辺は公共の場所です。 前日深夜からの徹夜待ち・早朝からの待機は近隣へのご迷惑となりますのでお止めください。\n・グッズ購入列の形成はスタッフの指示によって行います。整列、列移動についてはスタッフの指示にしたがっていただくようお願いいたします。\n・会場内での仕切り行為、場所取り、割り込み、危険行為等、他のお客様のご迷惑となる行為を禁止します。\n・スタッフによる整列開始前に形成された待機列等に関しては無効となります。\n・混雑状況によっては整理券配布を実施する可能性がございます。"
+            },
+            {
+              "title": "埼玉场CD特典与抽选",
+              "text_zh": "埼玉场购买BanG Dream!相关CD或Blu-ray每满2,000日元赠特制Logo贴纸1张，并可参加1次抽选，奖品为MyGO!!!!!全员亲笔签名B2海报；抽选最多20次，中奖后即结束，签名奖品仅寄送日本国内。",
+              "evidence_ja": "CD販売（埼玉公演）\n会場購入特典が決定！\n会場のCD・Blu-ray販売ブースにて、BanG Dream!関連商品(CD,Blu-ray商品)をご購入いただいたお客様へ MyGO!!!!!の「迷子集会」出張版 第三弾 特製ロゴステッカー（全1種）をプレゼントいたします。\nさらに！ BanG Dream!関連商品(CD,Blu-ray商品)2,000円(税込)ご購入ごとに1回、MyGO!!!!!メンバー全員の直筆サイン入りポスターが当たる抽選会にご参加いただけます。\n特典受取方法\nBanG Dream!関連商品（CD,Blu-ray商品）を会場にて2,000円(税込)ご購入ごとにMyGO!!!!!の「迷子集会」出張版 第三弾特製ロゴステッカー（全1種）を1枚その場でお渡しさせていただきます。\n※1会計での特典のお渡し上限はございません。\n※特典は会場先着順(整列)で無くなり次第終了となります。予めご了承ください。\n【注意事項】\n※抽選会でご当選された場合に関しても、MyGO!!!!!の「迷子集会」出張版 第三弾 特製ロゴステッカー（全1種）は対象商品2,000円（税込）ご購入ごとに1枚をお渡しさせていただきます。\n※いかなる場合であっても不良品以外の商品のキャンセル・返品はできません。また当日の特典の交換もできません。\n※特典をお受け取りの際は、必ずその場で枚数をご確認ください。\nお受け取り後に不足などをお申し出いただいても、ご対応いたしかねますのであらかじめご了承ください。\n※特典物は包装がない状態でお渡しします。予めご了承ください。\n※本特典の譲渡、転売は禁止とさせていただきます。\n※本キャンペーンに関しまして、不正に特典を受け取っていることが判明しました場合、今後のサービス利用を制限させていただく場合がございます。\n抽選会詳細\nBanG Dream!関連商品(CD,Blu-ray商品)を2,000円(税込)ご購入ごとに1回、MyGO!!!!!メンバー全員の直筆サイン入りポスターが当たる抽選会にご参加いただけます。\n《景品》\nメンバー全員の直筆サイン入りB2告知ポスター(MyGO!!!!! 3rd Album「致並跡」)\n【注意事項】\n※抽選回数は20回までとさせていただきます。\n※抽選に当選された場合、抽選残数が残っていた場合でも抽選は終了となります。\n※いかなる場合であっても不良品以外の商品のキャンセル・返品はできません。また当日の特典の交換もできません。\n※抽選会にて直筆サイン入り特典物がご当選されました場合、景品は後日発送の為、お客様情報（お名前・住所・電話番号）を控えさせていただきます。予めご了承ください。\n※直筆サイン入り特典物の発送は日本国内に限らせていただきます。当選後に、発送先が海外であることが判明した場合には、当該当選を無効とさせていただきます。"
+            },
+            {
+              "title": "埼玉场餐车",
+              "text_zh": "埼玉场会场停车场设餐车，2026年8月8日11:00至18:00左右营业；食物请尽快食用、不要带走，垃圾投入餐车旁垃圾箱。",
+              "evidence_ja": "キッチンカー（埼玉公演）\n会場にキッチンカーの出店が決定。ぜひお立ち寄りください。\n出店場所\n鴻巣市文化センター クレアこうのす 併設駐車場\n販売日時\n2026年8月8日(土) 11:00〜18:00頃\n注意事項\n※出店情報は予告なく変更になる場合がございます。\n※メニューと価格は変更になる可能性がございます。\n※写真と実際の商品は若干異なる場合がございます。\n※当日はお早めにお召し上がりください。\n※食品のお持ち帰りはしないでください。\n※お食事後のゴミは、キッチンカー横のゴミ箱へお入れください。"
+            },
+            {
+              "title": "现场注意事项",
+              "text_zh": "场内不售酒精且禁止携带酒精入场；不接受礼物和粉丝信，也不设礼物箱；不接受祝贺花篮与后台花。须遵守工作人员指示，违规可被要求退场且不退票。",
+              "evidence_ja": "・会場内ではアルコール販売無し、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。\n・上記の注意事項の他にも、会場やイベントその他の状況により演出の妨げや、\n周りのお客様のご迷惑になると判断した場合は、スタッフからお声がけさせていただきます。その際は指示に従っていただきますようお願いいたします。\n係員の指示に従わず自ら混乱を招き怪我など生じた場合、主催者・会館及び出演者は、一切の責任を負いません。\n・係員の指示に従っていただけない場合は退場処分とさせていただくこともございます。その際のチケット代金の払い戻しは一切いたしかねます。\n以上の事が守られず器物破損及び事故につながる危険な場合は、公演を一時中断、もしくは中止させていただきますので、予めご了承ください。\n以上の対策を講じ、お客様のご協力のもと、安全にイベントを開催いたします。\n主催：株式会社ブシロードミュージック\nお祝い花について\n本公演でのスタンド花・楽屋花の受付は実施いたしません。"
+            }
+          ]
         }
       },
       {
@@ -34052,7 +34449,7 @@
         "source_url": "https://bushiroad-creative.com/topics/104468/",
         "title": "BanG Dream! × アトレ秋葉原 POP UP STORE 2026",
         "first_seen_at": "2026-10-27T22:20:00.827Z",
-        "last_seen_at": "2026-11-03T20:05:02.730Z",
+        "last_seen_at": "2026-12-16T18:48:23.454Z",
         "changed_at": "2026-10-27T22:20:00.827Z",
         "content_hash": "25c8e656efd8e6095aea556d7dd1f9f7ccede953a087ebfa9449c7b7007c5beb",
         "related_event_ids": [],
@@ -34187,16 +34584,66 @@
         "activity": {
           "kind": "offline",
           "state": "needs_review",
-          "title_zh": "BanG Dream! × atré秋叶原 2026快闪店",
-          "summary_zh": "2026年9月18日至10月1日在atré秋叶原1馆2楼活动区举办快闪店，配有馆内联动广播与装饰。公告对9月18日至23日设置了事前抽选及mogily整理券安排，不能标为全期自由入场。",
+          "title_zh": "BanG Dream! × atré秋叶原 POP UP STORE 2026",
+          "summary_zh": "2026年9月18日至10月1日10:00至21:00在atré秋叶原1馆2楼活动区举办快闪店，并有馆内联动广播与装饰。9月18日至23日仅事前抽选中签者可凭mogily整理券入场，先着整理券受理已因事前抽选满额取消；9月24日起视拥挤情况也可能发放当日先着整理券。活动期间在atré秋叶原1／2馆指定店铺每消费500日元（含税）可随机获赠1张原创杯垫，共5种。",
           "source_hash": "512271fcacff1c3d50f0d0cdacb0d710a78105636435a295ccd1e675297b1dab",
           "model": "source-reviewed",
-          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；已对照原文翻译并复核",
+          "reason": "缺少对应场馆的完整日期原句；报名方式或时刻缺少原文依据，暂不用于行程匹配；候选的举办日期、地点、抽选日程、先着整理券取消、入场限制、赠品、限购与付款等信息均与原文一致，未发现夸大或错译。",
           "rules": [
             {
-              "title": "首段入场限制",
-              "text_zh": "9月18日至23日只允许事前抽选中签者入场；全部整理券叫号结束后才可能开放自由入场，不能保证开放。",
+              "title": "举办时间与地点",
+              "text_zh": "2026年9月18日至10月1日每日10:00至21:00，在atré秋叶原1馆2楼活动区举办；快闪店时间可能随atré秋叶原1馆营业时间变更，周边贩售起止时间也可能视当日情况变更。",
+              "evidence_ja": "2026年9月18日(金)～10月1日(木)\n各日程 10:00～21:00\nアトレ秋葉原1 2Fイベントスペース"
+            },
+            {
+              "title": "馆内装饰与广播",
+              "text_zh": "期间馆内外有TV动画「BanG Dream! ゆめ∞みた」新绘插图及「BanG Dream! Our Notes」成员的特别装饰；馆内播放Our Notes全5支乐队乐曲，并有每队1名、共5名声优本人新录旁白。",
+              "evidence_ja": "期間中、TVアニメ「バンドリ！ ゆめ∞みた」の描き下ろしイラストや、「バンドリ！アワーノーツ」に登場するメンバーたちがアトレ秋葉原の館内外をジャック！"
+            },
+            {
+              "title": "指定店铺消费赠杯垫",
+              "text_zh": "期间在atré秋叶原1／2馆指定店铺每消费500日元（含税），随机赠送1张atré秋叶原原创杯垫，共5种；结账时须向店员说明要领取原创特典。图案不可选，数量有限，送完即止；部分店铺不参加，代金券、邮票类、IC卡充值及公共费用付款不计入。",
+              "evidence_ja": "期間中、アトレ秋葉原1／アトレ秋葉原2の対象ショップで500円（税込）お買い上げごとに、アトレ秋葉原オリジナルコースターをランダムで1枚プレゼント！\nコースターは全5種。お会計の際に、レジスタッフへ「オリジナル特典ください」とお伝えください。"
+            },
+            {
+              "title": "9月18日至23日入场限制",
+              "text_zh": "9月18日至23日仅事前抽选中签者可入场，并使用数字整理券系统mogily实行整理券入场制；该期间购买周边必须取得整理券。全部整理券叫号结束后可能开放自由入场，但不保证。",
               "evidence_ja": "※2026年9月18日(金)～23日(水・祝)の期間は事前抽選にご当選された方のみご入場いただけます。"
+            },
+            {
+              "title": "事前抽选日程",
+              "text_zh": "事前抽选对象日为9月18日至23日；抽选受理约于9月13日22:30开始、9月15日23:59结束，结果约于9月16日19:00公布。须由到场者本人报名；不用LINE者将通过电子邮件接收通知。",
+              "evidence_ja": "【事前抽選受付対象日：9月18日(金)～9月23日(水・祝)】\n抽選受付開始：9月13日(日) 22:30頃\n抽選受付終了：9月15日(火) 23:59頃\n抽選結果発表：9月16日(水) 19:00頃"
+            },
+            {
+              "title": "先着整理券取消",
+              "text_zh": "原定先着整理券仅在事前抽选后仍有名额时受理；因事前抽选整理券已达定员，先着整理券受理取消。",
+              "evidence_ja": "事前抽選整理券の抽選結果発表後に定員枠に空きがある場合のみ、先着整理券の受付をさせていただきます。 →事前抽選整理券のみで定員に達したため、先着整理券の受付は中止となりました。"
+            },
+            {
+              "title": "9月24日起的整理券",
+              "text_zh": "9月24日起也可能视拥挤情况通过mogily发放当日先着整理券；如发放，将在Bushiroad活动周边及售罄信息官方X账号@Bushi_goods公布。",
+              "evidence_ja": "9月24日(木)以降の日程も、混雑状況により「mogily」を使用した当日先着整理券を配布する可能性がございます。\n整理券配布を行う場合は、ブシロード イベントグッズ＆完売情報 公式X（ @Bushi_goods ）にてお知らせいたします。"
+            },
+            {
+              "title": "整理券注意事项",
+              "text_zh": "整理券须由到场者本人取得，不保证能购买或有库存；严禁转让、转卖，不正当使用可能被拒绝贩售。请按券面集合时间参考到场，实际时间可能因当日贩售情况前后变动。",
+              "evidence_ja": "・入場整理券は必ずご来場されるご本人様が取得されるようお願いいたします。\n・入場整理券は購入や在庫の確約をするものではございません。\n・入場整理券の譲渡や転売は一切禁止とさせていただきます。\n・入場整理券の不正使用などが発覚した場合は販売をお断りさせていただく可能性がございます。"
+            },
+            {
+              "title": "库存与限购",
+              "text_zh": "9月18日至23日新商品库存按日分配贩售，每日数量有限，售完即止。限购为每笔结账每种新商品最多1件，抽选类新商品最多1整盒（或相当于1盒的包数）；不同角色、不同尺寸视为不同商品。限购可能不经预告解除。",
+              "evidence_ja": "【購入制限】\n・1会計につき新商品 各種1点まで\n・トレーディング新商品： 1BOX（1BOX相当のPACK数量まで）\n※キャラクター違い、サイズ違い商品は別商品とさせていただきます。"
+            },
+            {
+              "title": "付款方式",
+              "text_zh": "可使用现金、各类信用卡、QuickPay、iD、乐天Edy、WAON、nanaco、交通系电子货币，以及d払い、PayPay、auPAY、乐天Pay、Jcoin、支付宝、微信支付；仅限一次性付款。无现金付款可能因通信情况无法使用，排队时结账可能耗时。",
+              "evidence_ja": "・現金\n・クレジットカード各種\n・電子マネー【QuickPay、 iD、楽天Edy、WAON、nanaco、交通系電子マネー】\n・バーコード決済【d払い、PayPay、auPAY、楽天ペイ、Jcoin、ALIPAY、WeChatPAY】\n※お支払い方法は「一括払い」のみとさせていただきます。"
+            },
+            {
+              "title": "退换货与商品变更",
+              "text_zh": "除初期不良或主办方责任造成的缺损、破损外，不接受退换货；不良品原则上仅在购买当日于会场凭收据处理。商品可能在其他活动或网店贩售，设计、规格可能变更，也可能不经预告变更或停止贩售。",
+              "evidence_ja": "・ご購入いただいた商品の初期不良、または当社の責による商品の欠損・破損を除き、返品・交換には応じられません。\n・商品のデザイン・仕様は変更となる場合がございます。予めご了承ください。\n・予告なく変更・販売中止となる場合があります、予めご了承ください。\n・不良品の交換は原則として、お買い上げいただいた当日、会場でのみ対応させていただきます。交換の際はレシートが必要となります。"
             }
           ]
         }
@@ -34207,7 +34654,7 @@
         "source_url": "https://bushiroad-creative.com/topics/106228/",
         "title": "Ave Mujica 7th LIVE「Virtus」開催記念 BanG Dream! STORE 連動キャンペーン",
         "first_seen_at": "2026-10-27T21:57:21.961Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:48:23.454Z",
         "changed_at": "2026-10-27T21:57:21.961Z",
         "content_hash": "ffc67afbd64b78595590b8594c6d3aa7aba275e709269b13506ee696be4bd38e",
         "related_event_ids": [
@@ -34264,7 +34711,7 @@
         "source_url": "https://bushiroad-creative.com/topics/104688/",
         "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 ニジガク☆ポリスフェア in ゲーマーズ",
         "first_seen_at": "2026-10-27T21:54:41.782Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:48:23.454Z",
         "changed_at": "2026-10-27T21:57:21.961Z",
         "content_hash": "6c594edec532bcfb6495ddb3a6bf80c4678d1ad6ae9fd79dae5fad7c79e8aec0",
         "related_event_ids": [
@@ -34508,7 +34955,7 @@
         "source_url": "https://bushiroad-creative.com/topics/104208/",
         "title": "少女☆歌劇 レヴュースタァライト 9周年記念フェア ～L’Étoile innocente～",
         "first_seen_at": "2026-10-27T21:54:41.782Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:48:23.454Z",
         "changed_at": "2026-10-27T21:57:21.961Z",
         "content_hash": "2d35f5a4ba6935db99de37aefa6b8984713795fc4f6ecee32dcedd4640680de8",
         "related_event_ids": [
@@ -34652,19 +35099,19 @@
       }
     ],
     "monitoring": {
-      "checked_at": "2026-12-16T18:41:04.775Z",
+      "checked_at": "2026-12-16T18:48:23.454Z",
       "sources": [
         {
           "id": "bang-dream-live",
           "name": "BanG Dream! Live / Event",
           "url": "https://bang-dream.com/events/",
-          "state": "success",
-          "last_attempt_at": "2026-12-16T18:32:23.199Z",
+          "state": "partial",
+          "last_attempt_at": "2026-12-16T18:43:58.738Z",
           "last_success_at": "2026-12-16T18:32:23.199Z",
-          "pages": 39,
-          "discovered": 39,
-          "deferred": 0,
-          "retained": 5,
+          "pages": 40,
+          "discovered": 41,
+          "deferred": 1,
+          "retained": 4,
           "issues": []
         },
         {
@@ -34685,12 +35132,12 @@
           "name": "Bushiroad Creative",
           "url": "https://bushiroad-creative.com/",
           "state": "success",
-          "last_attempt_at": "2026-12-16T18:32:23.199Z",
-          "last_success_at": "2026-12-16T18:32:23.199Z",
-          "pages": 5,
-          "discovered": 5,
+          "last_attempt_at": "2026-12-16T18:48:23.454Z",
+          "last_success_at": "2026-12-16T18:48:23.454Z",
+          "pages": 6,
+          "discovered": 6,
           "deferred": 0,
-          "retained": 3,
+          "retained": 2,
           "issues": []
         },
         {
@@ -34957,9 +35404,8 @@
         "35517508cbd07a8f008e9faf",
         "2f1c6028ffd8703477e6a01e",
         "4f3fd300a004b4d74a31d2e6",
-        "609276e522d1cc05a03f3995",
+        "a73cada99860ec2d84cd60b2",
         "d7aa807ac7272d64679c41dc",
-        "ff8ed48f453e5c6d3cb7c48d",
         "3e4377f79d9b13a6cabd2406",
         "460293924341f571b3abae18",
         "63e9f9ae966e1ff95609391c",
@@ -34967,7 +35413,6 @@
         "b0b1dd28461a3857a1fb917a",
         "b2f9cf322c26af286926d3b7",
         "b4ecb38087da7c5d83354e73",
-        "3343638c4bc492da6585902d",
         "a216c08c0bdd5b5a38f27d1b"
       ]
     }
