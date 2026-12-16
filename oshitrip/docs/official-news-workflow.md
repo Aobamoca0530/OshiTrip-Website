@@ -193,6 +193,24 @@ Muse（`provider=muse`）使用 `MODEL_API_KEY`、默认模型 `muse-spark-1.3`�
 
 手动运行同一个工作流并勾选 `validate_only` 时，完整执行采集和维护校验，但不推送数据；虹咲未完整取得正文会让验证步骤失败。普通每日运行保留失败来源状态并允许其他已校验来源更新。报告附件保留 14 天。2026-10-29 本机独立无头 Edge 实测仍返回 HTTP 403，不能把应用内浏览器成功推广为本机或云端定时任务成功；云端结果需以实际工作流报告为准。
 
+## 浏览器正文导入（采集器不可达来源）
+
+当采集器（含普通模式临时浏览器）因网络出口被官方站点拒绝（例如云端 IP 对 lovelive-anime.jp 返回 403、代理隧道失败），而维护者在真实浏览器中能正常打开同一官方页面时，可用 `scripts/import-browser-observations.mjs` 把实际读到的正文导入观察缓存，再走与采集正文完全相同的翻译、独立复核、证据校验和回放发布流程。这不是绕过访问控制：只导入浏览器中无需登录、无验证码即可正常读取的已配置官方来源页面；遇到登录墙、验证码或风险提示立即停止，不切换身份、代理或请求特征重试。
+
+输入为 JSON 数组，每条包含 `source_id`、`source_url`、`title`、`body_text`、`observed_at`、`via`：
+
+```sh
+node scripts/import-browser-observations.mjs <input.json> [--dry-run]
+```
+
+诚实性边界：
+
+- `body_text` 只能是实际在浏览器中读到的正文行（标题、日期、场地、预约方式等逐字行），不得凭记忆、摘要或图片补写未读到的内容；读不到的字段保持缺失，后续按证据门槛保留待审核。
+- URL 必须通过 `scripts/crawler/sources.json` 对应来源的 `allowedUrl` 校验（域名、路径、查询参数规则），未知来源或越界 URL 直接拒绝导入。
+- `content_hash` 按采集器同法以 `sha256(body_text)` 计算，复核记录仍绑定该指纹；正文行变化即失效，不复用旧批准。
+- 每条记录保留实际读取时间 `observed_at` 与读取途径 `via`（导入后记为 `imported_via`）；`report.json` 中对应来源标记 `transport: "browser-import"`、`robots: "not-checked"`，不冒充采集器抓取成功，也不刷新其他来源的核实时间。
+- 导入只把条目放入 `assistant-queue.json` 待翻译复核，不自动批准、不直接生成正式活动；`--dry-run` 只校验不写文件。
+
 ## 定向复查、附券商品与 IP 分类（流程 1.1.0）
 
 1. 完整例行采集仍使用 `pnpm maintain:public`。复查单一来源可执行 `pnpm maintain:public --source=liella-official`；只能选择已启用来源，不能和 `--replay` 混用。需要本地已有 observations/report。定向采集沿用普通浏览器、robots、频率和页面预算；固定跟踪详情优先于发现链接。其他来源的正文及每来源报告保留原时间，不能因补抓一个来源而刷新整个站群的核实日期。源站 401/403/429 停止该轮同域访问。
