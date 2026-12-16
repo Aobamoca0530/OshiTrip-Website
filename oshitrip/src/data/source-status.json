@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:07:30.422Z",
+  "checked_at": "2026-12-16T18:16:26.003Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -18,13 +18,13 @@
       "id": "bang-dream-news",
       "name": "BanG Dream! 新闻",
       "url": "https://bang-dream.com/news/",
-      "state": "empty",
-      "last_attempt_at": "2026-12-16T18:04:24.463Z",
-      "last_success_at": "2026-12-16T18:04:24.463Z",
-      "pages": 0,
-      "discovered": 0,
+      "state": "success",
+      "last_attempt_at": "2026-12-16T18:16:26.003Z",
+      "last_success_at": "2026-12-16T18:16:26.003Z",
+      "pages": 3,
+      "discovered": 3,
       "deferred": 0,
-      "retained": 2,
+      "retained": 0,
       "issues": []
     },
     {
@@ -244,7 +244,6 @@
     "7fb8374c1820845098ac43d8",
     "a2c6c7774c4e55e34d6bb04b",
     "c09a0d4615311cd599a17596",
-    "c4dc5d9315ddf8db9eb9a6fa",
     "ed883c3036aa0cad56f4feb3",
     "6c22247413ff4d8c2c212b09",
     "d507a8397d5b899272b84600",
@@ -346,7 +345,6 @@
     "056bc7026c1178cd372bd3f4",
     "750b3c12f1bb5fec5dbbb9f2",
     "a216c08c0bdd5b5a38f27d1b",
-    "fc5d725cc12f30d3100d6299",
-    "560b515e77e2945704b3683d"
+    "fc5d725cc12f30d3100d6299"
   ]
 }

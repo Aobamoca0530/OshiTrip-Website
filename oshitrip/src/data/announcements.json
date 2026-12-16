@@ -2285,7 +2285,7 @@
     "source_url": "https://bang-dream.com/news/2485/",
     "title": "映画「BanG Dream! Ave Mujica prima aurora」Blu-ray発売記念 オーディオ・ビジュアルフェア開催",
     "first_seen_at": "2026-12-16T14:36:50.572Z",
-    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T18:16:26.003Z",
     "changed_at": "2026-12-16T14:36:50.572Z",
     "content_hash": "186eda921b7dfe8edd449499bd5280b3e2a62ce7ae71e96c848a6326fec10f9e",
     "related_event_ids": [],
@@ -8865,6 +8865,17 @@
         "kind": "merchandise"
       }
     ],
+    "event_identity": {
+      "id": "auto-7d8c4e716fb8a6fc",
+      "slug": "official-7d8c4e716fb8a6fc",
+      "venues": [
+        {
+          "id": "auto-7d8c4e716fb8a6fc-venue-b11e992257",
+          "name": "パシフィコ横浜 会議センターメインホール",
+          "start_date": "2026-09-27"
+        }
+      ]
+    },
     "activity": {
       "kind": "live",
       "state": "ready",
@@ -8936,17 +8947,6 @@
         "model": "source-reviewed",
         "reason": "现场谈话活动、日期场馆、两部时刻、票价与一般发售条件均与正文一致，未混淆发售日与活动日，也未擅自推断正文外信息。"
       }
-    },
-    "event_identity": {
-      "id": "auto-7d8c4e716fb8a6fc",
-      "slug": "official-7d8c4e716fb8a6fc",
-      "venues": [
-        {
-          "id": "auto-7d8c4e716fb8a6fc-venue-b11e992257",
-          "name": "パシフィコ横浜 会議センターメインホール",
-          "start_date": "2026-09-27"
-        }
-      ]
     },
     "image_readings": []
   },
@@ -12032,7 +12032,7 @@
     "source_url": "https://bang-dream.com/news/2441/",
     "title": "映画ムジカ、アワーノーツにてアニメイト池袋本店北館1Fでの特別展示が決定！",
     "first_seen_at": "2026-10-27T21:54:41.782Z",
-    "last_seen_at": "2026-11-03T19:51:01.164Z",
+    "last_seen_at": "2026-12-16T18:16:26.003Z",
     "changed_at": "2026-10-27T21:54:41.782Z",
     "content_hash": "cd30ab4049f12491af787a0c4cd005a99dc8d160ec5fa0844156a8090ec66181",
     "related_event_ids": [

@@ -1,7 +1,7 @@
 {
   "formatVersion": 4,
-  "revision": "290b375cf5bd845371bc290217d3d00668b0b732803037821a6d82aec95297bb",
-  "publishedAt": "2026-12-16T18:15:32.874Z",
+  "revision": "41ff6f64f14c54c2344e7642be342f1eb168d8fac90bd00bc80c242101de507b",
+  "publishedAt": "2026-12-16T18:17:03.784Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25229,7 +25229,7 @@
         "source_url": "https://bang-dream.com/news/2485/",
         "title": "映画「BanG Dream! Ave Mujica prima aurora」Blu-ray発売記念 オーディオ・ビジュアルフェア開催",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T14:36:50.572Z",
+        "last_seen_at": "2026-12-16T18:16:26.003Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "186eda921b7dfe8edd449499bd5280b3e2a62ce7ae71e96c848a6326fec10f9e",
         "related_event_ids": [],
@@ -33981,7 +33981,7 @@
         "source_url": "https://bang-dream.com/news/2441/",
         "title": "映画ムジカ、アワーノーツにてアニメイト池袋本店北館1Fでの特別展示が決定！",
         "first_seen_at": "2026-10-27T21:54:41.782Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:16:26.003Z",
         "changed_at": "2026-10-27T21:54:41.782Z",
         "content_hash": "cd30ab4049f12491af787a0c4cd005a99dc8d160ec5fa0844156a8090ec66181",
         "related_event_ids": [
@@ -34008,7 +34008,7 @@
       }
     ],
     "monitoring": {
-      "checked_at": "2026-12-16T18:07:30.422Z",
+      "checked_at": "2026-12-16T18:16:26.003Z",
       "sources": [
         {
           "id": "bang-dream-live",
@@ -34027,13 +34027,13 @@
           "id": "bang-dream-news",
           "name": "BanG Dream! 新闻",
           "url": "https://bang-dream.com/news/",
-          "state": "empty",
-          "last_attempt_at": "2026-12-16T18:04:24.463Z",
-          "last_success_at": "2026-12-16T18:04:24.463Z",
-          "pages": 0,
-          "discovered": 0,
+          "state": "success",
+          "last_attempt_at": "2026-12-16T18:16:26.003Z",
+          "last_success_at": "2026-12-16T18:16:26.003Z",
+          "pages": 3,
+          "discovered": 3,
           "deferred": 0,
-          "retained": 2,
+          "retained": 0,
           "issues": []
         },
         {
@@ -34253,7 +34253,6 @@
         "7fb8374c1820845098ac43d8",
         "a2c6c7774c4e55e34d6bb04b",
         "c09a0d4615311cd599a17596",
-        "c4dc5d9315ddf8db9eb9a6fa",
         "ed883c3036aa0cad56f4feb3",
         "6c22247413ff4d8c2c212b09",
         "d507a8397d5b899272b84600",
@@ -34355,8 +34354,7 @@
         "056bc7026c1178cd372bd3f4",
         "750b3c12f1bb5fec5dbbb9f2",
         "a216c08c0bdd5b5a38f27d1b",
-        "fc5d725cc12f30d3100d6299",
-        "560b515e77e2945704b3683d"
+        "fc5d725cc12f30d3100d6299"
       ]
     }
   }

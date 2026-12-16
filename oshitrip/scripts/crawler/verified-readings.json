@@ -10716,5 +10716,45 @@
         "※未就学児入場不可"
       ]
     }
+  },
+  "https://bang-dream.com/news/2469/": {
+    "source_hash": "d1b1d9d38f134ef3172fa51fe71c9a00d44fa1743bc60efcbb7aea90ba56c6e1",
+    "reading": {
+      "offline": false,
+      "kind": "offline",
+      "uncertain": true,
+      "title_zh": "MyGO!!!!! 10th LIVE举办纪念：演唱会影像免费公开「いまをたたえて」",
+      "summary_zh": "为纪念2027年4月MyGO!!!!! 10th LIVE，在官方YouTube频道限时免费公开历次演唱会影像，属线上配信，无现场活动。",
+      "category": "音乐和声优活动",
+      "franchise_ids": [
+        "bang-dream",
+        "mygo"
+      ],
+      "rules": [
+        {
+          "title": "公开方式",
+          "text_zh": "在MyGO!!!!!官方YouTube频道分期免费公开1st、3rd、4th LIVE影像。",
+          "evidence_ja": "MyGO!!!!!公式YouTubeチャンネルにてMyGO!!!!!のライブ映像一挙無料公開が決定。"
+        }
+      ],
+      "venues": [],
+      "booking": {
+        "method": "尚未公布",
+        "opens_at": null,
+        "closes_at": null,
+        "evidence_ja": "",
+        "note_zh": "线上配信，无现场报名。",
+        "applies_to_all_venues": false
+      },
+      "cancelled": false
+    },
+    "review": {
+      "approved": true,
+      "reason": "原文明确为在MyGO!!!!!官方YouTube频道免费公开既往LIVE影像，属线上配信而非线下活动，offline=false判断正确；标题、摘要及公开方式译文与原文一致，未虚构现场场馆或报名信息。",
+      "evidence_ja": [
+        "2027年4月の MyGO!!!!! 10th LIVE「僕たちのいまを越えて」 の開催を記念して、MyGO!!!!!公式YouTubeチャンネルにてMyGO!!!!!のライブ映像一挙無料公開が決定。",
+        "MyGO!!!!!公式YouTubeチャンネルにてMyGO!!!!!のライブ映像一挙無料公開が決定。"
+      ]
+    }
   }
 }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "fb93fe8a30a8c2dad6336223639c6b3017467cfc78e3e0710fa85c748b7d8b10",
-  "publishedAt": "2026-12-16T18:15:32.874Z",
+  "revision": "a26aa6313bede9e93efdb3bc226ce4213b17dc285bba03b5136033195d80b33b",
+  "publishedAt": "2026-12-16T18:17:03.784Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -24022,7 +24022,7 @@
         "source_url": "https://bang-dream.com/news/2485/",
         "title": "映画「BanG Dream! Ave Mujica prima aurora」Blu-ray発売記念 オーディオ・ビジュアルフェア開催",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T14:36:50.572Z",
+        "last_seen_at": "2026-12-16T18:16:26.003Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "186eda921b7dfe8edd449499bd5280b3e2a62ce7ae71e96c848a6326fec10f9e",
         "related_event_ids": [],
@@ -28908,7 +28908,7 @@
         "source_url": "https://bang-dream.com/news/2441/",
         "title": "映画ムジカ、アワーノーツにてアニメイト池袋本店北館1Fでの特別展示が決定！",
         "first_seen_at": "2026-10-27T21:54:41.782Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:16:26.003Z",
         "changed_at": "2026-10-27T21:54:41.782Z",
         "content_hash": "cd30ab4049f12491af787a0c4cd005a99dc8d160ec5fa0844156a8090ec66181",
         "related_event_ids": [
