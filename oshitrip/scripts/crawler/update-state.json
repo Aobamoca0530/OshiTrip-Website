@@ -255,11 +255,11 @@
       "projects": [
         "bang-dream"
       ],
-      "signature": "b19f666eff56e97295d6767764de3ca889a30732d3bb1f4595e48bd35a20c388",
-      "first_seen_on": "2026-10-31",
+      "signature": "068850db7a9dd4059c923b8ac9897aa68f426267a86caeabf6394128c9674352",
+      "first_seen_on": "2026-12-16",
       "burst_day": null,
       "pending": false,
-      "reason": "列表新增且未收录"
+      "reason": "列表标题或日期变化"
     },
     "https://bushiroad-creative.com/topics/104688/": {
       "source_id": "bushiroad-creative",
@@ -464,9 +464,9 @@
       "projects": [
         "starlight"
       ],
-      "signature": "e21676b476a42b460c6aac2fdfdb54a1b797a473754b9105c6a7a259894f65de",
-      "first_seen_on": "2026-11-17",
-      "burst_day": "2026-11-17",
+      "signature": "36c68a4fd9e36a00befcd3385d81eb83d8d6380555a139eace3ec8f8f50ef7af",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
       "pending": false,
       "reason": "列表标题或日期变化"
     },
@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-11-17",
+      "first_seen_on": "2026-12-16",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -1910,25 +1910,153 @@
       "burst_day": "2026-11-17",
       "pending": false,
       "reason": "列表新增且未收录"
+    },
+    "https://bang-dream.com/events/millsage_2nd/": {
+      "source_id": "bang-dream-live",
+      "projects": [
+        "millsage"
+      ],
+      "signature": "f46a2bd2ccd053ebe4405b5b3318b8355c7ef6863ba03133b3b24d64f4dbcf6d",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://bang-dream.com/events/ikka-dumb-rock_2nd/": {
+      "source_id": "bang-dream-live",
+      "projects": [
+        "ikka-dumb-rock"
+      ],
+      "signature": "fa8998f94731781751c97f7bdd69ee3ee4a6f5f84c98340b65953ebffec04fc5",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://bang-dream.com/events/megavegas2027/": {
+      "source_id": "bang-dream-live",
+      "projects": [
+        "raise-a-suilen"
+      ],
+      "signature": "9a4ab1ef1f781b2f17c4c0c585aeb11ec319bf20ed5a12330d0dbc44de3adb5e",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://bang-dream.com/news/2485/": {
+      "source_id": "bang-dream-news",
+      "projects": [
+        "ave-mujica"
+      ],
+      "signature": "1c66fd8fffa9207d138dba739b97955d9527ad173fa1aa187e4f6a0ad80048fc",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://bang-dream.com/news/2469/": {
+      "source_id": "bang-dream-news",
+      "projects": [
+        "mygo"
+      ],
+      "signature": "d50f4143b25b4230d2ba48c0c0153a8172cd0942f6efc83662c7fc336bf2737b",
+      "first_seen_on": "2026-12-16",
+      "burst_day": null,
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://bushiroad-creative.com/topics/107867/": {
+      "source_id": "bushiroad-creative",
+      "projects": [
+        "lovelive"
+      ],
+      "signature": "e5386541a1d8269e8fd0493c239265e27de8df0aa8d6ed0ebbb2d4b5e9559e7b",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://revuestarlight.com/news/11347/": {
+      "source_id": "starlight-news",
+      "projects": [
+        "starlight"
+      ],
+      "signature": "1d4e8ea156e157cba15e11e2fcae147696c7f873c4bd50beedea1d876a999d76",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://revuestarlight.com/news/11352/": {
+      "source_id": "starlight-news",
+      "projects": [
+        "starlight"
+      ],
+      "signature": "6c081c058274217150b17f7447a48b3e49e5f85cece1e3067dcb8cdc61e450cd",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://revuestarlight.com/news/11338/": {
+      "source_id": "starlight-news",
+      "projects": [
+        "starlight"
+      ],
+      "signature": "f18e2df30027ac39ea965adb6819145b25a964091ed2258474e59d0b2181a9d6",
+      "first_seen_on": "2026-12-16",
+      "burst_day": null,
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://revuestarlight.com/event/11346/": {
+      "source_id": "starlight-events",
+      "projects": [
+        "starlight"
+      ],
+      "signature": "1d3db53e43bcd0809e49e5045f8a0d1b32791acae2abb166beaf424202f2bd54",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
+    },
+    "https://revuestarlight.com/event/11343/": {
+      "source_id": "starlight-events",
+      "projects": [
+        "starlight"
+      ],
+      "signature": "b1f92dc39ea8f431ed96602df5ad99a2549922c76aec5671a249c1703d8507c4",
+      "first_seen_on": "2026-12-16",
+      "burst_day": "2026-12-16",
+      "pending": false,
+      "reason": "列表新增且未收录"
     }
   },
   "daily_usage": {
-    "day": "2026-11-17",
+    "day": "2026-12-16",
     "projects": {
+      "millsage": [
+        "https://bang-dream.com/events/millsage_2nd/"
+      ],
+      "ikka-dumb-rock": [
+        "https://bang-dream.com/events/ikka-dumb-rock_2nd/"
+      ],
+      "raise-a-suilen": [
+        "https://bang-dream.com/events/megavegas2027/"
+      ],
+      "ave-mujica": [
+        "https://bang-dream.com/news/2485/"
+      ],
+      "lovelive": [
+        "https://bushiroad-creative.com/topics/107867/"
+      ],
       "starlight": [
-        "https://revuestarlight.com/event/11130/"
-      ],
-      "aqours": [
-        "https://www.lovelive-anime.jp/uranohoshi/live/live_detail.php?p=jimoai5th",
-        "https://www.lovelive-anime.jp/uranohoshi/live/live_detail.php?p=Wanted_Ghost"
-      ],
-      "liella": [
-        "https://www.lovelive-anime.jp/yuigaoka/live/live_detail.php?p=8thlivetour",
-        "www.lovelive-anime.jp:news:01_6815"
-      ],
-      "gakuen-idolmaster": [
-        "https://idolmaster-official.jp/news/01_20363",
-        "https://idolmaster-official.jp/news/01_20347"
+        "https://revuestarlight.com/news/11347/",
+        "https://revuestarlight.com/news/11352/",
+        "https://revuestarlight.com/event/11130/",
+        "https://revuestarlight.com/event/11346/",
+        "https://revuestarlight.com/event/11343/"
       ]
     }
   }

@@ -1,5 +1,517 @@
 [
   {
+    "id": "12a6373a5f39c4c7d3ad5c58",
+    "source_id": "bang-dream-live",
+    "source_url": "https://bang-dream.com/events/millsage_2nd/",
+    "title": "millsage LIVE 002",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "7d6587f56fceb5ebc94122e41355881ee32ae3b5b173c0c5b1c68aa3ebff63ce",
+    "related_event_ids": [
+      "auto-12a6373a5f39c4c7"
+    ],
+    "images": [
+      {
+        "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/06/26015213/997e065f-7541d84e-92a7d9d0-b6e01068.jpg",
+        "alt": "millsage LIVE 002",
+        "kind": "unknown"
+      }
+    ],
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "millsage LIVE 002",
+      "summary_zh": "millsage 单独演唱会 LIVE 002 于2027年5月13日、14日在东京花园剧场举行。最速先行抽选须使用 millsage 第2张单曲《白夜奏曲》初回生产分内附的申込券报名，票务详情后日公布。",
+      "rules": [
+        {
+          "title": "最速先行抽选资格",
+          "text_zh": "凭 millsage 第2张单曲《白夜奏曲》初回生产分内附的申込券，可报名票务最速先行抽选。",
+          "evidence_ja": "※ millsage 2nd Single「白夜奏曲」 初回生産分に封入の申込券でチケット最速先行抽選申込にご応募いただけます。"
+        },
+        {
+          "title": "票务详情未公布",
+          "text_zh": "票务详情将于后日公布，正文未公布报名期间与票价。",
+          "evidence_ja": "※チケットの詳細は後日公開いたします。"
+        }
+      ],
+      "source_hash": "999128113a1d4402587c9ebb210cc4e872e78b77029f79824468c86c16406eac",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场 Live，2027年5月13至14日与東京ガーデンシアター对应无误，最速先行抽选须凭第2张单曲初回生产分申込券、票务详情后日公布均忠实转述，未把商品信息混作活动日，报名期间与票价正确保留未公布，企划分类无误。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "500a1119098c7b7fcd3ef8c8",
+    "source_id": "starlight-news",
+    "source_url": "https://revuestarlight.com/news/11352/",
+    "title": "「少女☆歌劇 レヴュースタァライト -The MUSICAL-」の公演日程と劇場が決定！",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "3efbc5d6b928069de818649ab2f1c21051180afc8cb89ec1504dc7719abb31c5",
+    "related_event_ids": [],
+    "images": [],
+    "activity": {
+      "kind": "live",
+      "state": "needs_review",
+      "title_zh": "《少女☆歌剧 Revue Starlight -The MUSICAL-》新作舞台日程与剧场公布",
+      "summary_zh": "新作舞台《少女☆歌剧 Revue Starlight -The MUSICAL-》公布于5月8日至5月16日在天王洲银河剧场上演，但正文未标注年份，暂不生成行程日期。最速先行抽选申込券封入1月13日发售的 Blu-ray《遙かなるエルドラド》，其他详情于1月8日 Bushiroad 新春大发表会2027公布。",
+      "rules": [
+        {
+          "title": "公演日程与剧场",
+          "text_zh": "正文公布5月8日至5月16日在天王洲银河剧场上演，未标注年份。",
+          "evidence_ja": "日程：5月8日(土)〜5月16日(日)\n劇場：天王洲 銀河劇場"
+        },
+        {
+          "title": "最速先行抽选资格",
+          "text_zh": "最速先行抽选申込券封入1月13日发售的 Blu-ray《少女☆歌剧 Revue Starlight -The MUSICAL- 遙かなるエルドラド》。",
+          "evidence_ja": "チケット最速先行抽選申込券は1月13日(水)発売Blu-ray「少女☆歌劇 レヴュースタァライト -The MUSICAL- 遙かなるエルドラド」に封入！"
+        },
+        {
+          "title": "详情公布",
+          "text_zh": "其他详情于1月8日举行的 Bushiroad 新春大发表会2027公布。",
+          "evidence_ja": "その他詳細は1月8日(金)開催「ブシロード新春大発表会2027」にて発表！"
+        }
+      ],
+      "source_hash": "bf84c9db4de3df31cec2bb61693e24b058bff8538e061a563de695586abbfdaa",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；新作舞台的5月8日至16日、天王洲银河剧场、最速先行抽选申込券封入1月13日发售 Blu-ray 及详情公布安排均忠实于正文，未把 Blu-ray 发售日当作活动日。正文未标注年份，候选已标 uncertain 且 venues 为空、不生成行程日期，也未推断城市或报名期间，信息缺失处理恰当。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "新作舞台的5月8日至16日、天王洲银河剧场、最速先行抽选申込券封入1月13日发售 Blu-ray 及详情公布安排均忠实于正文，未把 Blu-ray 发售日当作活动日。正文未标注年份，候选已标 uncertain 且 venues 为空、不生成行程日期，也未推断城市或报名期间，信息缺失处理恰当。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "7fb8374c1820845098ac43d8",
+    "source_id": "starlight-events",
+    "source_url": "https://revuestarlight.com/event/11130/",
+    "title": "スタァライト九九組 オーケストラライブ“Starry Tales”",
+    "first_seen_at": "2026-10-28T18:14:42.476Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "9f134fe3468fa38595845989ea66d3ff1f73a26722fcceaff1c80257c594dbf4",
+    "related_event_ids": [
+      "auto-7fb8374c18208450"
+    ],
+    "images": [],
+    "event_identity": {
+      "id": "auto-7fb8374c18208450",
+      "slug": "official-7fb8374c18208450",
+      "venues": [
+        {
+          "id": "auto-7fb8374c18208450-venue-0921821fdf",
+          "name": "SGC HALL ARIAKE",
+          "start_date": "2027-01-23"
+        }
+      ]
+    },
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "Starlight 99组管弦乐演唱会“Starry Tales”",
+      "summary_zh": "2027年1月23日在东京 SGC HALL ARIAKE 举行昼场（13:30开演）与夜场（18:30开演），Starlight 99组与东京室内管弦乐团出演，每场约2小时20分。周边套票15,500日元、一般席11,000日元（含税）。舞台布局确定后释放席位的报名已于2026年12月14日23:59截止，抽选结果12月17日19:00后公布。",
+      "rules": [
+        {
+          "title": "票价",
+          "text_zh": "周边套票15,500日元（含税），一般席11,000日元（含税）；周边为非卖品管弦乐总谱与99组限定生写真9种套装，内容因场次而异。",
+          "evidence_ja": "・グッズ付きチケット：15,500円（税込）\n・一般席：11,000円（税込）"
+        },
+        {
+          "title": "报名与抽选",
+          "text_zh": "释放席位报名期间为2026年11月28日20:00至12月14日23:59，报名过多时抽选；结果12月17日19:00后公布，付款手续期间至12月20日23:59。",
+          "evidence_ja": "申込受付期間： 2026/11/28(土) 20:00 ～ 2026/12/14(月) 23:59\n抽選結果発表： 2026/12/17(木) 19:00以降\n支払手続期間： 2026/12/17(木) 19:00 ～ 2026/12/20(日) 23:59\n※申込多数の場合は抽選となります"
+        },
+        {
+          "title": "枚数限制",
+          "text_zh": "每人每场限选一种票种、最多2张。",
+          "evidence_ja": "枚数制限： お一人様 各公演 どちらか1券種 2枚まで"
+        },
+        {
+          "title": "电子票",
+          "text_zh": "仅通过 Pony Canyon 电子票 App「ポニキャン」出票，报名须安装该免费 App。",
+          "evidence_ja": "発券方法： アプリ（電子チケット）\n・本受付の発券はポニーキャニオンの電子チケットアプリ「ポニキャン」のみとなります。"
+        },
+        {
+          "title": "年龄限制",
+          "text_zh": "学龄前儿童不可入场。",
+          "evidence_ja": "※未就学児童入場不可"
+        }
+      ],
+      "source_hash": "3058ab1d42a8809064e72bfb5a484be25e22b1c16f444a7c20cdacbeab7dfb61",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场管弦乐演唱会的日期、昼夜场时刻、东京场馆、票价、释放席位报名与条件性抽选、枚数限制、电子票和年龄限制均与正文一致，未混淆发售与活动日期，也未推断正文外信息。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "a2c6c7774c4e55e34d6bb04b",
+    "source_id": "starlight-events",
+    "source_url": "https://revuestarlight.com/event/11343/",
+    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "920546ec7d3a4e6e791c5adc639071b29f31cd8b23dd18c35e615018b08581bf",
+    "related_event_ids": [
+      "auto-a2c6c7774c4e55e3"
+    ],
+    "images": [],
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」",
+      "summary_zh": "2027年2月27日在东京池袋 harevutai 举行昼场（15:00开演）与夜场（18:30开演），青木阳菜、松泽可苑、深川瑠华、久家心、佐当友莉亚出演。全站席12,000日元（含税），入场另需600日元饮料费。最速先行抽选报名至2027年1月10日23:59，一般售票1月30日10:00起先到先得。",
+      "rules": [
+        {
+          "title": "票价与饮料费",
+          "text_zh": "全站席12,000日元（含税），入场另需600日元饮料费，仅可交通系 IC 或现金支付，官方推荐现金。",
+          "evidence_ja": "オールスタンディング:12,000円(税込)\n※入場時別途ドリンク代600円が必要となります。"
+        },
+        {
+          "title": "女性区与年龄",
+          "text_zh": "会场内设女性区，名额有限；学龄前儿童不可入场。",
+          "evidence_ja": "※会場内には女性エリアを設けさせて頂きます。スペースには限りがございますのであらかじめご了承ください\n※未就学児入場不可"
+        },
+        {
+          "title": "最速先行抽选",
+          "text_zh": "最速先行抽选报名期间为2026年12月16日至2027年1月10日23:59，在 eplus 报名。",
+          "evidence_ja": "■最速先行 ※抽選\n2026年12月16日(水)〜2027年1月10日(日)23:59"
+        },
+        {
+          "title": "手售与一般售票",
+          "text_zh": "2027年1月18日在舞台3作品连映会现场手售；一般售票2027年1月30日10:00起先到先得，售完即止。",
+          "evidence_ja": "■一般販売\n2027年1月30日(土)AM10:00〜\n※先着での販売となります\n※なくなり次第販売終了となります"
+        },
+        {
+          "title": "整理番号入场",
+          "text_zh": "按票面整理番号顺序入场；未在整列时间到场者号码失效，将在工作人员指示下最后入场；同行者号码不同时可按较大号码一同入场。",
+          "evidence_ja": "ご入場につきましては、チケット券面にございます整理番号順でのご案内となります。"
+        },
+        {
+          "title": "禁止转让与再入场",
+          "text_zh": "禁止转让或转售门票，除取消或变更、公演中止外不退款；不可再入场；未成年须经监护人同意后购票到场。",
+          "evidence_ja": "チケットの譲渡・転売は一切禁止となります。"
+        }
+      ],
+      "source_hash": "4f54102dc143e8df1ed8ebfee209f4438b7fda58e355321ea7cfaf746079242b",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场单独演唱会的日期、昼夜场时刻、东京池袋场馆、出演者、全站席票价与饮料费、女性区和年龄限制、最速先行抽选、手售与一般售票均与正文一致；抽选开始时刻未公布时正确保留 opens_at 为空，未擅自推断。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "c09a0d4615311cd599a17596",
+    "source_id": "starlight-news",
+    "source_url": "https://revuestarlight.com/news/11347/",
+    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "3ff08ac72f734864f83e6f0aea819afe33cd31fc9881dc973dac18d0872e4409",
+    "related_event_ids": [
+      "auto-c09a0d4615311cd5"
+    ],
+    "images": [],
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
+      "summary_zh": "2027年1月18日16:45至18:15（预定）在 Starlight 剧场（旧飞行船剧场）现场手售中等部单独演唱会「Reflection」门票，青木阳菜、深川瑠华将到场。仅限持有同日舞台3作品连映会门票者参加，售2月27日昼场与夜场的当日兑换券，每张12,000日元（含税）另加500日元出票手续费。入场 Rebellion 放映时每人发1张购票整理券，按号优先购买。",
+      "rules": [
+        {
+          "title": "参加资格",
+          "text_zh": "仅限持有同日在 Starlight 剧场举行的舞台3作品连映会门票者参加手售。",
+          "evidence_ja": "※手売り販売は当日開催されております「シークフェルト音楽学院中等部 舞台3作品一挙上映会」のチケットをお持ちのお客様のみご参加頂けます。"
+        },
+        {
+          "title": "售票对象与价格",
+          "text_zh": "售2027年2月27日昼场（15:00开演）与夜场（18:30开演）的当日兑换券，每张12,000日元（含税），另收500日元出票手续费；兑换券不能直接入场，演出当日须在接待处换整理番号券。",
+          "evidence_ja": "販売券種・価格\n当日引換券 12,000円(税込)\n※発券手数料として、チケット額面に加えて500円頂戴します。"
+        },
+        {
+          "title": "整理券",
+          "text_zh": "入场 Rebellion 放映时每人发1张手售购票整理券，放映后按整理番号排队优先购买；无整理券者在持有者之后。整理券每人限1张，禁止转让或持有多张。",
+          "evidence_ja": "「-The STAGE 中等部- Rebellion」のご入場時に一人1枚手売りチケット購入整理券をお配り致します。"
+        },
+        {
+          "title": "购买上限与数量",
+          "text_zh": "每次结账限购任一场次1张；数量有限，各场次达到预定张数即售罄，排队断流或达上限时即使在售票时间内也会结束。",
+          "evidence_ja": "※一回のお会計につきいずれかの公演1枚までの購入となります"
+        },
+        {
+          "title": "年龄限制",
+          "text_zh": "学龄前儿童不可入场。",
+          "evidence_ja": "※未就学児入場不可"
+        },
+        {
+          "title": "支付方式",
+          "text_zh": "可使用现金或信用卡支付。",
+          "evidence_ja": "※お支払いは現金・クレジットカードがご利用頂けます。"
+        },
+        {
+          "title": "到场嘉宾",
+          "text_zh": "青木阳菜、深川瑠华将到访销售区；到访嘉宾与售票时间可能临时变更，禁止与嘉宾接触。",
+          "evidence_ja": "訪問キャスト：青木陽菜、深川瑠華\n※訪問キャスト・販売時間は急遽変更となる場合がございます。予めご了承ください。"
+        }
+      ],
+      "source_hash": "007d60a6dc44923b5244be221800978ef71635f781b1d089d23257170d9d42b1",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "译文正确把2027年1月18日作为现场手售日期、把2月27日昼夜场作为售票对象，未混淆手售日与演出日；同日连映会持票资格、整理券优先顺序与禁止转让、每次限购1张、兑换券价格及手续费、学龄前儿童限制和支付方式均有正文依据。venues.city=东京虽非正文明示，但维护者已另行核实スタァライト劇場位于東京都台東区東上野，属于可接受的场馆所在地元数据；摘要未把城市冒充为正文信息。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "c4dc5d9315ddf8db9eb9a6fa",
+    "source_id": "bang-dream-news",
+    "source_url": "https://bang-dream.com/news/2485/",
+    "title": "映画「BanG Dream! Ave Mujica prima aurora」Blu-ray発売記念 オーディオ・ビジュアルフェア開催",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "186eda921b7dfe8edd449499bd5280b3e2a62ce7ae71e96c848a6326fec10f9e",
+    "related_event_ids": [],
+    "images": [
+      {
+        "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/15145724/27cdcc05-73e4f9fd-0c56e00a-3bc5fbdc-1024x576.jpg",
+        "alt": "",
+        "kind": "unknown"
+      }
+    ],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "电影《BanG Dream! Ave Mujica prima aurora》Blu-ray发售纪念音像特典活动",
+      "summary_zh": "2026年12月22日起，在活动对象店铺购买 Ave Mujica 相关音像商品，按商品形态赠送电影分镜风纪念透明卡（全10种，随机发放）：电影 Blu-ray、相关影像商品及 CD 限定盘/特装盘赠5张，黑胶赠3张，CD 通常盘专辑赠2张、单曲赠1张。特典送完即止，正文未公布结束日期与具体门店场次，暂不用于行程匹配。对象店铺含 Animate、Gamers 等实体与网店。",
+      "rules": [
+        {
+          "title": "活动期间",
+          "text_zh": "2026年12月22日起，特典送完即结束；正文未公布结束日期。",
+          "evidence_ja": "期間\n2026年12月22日(火)～特典が無くなり次第終了"
+        },
+        {
+          "title": "特典内容",
+          "text_zh": "购买 Ave Mujica 相关音像商品，赠电影分镜风纪念透明卡（全10种，120mm×50mm），图案随机。",
+          "evidence_ja": "特典\n「映画『BanG Dream! Ave Mujica prima aurora』コマ風メモリアルクリアシート」(全10種)\n（サイズ：120mm×50mm）\n※特典のお渡し絵柄はランダムとなりますので予めご了承ください。"
+        },
+        {
+          "title": "赠送张数",
+          "text_zh": "电影 Blu-ray 赠5张；Ave Mujica 相关黑胶赠3张；相关影像商品赠5张；CD 限定盘/特装盘赠5张；CD 通常盘专辑赠2张；CD 通常盘单曲赠1张。",
+          "evidence_ja": "・ 映画「BanG Dream! Ave Mujica prima aurora」Blu-ray …特典5枚お渡し\n・Ave Mujica 関連アナログ盤…特典3枚お渡し\n・Ave Mujica 関連映像商品…特典5枚お渡し\n・Ave Mujica 関連CD【限定盤・特装盤】…特典5枚お渡し\n・Ave Mujica 関連CD【通常盤(Album)】…特典2枚お渡し\n・Ave Mujica 関連CD【通常盤(Single)】…特典1枚お渡し"
+        },
+        {
+          "title": "当场确认张数",
+          "text_zh": "领取特典时须当场确认张数，事后反映不足将无法处理。",
+          "evidence_ja": "※特典をお受け取りの際は、必ずその場で枚数をご確認ください。\nお受け取り後に不足などをお申し出いただいても、ご対応いたしかねますのであらかじめご了承ください。"
+        },
+        {
+          "title": "对象店铺",
+          "text_zh": "含网店的对象店铺有 Animate、Gamers 全店、WonderGOO/新星堂、Sofmap·Animega、Melonbooks、HMV、7net、乐天 Books、Neowing、Joshin、赤い熊さん、Bushiroad 网店；无网店的对象店铺有 Tower Records、Coach & Four、M's Expo 盛冈店、CD PLAZA WAVE 带广 WOW 店，部分店铺除外，详情向各法人确认。",
+          "evidence_ja": "フェア開催対象店舗\n【通販対象店舗】\nアニメイト(通販含む)\nゲーマーズ全店（オンライン含む）"
+        }
+      ],
+      "source_hash": "4f4b0a61de0defc576d4085c2373c92966c8b546e97cfa0ff51919e7bb92b978",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；译文忠实：活动期间、特典种类与随机发放、各商品形态的赠送张数、对象店铺及当场确认张数均与正文一致，企划分类为 BanG Dream!/Ave Mujica 无误；正文未公布结束日期与具体门店场次，候选已标记 uncertain=true 且 venues 为空，不生成行程日期，处理正确。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "译文忠实：活动期间、特典种类与随机发放、各商品形态的赠送张数、对象店铺及当场确认张数均与正文一致，企划分类为 BanG Dream!/Ave Mujica 无误；正文未公布结束日期与具体门店场次，候选已标记 uncertain=true 且 venues 为空，不生成行程日期，处理正确。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "cd58121d53f5ad5eb733b07d",
+    "source_id": "bang-dream-live",
+    "source_url": "https://bang-dream.com/events/ikka-dumb-rock_2nd/",
+    "title": "一家Dumb Rock! 単独ライブ",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "0fd717a3f9e6cbfe03a74454cfe2a368dad44e620e24395cc3a54ccbc2271ce4",
+    "related_event_ids": [
+      "auto-cd58121d53f5ad5e"
+    ],
+    "images": [
+      {
+        "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/06/26021027/a7f55b20-8d8e71f5-1a8b45dc-b165fe71.jpg",
+        "alt": "一家Dumb Rock! 単独ライブ",
+        "kind": "unknown"
+      }
+    ],
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "一家Dumb Rock! 单独演唱会",
+      "summary_zh": "一家Dumb Rock! 单独演唱会于2027年5月8日、9日在 EX THEATER ROPPONGI 举行。最速先行抽选须使用第2张单曲《アイライク・ユアライク》初回生产分内附的申込券报名，报名期间等详情后日公布。",
+      "rules": [
+        {
+          "title": "最速先行抽选资格",
+          "text_zh": "凭一家Dumb Rock! 第2张单曲《アイライク・ユアライク》初回生产分内附的申込券，可报名票务最速先行抽选。",
+          "evidence_ja": "※ 一家Dumb Rock! 2nd Single「アイライク・ユアライク」 初回生産分に封入の申込券でチケット最速先行抽選申込にご応募いただけます。"
+        },
+        {
+          "title": "报名详情未公布",
+          "text_zh": "报名期间等详情将于后日公布。",
+          "evidence_ja": "※受付期間等の詳細は後日公開いたします。"
+        }
+      ],
+      "source_hash": "55cb16998ce6af95afe18651f411ecdaa02dd7e7a07cfdfacb80e85745c4eb6e",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场单独演唱会判断、2027年5月8日至9日与 EX THEATER ROPPONGI 的对应、最速先行抽选须凭单曲初回生产分申込券及报名详情后日公布均忠实于正文，未混淆商品与活动日期，也未推断报名期间。venues.city=东京虽非正文明示，但维护者已另行核实该场馆位于東京都港区西麻布，属于可接受的场馆所在地元数据；摘要未把城市冒充为正文信息。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "e49c91038d7ea0835aabcb25",
+    "source_id": "bang-dream-live",
+    "source_url": "https://bang-dream.com/events/megavegas2027/",
+    "title": "MEGA VEGAS 2027",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "a3a559a2eb0f10af5164fce44360f958c44792a37f21b8dbb32014003bfeca0c",
+    "related_event_ids": [
+      "auto-e49c91038d7ea083"
+    ],
+    "images": [
+      {
+        "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/11/27135743/95227d0b-6abe2e83-ef84f035-904221b9.jpg",
+        "alt": "MEGA VEGAS 2027",
+        "kind": "unknown"
+      },
+      {
+        "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/11/27151855/7ce23ed2-4d63c390-7385bb5e-00f328a4-724x1024.jpg",
+        "alt": "",
+        "kind": "unknown"
+      }
+    ],
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "MEGA VEGAS 2027（RAISE A SUILEN 3月21日出演）",
+      "summary_zh": "音乐节 MEGA VEGAS 2027 于2027年3月20日、21日在神户 World纪念馆举行，10:30开场、12:00开演。BanG Dream! 企划的 RAISE A SUILEN 于3月21日出演，出演时间待后日公布。票务信息正文未公布，请查官方站。",
+      "rules": [
+        {
+          "title": "出演日",
+          "text_zh": "RAISE A SUILEN 于2027年3月21日出演。",
+          "evidence_ja": "3月21日(日) RAISE A SUILEN出演"
+        },
+        {
+          "title": "开场开演",
+          "text_zh": "两日均为10:30开场、12:00开演。",
+          "evidence_ja": "日程\n2027年3月20日(土)・21日(日)\n開場10:30／開演12:00"
+        },
+        {
+          "title": "出演时间未公布",
+          "text_zh": "RAISE A SUILEN 的出演时间将于后日公布。",
+          "evidence_ja": "※出演時間は後日の公開となります。"
+        }
+      ],
+      "source_hash": "36b1bffa761203515607531d4ef258a80ab403788ed79d73ff43594808a71c59",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场 Live，日期2027年3月20至21日、神户场馆、10:30开场12:00开演均与正文一致，标题与规则明确 RAISE A SUILEN 仅3月21日出演且出演时间后日公布，票务正确保留为尚未公布并提醒不能认定可直接入场，企划分类无误。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "ed883c3036aa0cad56f4feb3",
+    "source_id": "starlight-events",
+    "source_url": "https://revuestarlight.com/event/11346/",
+    "title": "シークフェルト音楽学院中等部 舞台3作品一挙上映会",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-16T14:36:50.572Z",
+    "changed_at": "2026-12-16T14:36:50.572Z",
+    "content_hash": "39a3e7eceaaf5995d30f0125c1ac065291b35e4be287f5f6def04e6fed4db8f9",
+    "related_event_ids": [],
+    "images": [],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "Siegfeld音乐学院中等部舞台3作品连映会",
+      "summary_zh": "中等部舞台3作品连映会公布于1月18日12:30开场在 Starlight 剧场（旧飞行船剧场）举行，但正文未标注年份，暂不生成行程日期。依次放映 Regalia、Rebellion、Remains，Remains 后有青木阳菜、深川瑠华的 after talk。一张票4,000日元（含税）可看全部3作，一般售票2026年12月19日10:00起先到先得。",
+      "rules": [
+        {
+          "title": "放映安排",
+          "text_zh": "正文公布1月18日12:30开场，未标注年份；Regalia 13:00至14:30、Rebellion 14:45至16:25、Remains 18:30至20:10预定放映，仅放映舞台本篇，Remains 后有 after talk。",
+          "evidence_ja": "日程\n1月18日(月) 開場12:30\n会場\nスタァライト劇場(旧 飛行船シアター)"
+        },
+        {
+          "title": "票价",
+          "text_zh": "门票4,000日元（含税），一张可观看全部3作品。",
+          "evidence_ja": "チケット料金\nチケット 4,000円(税込)\n※3作品すべてご覧いただけるチケットとなります"
+        },
+        {
+          "title": "一般售票",
+          "text_zh": "一般售票2026年12月19日10:00起在 eplus 先到先得，售完即止。",
+          "evidence_ja": "■一般販売\n2026年12月19日(土)AM10:00〜\nhttps://eplus.jp/siegfeld/\n※先着での販売となります\n※なくなり次第販売終了となります"
+        },
+        {
+          "title": "禁止转让转售",
+          "text_zh": "门票记载购买时登记信息，禁止转让或转售票与座位号，违规票无效并可能拒绝入场；请携带本人确认证件。",
+          "evidence_ja": "本公演のチケットは、ご購入時のご登録情報・ご入力情報が記載され、チケットや座席番号の譲渡・転売は一切禁止となります。"
+        },
+        {
+          "title": "年龄与座席",
+          "text_zh": "学龄前儿童不可入场；全席指定席，仅可在指定座席观看，禁止使用荧光棒、拍照录音。",
+          "evidence_ja": "※未就学児はご入場いただけません。"
+        }
+      ],
+      "source_hash": "026cda0631bfd49e0837550ba95286f87d557b6021880b55ab494d5ccff539df",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；三作品连映的放映顺序与时段、after talk 嘉宾、4,000日元一票看三作、2026年12月19日一般售票先到先得、禁止转让转售及学龄前儿童和指定席等限制均忠实于正文，未混淆售票日与放映日。正文未标注放映年份，候选已标 uncertain 且 venues 为空、不生成行程日期，也未推断城市，信息缺失处理恰当。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "三作品连映的放映顺序与时段、after talk 嘉宾、4,000日元一票看三作、2026年12月19日一般售票先到先得、禁止转让转售及学龄前儿童和指定席等限制均忠实于正文，未混淆售票日与放映日。正文未标注放映年份，候选已标 uncertain 且 venues 为空、不生成行程日期，也未推断城市，信息缺失处理恰当。"
+      }
+    },
+    "image_readings": []
+  },
+  {
     "id": "6c22247413ff4d8c2c212b09",
     "source_id": "liella-official",
     "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6815",
@@ -46,69 +558,6 @@
         "provider": "manual",
         "model": "source-reviewed",
         "reason": "已实际读取正文及菜单图，核对日期、配方、价格、过敏原和特典说明；官方未给营业地点或参与安排，按餐车偏好不额外追查，保留待审核。"
-      }
-    },
-    "image_readings": []
-  },
-  {
-    "id": "7fb8374c1820845098ac43d8",
-    "source_id": "starlight-events",
-    "source_url": "https://revuestarlight.com/event/11130/",
-    "title": "スタァライト九九組 オーケストラライブ2027",
-    "first_seen_at": "2026-10-28T18:14:42.476Z",
-    "last_seen_at": "2026-11-16T16:07:56.885Z",
-    "changed_at": "2026-11-16T16:07:56.885Z",
-    "content_hash": "e218155a8bcff50ace3526a36b972c4f63146ecc4a388302cbdf9c22ffb6cf2b",
-    "related_event_ids": [
-      "auto-7fb8374c18208450"
-    ],
-    "images": [],
-    "event_identity": {
-      "id": "auto-7fb8374c18208450",
-      "slug": "official-7fb8374c18208450",
-      "venues": [
-        {
-          "id": "auto-7fb8374c18208450-venue-8a9555396f",
-          "name": "SGCホール有明",
-          "start_date": "2027-01-23"
-        }
-      ]
-    },
-    "activity": {
-      "kind": "live",
-      "state": "ready",
-      "title_zh": "Starlight九九组 管弦乐Live 2027",
-      "summary_zh": "Starlight九九组将于2027年1月23日在SGC HALL ARIAKE举办昼、夜两场管弦乐Live。附周边票15,500日元，普通席11,000日元；已公布的きゃにめ先行抽选受理已于2026年9月29日结束。",
-      "rules": [
-        {
-          "title": "昼夜两场与会场",
-          "text_zh": "2027年1月23日举行。昼场12:30开场、13:30开演；夜场17:30开场、18:30开演，单场预计约2小时20分。会场为SGC HALL ARIAKE（东京都江东区有明3-3-8 东京梦公园1层）。",
-          "evidence_ja": "■公演日時\n2027年1月23日（土）\n【昼公演】12:30開場 13:30開演\n【夜公演】17:30開場 18:30開演\n＊公演時間は各公演2時間20分程度を予定しております。\n■会場\nSGC HALL ARIAKE\n（〒135-0063 東京都江東区有明3丁目3番8号 東京ドリームパーク1階）"
-        },
-        {
-          "title": "票价与附送周边",
-          "text_zh": "附周边票15,500日元，普通席11,000日元，均含税。附周边票含九九组复制评论管弦乐总谱与9种限定生写套装；两场的内容和图案不同，且均为非卖品。",
-          "evidence_ja": "■チケット価格\n・グッズ付きチケット：15,500円（税込）\n・一般席：11,000円（税込）\n【グッズ内容】 ※非売品\n・スタァライト九九組 複製コメント入り オーケストラスコア（楽譜） ※内容は公演ごとに異なります。\n・スタァライト九九組 限定ブロマイド9種セット（キャストソロカット使用） ※絵柄は公演ごとに異なります。"
-        },
-        {
-          "title": "已结束的先行抽选",
-          "text_zh": "きゃにめ先行受理为2026年9月8日至9月29日23:59，10月2日19:00后公布结果，付款至10月5日23:59，均已结束。每人每场仅可选择一种票种、最多2张，使用免费Ponican电子票App出票；报名多时按抽选处理。",
-          "evidence_ja": "◎きゃにめ先行\n【申込受付期間】2026/09/08(火) ～ 2026/09/29(火) 23:59\n【抽選結果発表】2026/10/02(金) 19:00以降\n【支払手続期間】2026/10/02(金) 19:00 ～ 2026/10/05(月) 23:59\n枚数制限： お一人様 各公演 どちらか1券種 2枚まで\n発券方法： アプリ（電子チケット）\n・本受付の発券はポニーキャニオンの電子チケットアプリ「ポニキャン」のみとなります。\n・お申し込みには「ポニキャン」アプリ（無料）のインストールが必要です。\n受付URL： https://special.canime.jp/ticket/revuestarlight/\n※手数料・申込に関する注意事項等の詳細は上記URLからご確認ください。"
-        },
-        {
-          "title": "入场限制",
-          "text_zh": "未就学儿童不可入场。开场、开演时间和出演者可能变更，其他注意事项以受理页面为准。",
-          "evidence_ja": "※開場・開演時間および出演者は変更となる場合がございます。\n※申込多数の場合は抽選となります。\n※未就学児童入場不可\n※その他の詳細は受付URLに記載の注意事項をご確認ください。"
-        }
-      ],
-      "source_hash": "5def7069b6656a07eaae2c33e7e45cc348d080866f2017c5e7ef7d2af173d1e7",
-      "model": "source-reviewed",
-      "reason": "正文日期、地点及规则证据通过校验",
-      "review": {
-        "state": "approved",
-        "provider": "manual",
-        "model": "source-reviewed",
-        "reason": "独立核对2027年1月23日的昼夜开场开演、东京会场、票价与附送周边，以及已结束的先行抽选时段和限制；未将过去受理写为仍可报名。"
       }
     },
     "image_readings": []
