@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "revision": "5166334ee3f62c6439a7f4c20556955df0180c0e96213fa1fa6c415f903ee6bd",
-  "publishedAt": "2026-12-16T18:15:32.874Z",
+  "revision": "cc58efcff67f336c97ab3816c027c0b4db9905b6898974d2636528ff3b0b9430",
+  "publishedAt": "2026-12-16T18:19:45.979Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -6655,26 +6655,26 @@
             "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/06/30184200/7aadb0dbfbebb02c45a2e636ec0c0803.png",
             "alt": "西克菲尔特音乐学院谈话综艺活动「传说中的补习课！？」",
             "source_url": "https://revuestarlight.com/event/11083/",
-            "checked_on": "2026-11-03"
+            "checked_on": "2026-12-16"
           },
           "gallery": [
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/06/30184200/7aadb0dbfbebb02c45a2e636ec0c0803.png",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/11083/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/06/26175949/cade73b945a9bea208b85a3522614df3-scaled.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/11083/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/06/26175938/RS_tokuten_blomide_ari.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/11083/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             }
           ],
           "benefits": [],
@@ -6688,7 +6688,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-1",
@@ -6699,7 +6699,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-2",
@@ -6710,7 +6710,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-3",
@@ -6721,7 +6721,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-4",
@@ -6732,7 +6732,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-5",
@@ -6743,7 +6743,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-6",
@@ -6754,7 +6754,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-7",
@@ -6765,7 +6765,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-8",
@@ -6776,7 +6776,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-9",
@@ -6787,7 +6787,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-10",
@@ -6798,7 +6798,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-11",
@@ -6809,7 +6809,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-12",
@@ -6820,7 +6820,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-13",
@@ -6831,7 +6831,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-14",
@@ -6842,7 +6842,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-15",
@@ -6853,7 +6853,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-16",
@@ -6864,7 +6864,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-17",
@@ -6875,7 +6875,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-18",
@@ -6886,7 +6886,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-19",
@@ -6897,7 +6897,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-30fb7128504cc0da-rule-20",
@@ -6908,7 +6908,7 @@
               "source_url": "https://revuestarlight.com/event/11083/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "verified-image-026395dd1a151a5ba980",
@@ -7049,8 +7049,8 @@
             "本文已公布一般销售入口，但未明确抽选/先着类型，故结构化方式保留未知；公告写10月10日10:00至售完，未在该段写年份，不据此推断当前余票。请查 https://eplus.jp/revuestarlight_1101/ 。"
           ],
           "status": "published",
-          "verified_at": "2026-11-03T19:51:01.164Z",
-          "updated_at": "2026-11-03T19:51:01.164Z",
+          "verified_at": "2026-12-16T18:17:53.255Z",
+          "updated_at": "2026-12-16T18:17:53.255Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -7085,7 +7085,7 @@
               "id": "auto-30fb7128504cc0da-source",
               "url": "https://revuestarlight.com/event/11083/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-11-03T19:51:01.164Z"
+              "checked_at": "2026-12-16T18:17:53.255Z"
             }
           ]
         },
@@ -8708,32 +8708,32 @@
             "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2025/07/05184810/sp_bromide_day1_A-450x318.jpg",
             "alt": "Starlight九九组 Starry Horizon 2025（已结束）",
             "source_url": "https://revuestarlight.com/event/10578/",
-            "checked_on": "2026-11-03"
+            "checked_on": "2026-12-16"
           },
           "gallery": [
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2025/07/05184810/sp_bromide_day1_A-450x318.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/10578/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2025/07/05184813/sp_score_day1-398x563.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/10578/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2025/07/05184827/sp_bromide_day2_A-450x318.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/10578/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2025/07/05184829/sp_score_day2-398x563.jpg",
               "alt": "官方公告配图（图中文字请以原图为准）",
               "source_url": "https://revuestarlight.com/event/10578/",
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             }
           ],
           "benefits": [],
@@ -8747,7 +8747,7 @@
               "source_url": "https://revuestarlight.com/event/10578/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-4daaf52db5610cdd-rule-1",
@@ -8758,7 +8758,7 @@
               "source_url": "https://revuestarlight.com/event/10578/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             },
             {
               "id": "auto-4daaf52db5610cdd-rule-2",
@@ -8769,7 +8769,7 @@
               "source_url": "https://revuestarlight.com/event/10578/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-11-03"
+              "checked_on": "2026-12-16"
             }
           ],
           "fees": null,
@@ -8778,8 +8778,8 @@
             "历史演出已结束，正文明确现场票已售完；列出的Zaiko销售窗口是配信票，不能用于现场入场。"
           ],
           "status": "published",
-          "verified_at": "2026-11-03T19:51:01.164Z",
-          "updated_at": "2026-11-03T19:51:01.164Z",
+          "verified_at": "2026-12-16T18:17:53.255Z",
+          "updated_at": "2026-12-16T18:17:53.255Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -8838,7 +8838,7 @@
               "id": "auto-4daaf52db5610cdd-source",
               "url": "https://revuestarlight.com/event/10578/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-11-03T19:51:01.164Z"
+              "checked_at": "2026-12-16T18:17:53.255Z"
             }
           ]
         },
@@ -13241,8 +13241,8 @@
             "舞台布局确定后的释放席位报名，报名过多时抽选；报名已于2026年12月14日23:59截止。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T14:36:50.572Z",
-          "updated_at": "2026-12-16T14:36:50.572Z",
+          "verified_at": "2026-12-16T18:17:53.255Z",
+          "updated_at": "2026-12-16T18:17:53.255Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13277,7 +13277,7 @@
               "id": "auto-7fb8374c18208450-source",
               "url": "https://revuestarlight.com/event/11130/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T14:36:50.572Z"
+              "checked_at": "2026-12-16T18:17:53.255Z"
             }
           ]
         },
@@ -13365,8 +13365,8 @@
             "最速先行抽选，正文未公布开始时刻，2027年1月10日23:59截止；另有1月18日现场手售与1月30日10:00起一般售票先到先得。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T14:36:50.572Z",
-          "updated_at": "2026-12-16T14:36:50.572Z",
+          "verified_at": "2026-12-16T18:17:53.255Z",
+          "updated_at": "2026-12-16T18:17:53.255Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13401,7 +13401,7 @@
               "id": "auto-a2c6c7774c4e55e3-source",
               "url": "https://revuestarlight.com/event/11343/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T14:36:50.572Z"
+              "checked_at": "2026-12-16T18:17:53.255Z"
             }
           ]
         },
