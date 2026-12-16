@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "d9f7d602fcef7f753bcdf957272257677a6fd0c27ca1dbb59bd03969820c2db3",
-  "publishedAt": "2026-12-16T18:36:57.836Z",
+  "revision": "1f6846f01ea812c39474acc6801d4b9b3b2e61e3c946c65607cc0e63ff3bc6b0",
+  "publishedAt": "2026-12-16T18:40:12.726Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -7049,8 +7049,8 @@
             "本文已公布一般销售入口，但未明确抽选/先着类型，故结构化方式保留未知；公告写10月10日10:00至售完，未在该段写年份，不据此推断当前余票。请查 https://eplus.jp/revuestarlight_1101/ 。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -7085,7 +7085,7 @@
               "id": "auto-30fb7128504cc0da-source",
               "url": "https://revuestarlight.com/event/11083/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -8778,8 +8778,8 @@
             "历史演出已结束，正文明确现场票已售完；列出的Zaiko销售窗口是配信票，不能用于现场入场。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -8838,7 +8838,7 @@
               "id": "auto-4daaf52db5610cdd-source",
               "url": "https://revuestarlight.com/event/10578/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -13241,8 +13241,8 @@
             "舞台布局确定后的释放席位报名，报名过多时抽选；报名已于2026年12月14日23:59截止。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13277,7 +13277,7 @@
               "id": "auto-7fb8374c18208450-source",
               "url": "https://revuestarlight.com/event/11130/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -13365,8 +13365,8 @@
             "最速先行抽选，正文未公布开始时刻，2027年1月10日23:59截止；另有1月18日现场手售与1月30日10:00起一般售票先到先得。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13401,7 +13401,7 @@
               "id": "auto-a2c6c7774c4e55e3-source",
               "url": "https://revuestarlight.com/event/11343/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -24096,7 +24096,7 @@
         "source_url": "https://revuestarlight.com/event/11130/",
         "title": "スタァライト九九組 オーケストラライブ“Starry Tales”",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "9f134fe3468fa38595845989ea66d3ff1f73a26722fcceaff1c80257c594dbf4",
         "related_event_ids": [
@@ -24110,7 +24110,7 @@
         "source_url": "https://revuestarlight.com/event/11343/",
         "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "920546ec7d3a4e6e791c5adc639071b29f31cd8b23dd18c35e615018b08581bf",
         "related_event_ids": [
@@ -24201,7 +24201,7 @@
         "source_url": "https://revuestarlight.com/event/11346/",
         "title": "シークフェルト音楽学院中等部 舞台3作品一挙上映会",
         "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-12-16T14:36:50.572Z",
         "content_hash": "39a3e7eceaaf5995d30f0125c1ac065291b35e4be287f5f6def04e6fed4db8f9",
         "related_event_ids": [],
@@ -25820,7 +25820,7 @@
         "source_url": "https://revuestarlight.com/event/11083/",
         "title": "シークフェルト音楽学院 トーク＆バラエティイベント 伝説の補習授業！？",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-30T14:10:44.737Z",
         "content_hash": "e6794a9c1ec1a4de2d3562e5aed14d27a78b4fba2a9163c9d506271124399b7c",
         "related_event_ids": [
@@ -26960,7 +26960,7 @@
         "source_url": "https://revuestarlight.com/event/11086/",
         "title": "九九組の日2026",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "801ae8a94064fd881c18a3805b93dfdc675963dac7b96b4c4a7d737d05bf23b3",
         "related_event_ids": [],
@@ -26978,7 +26978,7 @@
         "source_url": "https://revuestarlight.com/event/11292/",
         "title": "少女☆歌劇 レヴュースタァライト 舞台映像4作品 特別上映会",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "08d8735ad665398645a29ade0e31f12755e15b55e6f1784e42a6c3093ac47600",
         "related_event_ids": [],
@@ -27021,7 +27021,7 @@
         "source_url": "https://revuestarlight.com/event/10548/",
         "title": "少女☆歌劇レヴュースタァライト -Edel Bühne-＆Live ～麗しき獣とワルツを～",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "58f7e1617eea6ecac67d7be1ad4fddcad95e37be491895f419d8346465b37e6e",
         "related_event_ids": [],
@@ -27049,7 +27049,7 @@
         "source_url": "https://revuestarlight.com/event/10578/",
         "title": "スペシャルライブ\"Starry Horizon\"",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "dfbf1f69f77409846b4141fba66b6f2db6172ca2dfbe36f326fbf41a9f5ec5ce",
         "related_event_ids": [
@@ -27287,7 +27287,7 @@
         "source_url": "https://revuestarlight.com/event/10663/",
         "title": "「シークフェルト音楽学院中等部」単独ライブ Schulfest! ～Aufregendes leben～",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "955d0686ea9aa6fb9965a73f4d3d0663728e70fd22f379982c63069d7bfa6274",
         "related_event_ids": [],
@@ -27842,7 +27842,7 @@
         "source_url": "https://revuestarlight.com/event/10843/",
         "title": "少女☆歌劇レヴュースタァライト シークフェルト音楽学院 トーク＆バラエティイベント 「めざせ！プラティーン！」",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "cc732ca1405104fa69ea81f359c1df11797f5bce75cd279423340eace839c1ef",
         "related_event_ids": [],
@@ -27975,7 +27975,7 @@
         "source_url": "https://revuestarlight.com/event/10666/",
         "title": "九九組の日2025",
         "first_seen_at": "2026-10-28T18:14:42.476Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:37:49.810Z",
         "changed_at": "2026-10-28T18:14:42.476Z",
         "content_hash": "0aff9c44e735cd9b0cc68a2295fa8b4736213d7592fdfef144ea179564c9a762",
         "related_event_ids": [],

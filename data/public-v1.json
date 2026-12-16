@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "revision": "39936334d88b671948a16954d621b9aa065bf15066a0a2bac2d847cac2072aa3",
-  "publishedAt": "2026-12-16T18:36:57.836Z",
+  "revision": "593ad2d601ddede5e24c92b77019b0df700b68b70c3145e97a26ce41cabb7b01",
+  "publishedAt": "2026-12-16T18:40:12.726Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -7049,8 +7049,8 @@
             "本文已公布一般销售入口，但未明确抽选/先着类型，故结构化方式保留未知；公告写10月10日10:00至售完，未在该段写年份，不据此推断当前余票。请查 https://eplus.jp/revuestarlight_1101/ 。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -7085,7 +7085,7 @@
               "id": "auto-30fb7128504cc0da-source",
               "url": "https://revuestarlight.com/event/11083/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -8778,8 +8778,8 @@
             "历史演出已结束，正文明确现场票已售完；列出的Zaiko销售窗口是配信票，不能用于现场入场。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -8838,7 +8838,7 @@
               "id": "auto-4daaf52db5610cdd-source",
               "url": "https://revuestarlight.com/event/10578/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -13241,8 +13241,8 @@
             "舞台布局确定后的释放席位报名，报名过多时抽选；报名已于2026年12月14日23:59截止。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13277,7 +13277,7 @@
               "id": "auto-7fb8374c18208450-source",
               "url": "https://revuestarlight.com/event/11130/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },
@@ -13365,8 +13365,8 @@
             "最速先行抽选，正文未公布开始时刻，2027年1月10日23:59截止；另有1月18日现场手售与1月30日10:00起一般售票先到先得。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:32:23.199Z",
-          "updated_at": "2026-12-16T18:32:23.199Z",
+          "verified_at": "2026-12-16T18:37:49.810Z",
+          "updated_at": "2026-12-16T18:37:49.810Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13401,7 +13401,7 @@
               "id": "auto-a2c6c7774c4e55e3-source",
               "url": "https://revuestarlight.com/event/11343/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:32:23.199Z"
+              "checked_at": "2026-12-16T18:37:49.810Z"
             }
           ]
         },

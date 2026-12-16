@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:32:23.199Z",
+  "checked_at": "2026-12-16T18:37:49.810Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -99,12 +99,12 @@
       "name": "少女歌剧 Live / Event",
       "url": "https://revuestarlight.com/event/",
       "state": "success",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
-      "last_success_at": "2026-12-16T18:32:23.199Z",
-      "pages": 9,
-      "discovered": 9,
+      "last_attempt_at": "2026-12-16T18:37:49.810Z",
+      "last_success_at": "2026-12-16T18:37:49.810Z",
+      "pages": 11,
+      "discovered": 11,
       "deferred": 0,
-      "retained": 2,
+      "retained": 0,
       "issues": []
     },
     {
@@ -303,10 +303,8 @@
     "12799e94fdc2df297617c5c1",
     "35517508cbd07a8f008e9faf",
     "2f1c6028ffd8703477e6a01e",
-    "4963106bf899c62895a0fede",
     "4f3fd300a004b4d74a31d2e6",
     "609276e522d1cc05a03f3995",
-    "8d96093ede74512cab462147",
     "d7aa807ac7272d64679c41dc",
     "ff8ed48f453e5c6d3cb7c48d",
     "08d360d60e091c36f6276bc4",
