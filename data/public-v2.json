@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "ae942559b0026836542cebcc1650314e7369b7bf03db422eb61e9820026d1938",
-  "publishedAt": "2026-12-16T18:50:58.891Z",
+  "revision": "89d6f511479414a82f6ae5c4a7ebaa481ae6c2ef71b52c5a376cb2550b309624",
+  "publishedAt": "2026-12-16T19:15:42.823Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -17184,6 +17184,1270 @@
               "checked_at": "2026-12-16T18:43:58.738Z"
             }
           ]
+        },
+        {
+          "id": "auto-05dc8574efdf67c4",
+          "slug": "official-05dc8574efdf67c4",
+          "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 4th Live Dream ～Bloom, The Dream Believers～",
+          "title_zh": "莲之空 4th Live Dream ～Bloom, The Dream Believers～",
+          "category": "音乐和声优活动",
+          "summary": "莲之空4th Live Dream共三站：石川公演2025年4月26日、27日在石川県産業展示館（4号館），兵库公演2025年5月31日、6月1日在GLION ARENA KOBE，102期毕业公演2025年6月7日、8日在Ｋアリーナ横浜。全席指定12,000日元（含税），另有当日券、U-20折扣票与见切席。最速先行抽选凭封入申込券受理，另有一般先着发售，售完即止；正文未列受理期间。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-05dc8574efdf67c4-rule-0",
+              "kind": "参加",
+              "title": "石川公演",
+              "text_zh": "2025年4月26日15:30开场／16:30开演，4月27日14:30开场／15:30开演，石川県産業展示館（4号館）。",
+              "evidence_ja": "＜石川公演＞\nDay.1　2025年4月26日（土）15:30開場／16:30開演\nDay.2　2025年4月27日（日）14:30開場／15:30開演\n石川・石川県産業展示館（4号館）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-rule-1",
+              "kind": "参加",
+              "title": "兵库公演",
+              "text_zh": "2025年5月31日16:00开场／17:00开演，6月1日14:30开场／15:30开演，GLION ARENA KOBE。",
+              "evidence_ja": "＜兵庫公演＞\nDay.1　2025年5月31日（土）16:00開場／17:00開演\nDay.2　2025年6月1日（日）14:30開場／15:30開演\n兵庫・GLION ARENA KOBE",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-rule-2",
+              "kind": "参加",
+              "title": "102期毕业公演",
+              "text_zh": "2025年6月7日15:30开场／17:00开演，6月8日14:00开场／15:30开演，Ｋアリーナ横浜。",
+              "evidence_ja": "＜102期卒業公演＞\nDay.1　2025年6月7日（土）15:30開場／17:00開演\nDay.2　2025年6月8日（日）14:00開場／15:30開演\n神奈川・Ｋアリーナ横浜",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-rule-3",
+              "kind": "参加",
+              "title": "票价",
+              "text_zh": "全席指定12,000日元（含税），当日券全席指定12,500日元（含税），U-20折扣票6,000日元（含税）。",
+              "evidence_ja": "全席指定：12,000円（税込）\n当日券/全席指定：12,500円（税込）\nU-20割引チケット：6,000円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-rule-4",
+              "kind": "参加",
+              "title": "见切席",
+              "text_zh": "见切席11,000日元（含税）。",
+              "evidence_ja": "見切れ席：11,000円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-rule-5",
+              "kind": "参加",
+              "title": "报名方式",
+              "text_zh": "最速先行抽选凭封入申込券受理；一般发售为先着，达到预定枚数即结束。正文未列受理期间。",
+              "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（先着）＞\n先着順での受付となりますので、予定枚数に達し次第受付終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:11:00.000Z",
+          "updated_at": "2026-12-16T19:11:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-05dc8574efdf67c4-venue-ab246440a8",
+              "city": "金泽",
+              "name": "石川県産業展示館（4号館）",
+              "address": null,
+              "start_date": "2025-04-26",
+              "end_date": "2025-04-27",
+              "rounds": [
+                {
+                  "id": "auto-05dc8574efdf67c4-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-venue-0f1e0f7373",
+              "city": "神户",
+              "name": "GLION ARENA KOBE",
+              "address": null,
+              "start_date": "2025-05-31",
+              "end_date": "2025-06-01",
+              "rounds": [
+                {
+                  "id": "auto-05dc8574efdf67c4-round-1",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-05dc8574efdf67c4-venue-42d4bdeb9a",
+              "city": "横滨",
+              "name": "Ｋアリーナ横浜",
+              "address": null,
+              "start_date": "2025-06-07",
+              "end_date": "2025-06-08",
+              "rounds": [
+                {
+                  "id": "auto-05dc8574efdf67c4-round-2",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-05dc8574efdf67c4-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:11:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-2a1bae84f11f661a",
+          "slug": "official-2a1bae84f11f661a",
+          "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 5th Live Tour ～4Pair Power Spread!!!!～",
+          "title_zh": "莲之空 5th Live Tour ～4Pair Power Spread!!!!～",
+          "category": "音乐和声优活动",
+          "summary": "莲之空5th Live Tour共四站：东京站2025年10月4日、5日在国立代々木競技場第一体育館，爱知站2025年11月8日、9日在AichiSkyExpo（愛知県国際展示場）ホールA，大阪站2025年11月19日、20日在大阪城ホール，神奈川站2025年12月6日、7日在Ｋアリーナ横浜。全席指定12,000日元（含税），另有当日券与U-20折扣票。最速先行抽选凭封入申込券受理，另有一般先着发售，售完即止；正文未列受理期间。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-2a1bae84f11f661a-rule-0",
+              "kind": "参加",
+              "title": "东京站",
+              "text_zh": "みらくらぱーく！ presents Heart Stage cross Bloom Days Extra ～Fes×ReC：LIVE～，2025年10月4日15:30开场／17:00开演，10月5日14:00开场／15:30开演，国立代々木競技場第一体育館。",
+              "evidence_ja": "＜みらくらぱーく！ presents Heart Stage cross Bloom Days Extra ～Fes×ReC：LIVE～＞\nDay.1　2025年10月4日（土）15:30開場／17:00開演\nDay.2　2025年10月5日（日）14:00開場／15:30開演\n東京・国立代々木競技場　第一体育館",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-rule-1",
+              "kind": "参加",
+              "title": "爱知站",
+              "text_zh": "DOLLCHESTRA presents Diamond Stage，2025年11月8日16:00开场／17:00开演，11月9日14:30开场／15:30开演，AichiSkyExpo（愛知県国際展示場）ホールA。",
+              "evidence_ja": "＜DOLLCHESTRA presents Diamond Stage＞\nDay.1　2025年11月8日（土）16:00開場／17:00開演\nDay.2　2025年11月9日（日）14:30開場／15:30開演\n愛知・AichiSkyExpo（愛知県国際展示場）ホールA",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-rule-2",
+              "kind": "参加",
+              "title": "大阪站",
+              "text_zh": "Edel Note presents Spade Stage，2025年11月19日16:30开场／17:30开演，11月20日16:30开场／17:30开演，大阪城ホール。",
+              "evidence_ja": "＜Edel Note presents Spade Stage＞\nDay.1　2025年11月19日（水）16:30開場／17:30開演\nDay.2　2025年11月20日（木）16:30開場／17:30 開演\n大阪・大阪城ホール",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-rule-3",
+              "kind": "参加",
+              "title": "神奈川站",
+              "text_zh": "スリーズブーケ presents Clover Stage，2025年12月6日15:30开场／17:00开演，12月7日14:00开场／15:30开演，Ｋアリーナ横浜。",
+              "evidence_ja": "＜スリーズブーケ presents Clover Stage＞\nDay.1　2025年12月6日（土）15:30開場／17:00開演\nDay.2　2025年12月7日（日）14:00開場／15:30開演\n神奈川・Ｋアリーナ横浜",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-rule-4",
+              "kind": "参加",
+              "title": "票价",
+              "text_zh": "全席指定12,000日元（含税），当日券全席指定12,500日元（含税），U-20折扣票6,000日元（含税）。",
+              "evidence_ja": "全席指定：12,000円（税込）\n当日券/全席指定：12,500円（税込）\nU-20割引チケット：6,000円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-rule-5",
+              "kind": "参加",
+              "title": "报名方式",
+              "text_zh": "最速先行抽选凭封入申込券受理；一般发售为先着，达到预定枚数即结束。正文未列受理期间。",
+              "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（先着）＞\n先着順での受付となりますので、予定枚数に達し次第受付終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:11:00.000Z",
+          "updated_at": "2026-12-16T19:11:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-2a1bae84f11f661a-venue-7649cf503b",
+              "city": "东京",
+              "name": "国立代々木競技場　第一体育館",
+              "address": null,
+              "start_date": "2025-10-04",
+              "end_date": "2025-10-05",
+              "rounds": [
+                {
+                  "id": "auto-2a1bae84f11f661a-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-venue-51bd2df9db",
+              "city": "常滑",
+              "name": "AichiSkyExpo（愛知県国際展示場）ホールA",
+              "address": null,
+              "start_date": "2025-11-08",
+              "end_date": "2025-11-09",
+              "rounds": [
+                {
+                  "id": "auto-2a1bae84f11f661a-round-1",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-venue-997dc24381",
+              "city": "大阪",
+              "name": "大阪城ホール",
+              "address": null,
+              "start_date": "2025-11-19",
+              "end_date": "2025-11-20",
+              "rounds": [
+                {
+                  "id": "auto-2a1bae84f11f661a-round-2",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-2a1bae84f11f661a-venue-f151f1b964",
+              "city": "横滨",
+              "name": "Ｋアリーナ横浜",
+              "address": null,
+              "start_date": "2025-12-06",
+              "end_date": "2025-12-07",
+              "rounds": [
+                {
+                  "id": "auto-2a1bae84f11f661a-round-3",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+                  "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-2a1bae84f11f661a-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:11:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-67f9299edc54ad47",
+          "slug": "official-67f9299edc54ad47",
+          "title_ja": "「クッピーラムネ」と「ラブライブ！シリーズ」のコラボレーション 商品情報＆購入特典のお知らせ",
+          "title_zh": "クッピーラムネ×Love Live! Series 联动商品销售（名古屋）",
+          "category": "快闪店",
+          "summary": "「クッピーラムネ」与「Love Live! Series」联动商品在Love Live! Series PremiumShop销售：イオンモールナゴヤドーム前2楼美食广场旁天桥，2026年11月13日至11月16日；バンテリンドーム ナゴヤ北停车场，2026年11月14日、15日。入场方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-67f9299edc54ad47-rule-0",
+              "kind": "参加",
+              "title": "イオンモールナゴヤドーム前",
+              "text_zh": "地址爱知県名古屋市東区矢田南4丁目102番3号，2楼美食广场旁天桥；2026年11月13日至11月16日。",
+              "evidence_ja": "◆イオンモールナゴヤドーム前\n開催場所：〒461-0048 愛知県名古屋市東区矢田南4丁目102番3号\nイオンモールナゴヤドーム前2階フードコート横ブリッジ\n開催期間：2026年11月13日(金)～11月16日(月)",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-67f9299edc54ad47-rule-1",
+              "kind": "参加",
+              "title": "バンテリンドーム ナゴヤ",
+              "text_zh": "地址爱知県名古屋市東区大幸南1丁目1番1号，北停车场；2026年11月14日、15日。",
+              "evidence_ja": "◆バンテリンドーム ナゴヤ\n開催場所：〒461-0047 愛知県名古屋市東区大幸南1丁目1番1号\nバンテリンドーム ナゴヤ 北駐車場\n開催期間：2026年11月14日(土)・15日(日)",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:12:00.000Z",
+          "updated_at": "2026-12-16T19:12:00.000Z",
+          "franchise_ids": [
+            "lovelive"
+          ],
+          "venues": [
+            {
+              "id": "auto-67f9299edc54ad47-venue-d3694a1782",
+              "city": "名古屋",
+              "name": "イオンモールナゴヤドーム前",
+              "address": null,
+              "start_date": "2026-11-13",
+              "end_date": "2026-11-16",
+              "rounds": [
+                {
+                  "id": "auto-67f9299edc54ad47-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            },
+            {
+              "id": "auto-67f9299edc54ad47-venue-1f96b2a272",
+              "city": "名古屋",
+              "name": "バンテリンドーム ナゴヤ",
+              "address": null,
+              "start_date": "2026-11-14",
+              "end_date": "2026-11-15",
+              "rounds": [
+                {
+                  "id": "auto-67f9299edc54ad47-round-1",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-67f9299edc54ad47-source",
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-6e2351cd044a8967",
+          "slug": "official-6e2351cd044a8967",
+          "title_ja": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』× 加賀温泉郷コラボ　コラボ詳細のお知らせ",
+          "title_zh": "莲之空×加贺温泉乡联动：集章拉力与联动商品",
+          "category": "其他联动",
+          "summary": "2026年8月10日至11月30日，在加贺温泉乡（山中、片山津、山代、粟津）及加贺地区举办联动：各处设置成员新绘立牌，另有周游集章拉力、限定商品附带旅行方案与数字票等。集章点为山中温泉総湯、片山津温泉総湯、山代温泉総湯、粟津温泉総湯。参加方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-6e2351cd044a8967-rule-0",
+              "kind": "参加",
+              "title": "联动期间与内容",
+              "text_zh": "2026年8月10日至11月30日，内容包括加贺温泉乡周游集章拉力、原创商品销售、店铺联动商品销售，以及附限定商品的旅行方案和数字票等。",
+              "evidence_ja": "《開催期間》\n2026年8月10日(月)～2026年11月30日(月)\n《開催概要》\n・加賀温泉郷周遊スタンプラリー\n・オリジナルグッズ販売\n・店舗コラボグッズ販売",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-6e2351cd044a8967-rule-1",
+              "kind": "参加",
+              "title": "集章点",
+              "text_zh": "集章点四处：山中温泉総湯（石川県加賀市山中温泉湯の出町１）、片山津温泉総湯（石川県加賀市片山津温泉６５−２）、山代温泉総湯（石川県加賀市山代温泉万松園通２−１）、粟津温泉総湯（石川県小松市粟津町イ７９−１）。",
+              "evidence_ja": "▽スタンプラリースポット▽\n①山中温泉総湯／住所：石川県加賀市山中温泉湯の出町１\n②片山津温泉総湯／住所：石川県加賀市片山津温泉６５−２\n③山代温泉総湯／住所：石川県加賀市山代温泉万松園通２−１\n④粟津温泉総湯／住所：石川県小松市粟津町イ７９−１",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:11:00.000Z",
+          "updated_at": "2026-12-16T19:11:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-6e2351cd044a8967-venue-dd51e501b8",
+              "city": "加贺",
+              "name": "山中温泉総湯",
+              "address": null,
+              "start_date": "2026-08-10",
+              "end_date": "2026-11-30",
+              "rounds": [
+                {
+                  "id": "auto-6e2351cd044a8967-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            },
+            {
+              "id": "auto-6e2351cd044a8967-venue-bab3e7d54f",
+              "city": "加贺",
+              "name": "片山津温泉総湯",
+              "address": null,
+              "start_date": "2026-08-10",
+              "end_date": "2026-11-30",
+              "rounds": [
+                {
+                  "id": "auto-6e2351cd044a8967-round-1",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            },
+            {
+              "id": "auto-6e2351cd044a8967-venue-d68a850015",
+              "city": "加贺",
+              "name": "山代温泉総湯",
+              "address": null,
+              "start_date": "2026-08-10",
+              "end_date": "2026-11-30",
+              "rounds": [
+                {
+                  "id": "auto-6e2351cd044a8967-round-2",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            },
+            {
+              "id": "auto-6e2351cd044a8967-venue-bfdd66bd81",
+              "city": "小松",
+              "name": "粟津温泉総湯",
+              "address": null,
+              "start_date": "2026-08-10",
+              "end_date": "2026-11-30",
+              "rounds": [
+                {
+                  "id": "auto-6e2351cd044a8967-round-3",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-6e2351cd044a8967-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:11:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-a86ac7299ac07946",
+          "slug": "official-a86ac7299ac07946",
+          "title_ja": "『ラブライブ！スーパースター!!』Liella!が選んだバレンタインのチョコサンドクッキーが予約開始＆2027年バレンタインPOP UP SHOPの開催が決定！",
+          "title_zh": "Liella! Valentine 2027 POP UP SHOP（有乐町丸井）及巧克力饼干预订",
+          "category": "快闪店",
+          "summary": "「LoveLive!Days」presents Liella! Valentine 2027 POP UP SHOP 将于2027年2月5日至2月23日在有楽町マルイ8F举办。另有Liella! 11位成员所选情人节巧克力夹心饼干在カドスト开放预订，预订期2026年11月9日至11月29日23:59，各款3,850日元（含税）。快闪店入场方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-a86ac7299ac07946-rule-0",
+              "kind": "参加",
+              "title": "快闪店期间与地点",
+              "text_zh": "2027年2月5日至2月23日，在有楽町マルイ8F举办。入场或预约方式正文未公布，不能认定无需预约。",
+              "evidence_ja": "■開催期間：2027年2月5日(金)～2月23日(火・祝)\n■開催場所：有楽町マルイ8F",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-a86ac7299ac07946-rule-1",
+              "kind": "参加",
+              "title": "饼干预订",
+              "text_zh": "Liella! 11位成员所选情人节巧克力夹心饼干在カドスト预订，预订期2026年11月9日至11月29日23:59，各款3,850日元（含税）。",
+              "evidence_ja": "カドストにて『ラブライブ！スーパースター!!』より、Liella!のメンバー11人が選んだバレンタインのチョコサンドクッキーが予約開始！\n予約期間：2026年11月9日(月)～11月29日(日)23:59\n「LoveLive!Days」presents 『ラブライブ！スーパースター!!』Valentine 2027 POP UP SHOP in有楽町マルイ\n■開催期間：2027年2月5日(金)～2月23日(火・祝)\n■開催場所：有楽町マルイ8F\n各価格：3,850円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:12:00.000Z",
+          "updated_at": "2026-12-16T19:12:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "liella"
+          ],
+          "venues": [
+            {
+              "id": "auto-a86ac7299ac07946-venue-b728b4f5ff",
+              "city": "东京",
+              "name": "有楽町マルイ8F",
+              "address": null,
+              "start_date": "2027-02-05",
+              "end_date": "2027-02-23",
+              "rounds": [
+                {
+                  "id": "auto-a86ac7299ac07946-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-a86ac7299ac07946-source",
+              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-aec255da837ed379",
+          "slug": "official-aec255da837ed379",
+          "title_ja": "「ラブライブ！サンシャイン!!」×HMV POP UP SHOP 詳細情報の解禁！",
+          "title_zh": "Aqours×HMV POP UP SHOP（东京・大阪）",
+          "category": "快闪店",
+          "summary": "「Love Live! Sunshine!!」×HMV POP UP SHOP：东京会场2026年12月2日至12月15日在HMV&BOOKS SHIBUYA，大阪会场2027年1月13日至1月31日在HMV&BOOKS NAMBA。入场方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-aec255da837ed379-rule-0",
+              "kind": "参加",
+              "title": "东京会场",
+              "text_zh": "2026年12月2日至12月15日，HMV&BOOKS SHIBUYA。入场方式正文未公布。",
+              "evidence_ja": "＜東京会場＞\n2026年12月2日（水）～2026年12月15日（火）\nHMV&BOOKS SHIBUYA",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-aec255da837ed379-rule-1",
+              "kind": "参加",
+              "title": "大阪会场",
+              "text_zh": "2027年1月13日至1月31日，HMV&BOOKS NAMBA。入场方式正文未公布。",
+              "evidence_ja": "＜大阪会場＞\n2027年1月13日（水）～2027年1月31日（日）\nHMV&BOOKS NAMBA",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:12:00.000Z",
+          "updated_at": "2026-12-16T19:12:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "aqours"
+          ],
+          "venues": [
+            {
+              "id": "auto-aec255da837ed379-venue-b5550b2526",
+              "city": "东京",
+              "name": "HMV&BOOKS SHIBUYA",
+              "address": null,
+              "start_date": "2026-12-02",
+              "end_date": "2026-12-15",
+              "rounds": [
+                {
+                  "id": "auto-aec255da837ed379-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            },
+            {
+              "id": "auto-aec255da837ed379-venue-316f679152",
+              "city": "大阪",
+              "name": "HMV&BOOKS NAMBA",
+              "address": null,
+              "start_date": "2027-01-13",
+              "end_date": "2027-01-31",
+              "rounds": [
+                {
+                  "id": "auto-aec255da837ed379-round-1",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-aec255da837ed379-source",
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-d85d9cb0248adf13",
+          "slug": "official-d85d9cb0248adf13",
+          "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 103-105th Fes×ReC：LIVE ～Road to Bloom～",
+          "title_zh": "莲之空 103-105th Fes×ReC：LIVE ～Road to Bloom～",
+          "category": "音乐和声优活动",
+          "summary": "莲之空103-105th Fes×ReC：LIVE于2026年1月21日、22日在Zepp Haneda（TOKYO）共四场。第1至第3场1F站票7,000日元、2F指定席8,000日元、2F后方站票7,000日元；第4场全席指定8,000日元、2F后方站票7,000日元，均含税，入场另需饮料费。预订先行抽选受理期2025年12月6日12:00至12月14日23:59，一般先着发售自2025年12月27日10:00起，售完即止。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-d85d9cb0248adf13-rule-0",
+              "kind": "参加",
+              "title": "场次与会场",
+              "text_zh": "2026年1月21日第1场18:00开场／19:00开演；1月22日第2场10:30开场／11:30开演，第3场13:30开场／14:30开演，第4场18:15开场／19:00开演。会场Zepp Haneda（TOKYO）。",
+              "evidence_ja": "●2026年1月21日（水）\n＜第1回公演＞18:00開場／19:00開演\n●2026年1月22日（木）\n＜第2回公演＞10:30開場／11:30開演\n＜第3回公演＞13:30開場／14:30開演\n＜第4回公演＞18:15開場／19:00開演\n\nZepp Haneda（TOKYO）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-d85d9cb0248adf13-rule-1",
+              "kind": "参加",
+              "title": "票价",
+              "text_zh": "第1至第3场：1F站票7,000日元、2F指定席8,000日元、2F后方站票7,000日元；第4场：全席指定8,000日元、2F后方站票7,000日元，均含税。入场时另需饮料费。",
+              "evidence_ja": "★第1回、第2回、第3回公演\n1Fスタンディング：7,000円（税込）\n2F指定席：8,000円（税込）\n2F後方スタンディング：7,000円（税込）\n★第4回公演\n全席指定：8,000円（税込）\n2F後方スタンディング：7,000円（税込）\n※入場時別途ドリンク代必要",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-d85d9cb0248adf13-rule-2",
+              "kind": "参加",
+              "title": "报名方式",
+              "text_zh": "预订先行抽选受理期2025年12月6日12:00至12月14日23:59；一般先着发售自2025年12月27日10:00起，达到预定枚数即结束。",
+              "evidence_ja": "＜プレオーダー先行（抽選）＞\n■受付期間：2025年12月6日（土）12:00～12月14日（日）23:59\n＜一般発売（先着）＞\n■発売日：2025年12月27日（土）AM10:00～\n※先着順での販売となりますので予定枚数に達し次第受付終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "预订先行抽选；另有一般先着发售自2025年12月27日10:00起，售完即止。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:11:00.000Z",
+          "updated_at": "2026-12-16T19:11:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-d85d9cb0248adf13-venue-7e93ff97fb",
+              "city": "东京",
+              "name": "Zepp Haneda（TOKYO）",
+              "address": null,
+              "start_date": "2026-01-21",
+              "end_date": "2026-01-22",
+              "rounds": [
+                {
+                  "id": "auto-d85d9cb0248adf13-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2025-12-06T12:00:00+09:00",
+                  "closes_at": "2025-12-14T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+                  "note": "预订先行抽选；另有一般先着发售自2025年12月27日10:00起，售完即止。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-d85d9cb0248adf13-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:11:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-e815358ba659fcb5",
+          "slug": "official-e815358ba659fcb5",
+          "title_ja": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』×『チュッパチャプス』コラボ決定！",
+          "title_zh": "虹咲×珍宝珠联动快闪（池袋P′PARCO）",
+          "category": "快闪店",
+          "summary": "虹咲×「チュッパチャプス」联动：店头举办期间2026年12月25日至2027年1月6日，地点为eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F。此前开放到店取货预订，预订期至2026年11月15日。入场方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-e815358ba659fcb5-rule-0",
+              "kind": "参加",
+              "title": "店头期间与地点",
+              "text_zh": "2026年12月25日至2027年1月6日，eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F。入场方式正文未公布。",
+              "evidence_ja": "〇店頭開催期間：2026/12/25(金)～2027/01/06(水)\neeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-e815358ba659fcb5-rule-1",
+              "kind": "参加",
+              "title": "到店取货预订",
+              "text_zh": "12月25日店头发售前开放到店取货预订，预订期至2026年11月15日。",
+              "evidence_ja": "12/25(金)からの店頭発売に先駆けて、本日より店頭受取予約が開始！\n〇店頭受取予約期間：～2026/11/15(日)",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:12:00.000Z",
+          "updated_at": "2026-12-16T19:12:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "nijigasaki"
+          ],
+          "venues": [
+            {
+              "id": "auto-e815358ba659fcb5-venue-20bc023918",
+              "city": "东京",
+              "name": "eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
+              "address": null,
+              "start_date": "2026-12-25",
+              "end_date": "2027-01-06",
+              "rounds": [
+                {
+                  "id": "auto-e815358ba659fcb5-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-e815358ba659fcb5-source",
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7",
+          "slug": "official-f86ba6cf06b5aed7",
+          "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 6th Live Dream ～Bloom Garden Party～",
+          "title_zh": "莲之空 6th Live Dream ～Bloom Garden Party～",
+          "category": "音乐和声优活动",
+          "summary": "莲之空6th Live Dream共四站：福冈站2026年5月2日、3日在マリンメッセ福岡B館，兵库站2026年5月23日、24日在神戸ワールド記念ホール，神奈川站2026年5月30日、31日在ぴあアリーナMM，埼玉站2026年7月11日、12日在ベルーナドーム。福冈、兵库、神奈川站全席指定13,000日元，埼玉站全席指定14,500日元，另有U-20折扣票等。最速先行抽选凭封入申込券受理，一般发售一次抽选受理期2026年3月7日12:00至3月22日23:59。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-0",
+              "kind": "参加",
+              "title": "福冈站",
+              "text_zh": "Bloom Stage，2026年5月2日16:00开场／17:00开演，5月3日14:00开场／15:00开演，マリンメッセ福岡B館。",
+              "evidence_ja": "＜Bloom Stage／福岡公演＞\nDay.1　2026年5月2日（土）16:00開場／17:00開演\nDay.2　2026年5月3日（日）14:00開場／15:00開演\n福岡・マリンメッセ福岡B館",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-1",
+              "kind": "参加",
+              "title": "兵库站",
+              "text_zh": "Garden Stage，2026年5月23日16:00开场／17:00开演，5月24日14:00开场／15:00开演，神戸ワールド記念ホール。",
+              "evidence_ja": "＜Garden Stage／兵庫公演＞\nDay.1　2026年5月23日（土）16:00開場／17:00開演\nDay.2　2026年5月24日（日）14:00開場／15:00開演\n兵庫・神戸ワールド記念ホール",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-2",
+              "kind": "参加",
+              "title": "神奈川站",
+              "text_zh": "Party Stage，2026年5月30日16:00开场／17:00开演，5月31日14:00开场／15:00开演，ぴあアリーナMM。",
+              "evidence_ja": "＜Party Stage／神奈川公演＞\nDay.1　2026年5月30日（土）16:00開場／17:00開演\nDay.2　2026年5月31日（日）14:00開場／15:00開演\n神奈川・ぴあアリーナMM",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-3",
+              "kind": "参加",
+              "title": "埼玉站",
+              "text_zh": "Bloom Garden Party Stage，2026年7月11日14:00开场／16:00开演，7月12日13:00开场／15:00开演，ベルーナドーム。",
+              "evidence_ja": "＜Bloom Garden Party Stage／埼玉公演＞\nDay.1　2026年7月11日（土）14:00開場／16:00開演\nDay.2　2026年7月12日（日）13:00開場／15:00開演\n埼玉・ベルーナドーム",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-4",
+              "kind": "参加",
+              "title": "票价",
+              "text_zh": "福冈、兵库、神奈川站：全席指定13,000日元、U-20折扣票6,500日元、站票12,000日元；埼玉站：全席指定14,500日元、当日券全席指定15,000日元、看台后方指定席10,000日元、U-20折扣票7,000日元，均含税。",
+              "evidence_ja": "★対象公演：＜Bloom Stage／福岡公演＞、＜Garden Stage／兵庫公演＞、＜Party Stage／神奈川公演＞\n全席指定：13,000円（税込）\nU-20割引チケット：6,500円（税込）\n立見：12,000円（税込）\n★対象公演：＜Bloom Garden Party Stage／埼玉公演＞\n全席指定：14,500円（税込）\n当日券／全席指定：15,000円（税込）\nスタンド後方指定席：10,000円（税込）\nU-20割引チケット：7,000円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-rule-5",
+              "kind": "参加",
+              "title": "报名方式",
+              "text_zh": "最速先行抽选凭封入申込券受理；一般发售一次抽选受理期2026年3月7日12:00至3月22日23:59。",
+              "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（一次抽選）＞\n■受付期間：2026年3月7日（土）12:00～3月22日（日）23:59",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:11:00.000Z",
+          "updated_at": "2026-12-16T19:11:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-venue-9cb3bbaabf",
+              "city": "福冈",
+              "name": "マリンメッセ福岡B館",
+              "address": null,
+              "start_date": "2026-05-02",
+              "end_date": "2026-05-03",
+              "rounds": [
+                {
+                  "id": "auto-f86ba6cf06b5aed7-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2026-03-07T12:00:00+09:00",
+                  "closes_at": "2026-03-22T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+                  "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-venue-68c5cd814a",
+              "city": "神户",
+              "name": "神戸ワールド記念ホール",
+              "address": null,
+              "start_date": "2026-05-23",
+              "end_date": "2026-05-24",
+              "rounds": [
+                {
+                  "id": "auto-f86ba6cf06b5aed7-round-1",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2026-03-07T12:00:00+09:00",
+                  "closes_at": "2026-03-22T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+                  "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-venue-0817752de2",
+              "city": "横滨",
+              "name": "ぴあアリーナMM",
+              "address": null,
+              "start_date": "2026-05-30",
+              "end_date": "2026-05-31",
+              "rounds": [
+                {
+                  "id": "auto-f86ba6cf06b5aed7-round-2",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2026-03-07T12:00:00+09:00",
+                  "closes_at": "2026-03-22T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+                  "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+                }
+              ]
+            },
+            {
+              "id": "auto-f86ba6cf06b5aed7-venue-28200ff720",
+              "city": "所泽",
+              "name": "ベルーナドーム",
+              "address": null,
+              "start_date": "2026-07-11",
+              "end_date": "2026-07-12",
+              "rounds": [
+                {
+                  "id": "auto-f86ba6cf06b5aed7-round-3",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2026-03-07T12:00:00+09:00",
+                  "closes_at": "2026-03-22T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+                  "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:11:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-fd3ef5b17cb41dec",
+          "slug": "official-fd3ef5b17cb41dec",
+          "title_ja": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』ニジガクメンバーからバレンタインのチョコサンドクッキーが予約開始＆2027年ホワイトデーPOP UP SHOPの開催が決定！",
+          "title_zh": "虹咲 White Day 2027 POP UP SHOP（有乐町丸井）及巧克力饼干预订",
+          "category": "快闪店",
+          "summary": "「LoveLive!Days」presents 虹咲 White Day 2027 POP UP SHOP 将于2027年3月1日至3月14日在有楽町マルイ8F举办。另有虹咲13位成员白色情人节巧克力夹心饼干与周边套装在カドスト开放预订，预订期为2026年11月9日至12月6日23:59，各款价格3,850日元（含税）。快闪店入场方式正文未公布。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-fd3ef5b17cb41dec-rule-0",
+              "kind": "参加",
+              "title": "快闪店期间与地点",
+              "text_zh": "2027年3月1日至3月14日，在有楽町マルイ8F举办。入场或预约方式正文未公布，不能认定无需预约。",
+              "evidence_ja": "■開催期間：2027年3月1日(月)～3月14日(日)\n■開催場所：有楽町マルイ8F",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            },
+            {
+              "id": "auto-fd3ef5b17cb41dec-rule-1",
+              "kind": "参加",
+              "title": "饼干套装预订",
+              "text_zh": "虹咲13位成员的白色情人节巧克力夹心饼干与周边套装在カドスト预订，预订期2026年11月9日至12月6日23:59，各款3,850日元（含税）。",
+              "evidence_ja": "カドストにて『ラブライブ！虹ヶ咲学園スクールアイドル同好会』より、ニジガクメンバー13人からホワイトデーのチョコサンドクッキーとグッズセットが予約開始！\n予約期間：2026年11月9日(月)～12月6日(日)23:59\n「LoveLive!Days」presents 『ラブライブ！虹ヶ咲学園スクールアイドル同好会』White Day 2027 POP UP SHOP in有楽町マルイ\n■開催期間：2027年3月1日(月)～3月14日(日)\n■開催場所：有楽町マルイ8F\n各価格：3,850円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-16"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-16T19:07:00.000Z",
+          "updated_at": "2026-12-16T19:07:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "nijigasaki"
+          ],
+          "venues": [
+            {
+              "id": "auto-fd3ef5b17cb41dec-venue-d014550971",
+              "city": "东京",
+              "name": "有楽町マルイ8F",
+              "address": null,
+              "start_date": "2027-03-01",
+              "end_date": "2027-03-14",
+              "rounds": [
+                {
+                  "id": "auto-fd3ef5b17cb41dec-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+                  "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-fd3ef5b17cb41dec-source",
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-16T19:07:00.000Z"
+            }
+          ]
         }
       ]
     },
@@ -23758,6 +25022,302 @@
     ],
     "announcements": [
       {
+        "id": "67f9299edc54ad47e9153bc1",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+        "title": "「クッピーラムネ」と「ラブライブ！シリーズ」のコラボレーション 商品情報＆購入特典のお知らせ",
+        "first_seen_at": "2026-11-09T14:21:29.990Z",
+        "last_seen_at": "2026-12-16T19:12:00.000Z",
+        "changed_at": "2026-12-16T19:12:00.000Z",
+        "content_hash": "16116e98e9d8e01e535442a1c1727e7d22b9a1bebb12e85a5ebee9f52e5ba8ec",
+        "related_event_ids": [
+          "auto-67f9299edc54ad47"
+        ],
+        "images": []
+      },
+      {
+        "id": "a86ac7299ac07946c73d4342",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+        "title": "『ラブライブ！スーパースター!!』Liella!が選んだバレンタインのチョコサンドクッキーが予約開始＆2027年バレンタインPOP UP SHOPの開催が決定！",
+        "first_seen_at": "2026-11-09T14:21:29.990Z",
+        "last_seen_at": "2026-12-16T19:12:00.000Z",
+        "changed_at": "2026-12-16T19:12:00.000Z",
+        "content_hash": "5684dd314a1643752a69683254bc19301f2a6576a9b17cd77b7f8ad408a50a9f",
+        "related_event_ids": [
+          "auto-a86ac7299ac07946"
+        ],
+        "images": []
+      },
+      {
+        "id": "aec255da837ed37967876207",
+        "source_id": "aqours-official",
+        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+        "title": "「ラブライブ！サンシャイン!!」×HMV POP UP SHOP 詳細情報の解禁！",
+        "first_seen_at": "2026-11-11T15:16:21.467Z",
+        "last_seen_at": "2026-12-16T19:12:00.000Z",
+        "changed_at": "2026-12-16T19:12:00.000Z",
+        "content_hash": "87ccc88908cbdb3dbae69e6ef8d0e205151cfcfa8e424dfe13a32b472b3aec19",
+        "related_event_ids": [
+          "auto-aec255da837ed379"
+        ],
+        "images": []
+      },
+      {
+        "id": "e815358ba659fcb5106a0122",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+        "title": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』×『チュッパチャプス』コラボ決定！",
+        "first_seen_at": "2026-11-09T14:21:29.990Z",
+        "last_seen_at": "2026-12-16T19:12:00.000Z",
+        "changed_at": "2026-12-16T19:12:00.000Z",
+        "content_hash": "a57615a96f98eee65526533a6191ff503367708165a4979950843b86131f54b1",
+        "related_event_ids": [
+          "auto-e815358ba659fcb5"
+        ],
+        "images": []
+      },
+      {
+        "id": "fdc224fad7ccb987ec71bc17",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6787",
+        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
+        "first_seen_at": "2026-11-10T14:09:50.431Z",
+        "last_seen_at": "2026-12-16T19:12:00.000Z",
+        "changed_at": "2026-12-16T19:12:00.000Z",
+        "content_hash": "6a0903c92f860fce96fb48bb81c51a4c66dd6277f298c3ecb5023457f6102d1c",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "05dc8574efdf67c49cc9e519",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 4th Live Dream ～Bloom, The Dream Believers～",
+        "first_seen_at": "2026-10-29T11:23:32.044Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "b50770647446238776b2d82e909200dbfdc122efb9ad8b70749a78dfe4d72d80",
+        "related_event_ids": [
+          "auto-05dc8574efdf67c4"
+        ],
+        "images": []
+      },
+      {
+        "id": "09b2bb28952e5ad0c56e5153",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6760",
+        "title": "「虹ヶ咲学園キッチンカー」より通常メニュー発売のお知らせ",
+        "first_seen_at": "2026-11-02T13:56:17.834Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "83081acb946f07351f01dcdbb94c51b836af5928ae5165d7ac8eb6fd0f62fef3",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "1a3c9673e6abad974918b807",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6785",
+        "title": "「Photoism × LoveLive! Series 15th Anniversary ラブライブ！フェス」コラボサービス開始の案内",
+        "first_seen_at": "2026-11-11T15:16:21.467Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "b779e263e35db09aa0be8e0af8794835c36e68a7b0aa45adad1ae704e6ef54d0",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "24623a7ff0f1f2216c247974",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20238",
+        "title": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 DAY2 のご鑑賞ありがとうございました！本日の告知内容まとめはこちら！",
+        "first_seen_at": "2026-11-08T14:34:08.544Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "a8a30ebfd793bf73e569f7565721c657eda90de436a1ea3572e3f8da2ca6312b",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "2a1bae84f11f661a20cad8b8",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 5th Live Tour ～4Pair Power Spread!!!!～",
+        "first_seen_at": "2026-10-29T11:23:32.044Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "0a6a4cf6aae2bf9386ed3ca4dc2233037565646798fca544d48b035f2227f75b",
+        "related_event_ids": [
+          "auto-2a1bae84f11f661a"
+        ],
+        "images": []
+      },
+      {
+        "id": "320d0e1c2e4b9dace6d51a0a",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6764",
+        "title": "「虹ヶ咲学園キッチンカー」よりバースデー記念ドリンクメニュー販売のお知らせ",
+        "first_seen_at": "2026-11-06T14:50:27.409Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "f46513070aa56d1cb4606ad94da058fab3771848f5908ddd3725cff29c9f96a5",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "5ff5514150c5e86f42a14369",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6755",
+        "title": "「NTTドコモ×ラブライブ！シリーズ コラボキャンペーン」第2弾がスタート！",
+        "first_seen_at": "2026-11-02T13:56:17.834Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "45766984b1a3c7ba99f5cdf263d09b50fe35b4cd882167b8c67839611734fb61",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "63e9f9ae966e1ff95609391c",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6696",
+        "title": "ラブライブ！ シリーズ オフィシャルカードゲーム　モーリーファンタジー・PALO限定プライズ＆カプセルトイが登場！",
+        "first_seen_at": "2026-10-27T22:24:46.418Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "4803cf6500540fe4a14611577b2d13ad824c152095a0f3000bfdfd1e57982c64",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "6c22247413ff4d8c2c212b09",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6815",
+        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
+        "first_seen_at": "2026-11-16T16:07:56.885Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "a52aa71fa5beb549bdf1d0f831b9613bfd2a9b7a247eba216a23787f8e840d39",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "6e2351cd044a8967f55cafaf",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+        "title": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』× 加賀温泉郷コラボ　コラボ詳細のお知らせ",
+        "first_seen_at": "2026-11-13T21:41:29.816Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "dd22bfd176e9552feb5919948cfa4cfc45532f39f4ede7b6d4e6c62a7803c3e5",
+        "related_event_ids": [
+          "auto-6e2351cd044a8967"
+        ],
+        "images": []
+      },
+      {
+        "id": "88df7796c9855181a61864d5",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6773",
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ×８番らーめんコラボの第二弾の開催決定のお知らせ",
+        "first_seen_at": "2026-11-05T14:06:24.884Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "b70c48198bf5aacdda502d13269d6008134b287c72f3a7fc013900c3824669b1",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "8bbd1f30aa5f59b626ca3411",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6812",
+        "title": "「ラブライブ！蓮ノ空女学院スクールアイドルクラブ Link Live Dream ～おいでよ！石川大観光Ⅱ～」シャトルバス運行について",
+        "first_seen_at": "2026-11-13T21:41:29.816Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "d9732fe6b0ec29f00b2fc08a9b2d86e60571c20cc0813ab4e32126735d3edbab",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "9fc593b0ca57187ca4af7768",
+        "source_id": "aqours-official",
+        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6756",
+        "title": "浦の星女学院キッチンカーより新メニューのお知らせ",
+        "first_seen_at": "2026-11-02T13:56:17.834Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "3b178e7649648f8f48403cdedf01b58b7f8ed5446c974dc85ac858f3d9f2a729",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "a1e69e2b8d339baf7fc7fd31",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6789",
+        "title": "ラブライブ！シリーズ×GiGOコラボカフェ秋葉原3号館10周年コラボカフェ詳細更新のお知らせ",
+        "first_seen_at": "2026-11-11T15:16:21.467Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "ad4534157ebbadf1ef7ce98da5f50321819e51fdae7ffc62a12e07b1eac31196",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "cd253c3e90d11e6b26970866",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20235",
+        "title": "学園アイドルマスター LIVE TOUR -標- ファイナル公演 DAY1 のご鑑賞ありがとうございました！本日の告知内容まとめはこちら！",
+        "first_seen_at": "2026-11-07T14:04:00.169Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "dd1fa0ccf6ca10b78198df0bd96ecea0b27ff48ad8c18312114900c9da886139",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "d85d9cb0248adf13fa7546c4",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 103-105th Fes×ReC：LIVE ～Road to Bloom～",
+        "first_seen_at": "2026-10-29T11:23:32.044Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "3fc50d2075222704219559699fedb04f4dc642617b4653cbf58d279e6dd1baf1",
+        "related_event_ids": [
+          "auto-d85d9cb0248adf13"
+        ],
+        "images": []
+      },
+      {
+        "id": "f86ba6cf06b5aed7cf0cc58a",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 6th Live Dream ～Bloom Garden Party～",
+        "first_seen_at": "2026-10-29T11:23:32.044Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "e5c5abd1505f4d61062acaa3cf4d3a80349e21ac7bb8c610dbe28b6bc0005a2c",
+        "related_event_ids": [
+          "auto-f86ba6cf06b5aed7"
+        ],
+        "images": []
+      },
+      {
+        "id": "fd3ef5b17cb41dec79c8a31d",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+        "title": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』ニジガクメンバーからバレンタインのチョコサンドクッキーが予約開始＆2027年ホワイトデーPOP UP SHOPの開催が決定！",
+        "first_seen_at": "2026-11-11T15:16:21.467Z",
+        "last_seen_at": "2026-12-16T19:07:00.000Z",
+        "changed_at": "2026-12-16T19:07:00.000Z",
+        "content_hash": "6c1603e2694b2399c96c353c56689894f19cd6c11d9bc02e3aed0b81df05e399",
+        "related_event_ids": [
+          "auto-fd3ef5b17cb41dec"
+        ],
+        "images": []
+      },
+      {
         "id": "390bf3255a6655802d94a7ea",
         "source_id": "starlight-news",
         "source_url": "https://revuestarlight.com/news/11338/",
@@ -24544,24 +26104,6 @@
         "images": []
       },
       {
-        "id": "6c22247413ff4d8c2c212b09",
-        "source_id": "liella-official",
-        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6815",
-        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
-        "first_seen_at": "2026-11-16T16:07:56.885Z",
-        "last_seen_at": "2026-11-16T16:07:56.885Z",
-        "changed_at": "2026-11-16T16:07:56.885Z",
-        "content_hash": "c14fdfaf958cbab94e23c18045caa3a91189554b3a5b8c366d2de3f6f42cd947",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/12/1002/tFa84iM0iZe3KTcO/IYPxdjQIc3SJCDai.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
         "id": "d507a8397d5b899272b84600",
         "source_id": "lovelive-series-live",
         "source_url": "https://www.lovelive-anime.jp/special/live/live_detail.php?p=15th_lovelivefest_encore",
@@ -24574,89 +26116,6 @@
           "auto-d507a8397d5b8992"
         ],
         "images": []
-      },
-      {
-        "id": "6e2351cd044a8967f55cafaf",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
-        "title": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』× 加賀温泉郷コラボ コラボ詳細のお知らせ",
-        "first_seen_at": "2026-11-13T21:41:29.816Z",
-        "last_seen_at": "2026-11-13T21:41:29.816Z",
-        "changed_at": "2026-11-13T21:41:29.816Z",
-        "content_hash": "5e2f321d0770b72bedae54fa79bfb9e26a213c07880c88a8994cfe73a162a6a8",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/ByLWQNKYgy6n9TAw/NTCVkgvdHLzQjZid.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/9iQXTBE1N5ibLsFA/Xx5RFUZ8mWubkxAV.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/m5ANfi1iCJUXGqAH/gjWB6RMH1LMlAurX.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/Ny7QxzijX1OiCrWc/Xsqt3iKVDpb0j6qT.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/LCtmdDELuSNU3aYl/vyMoMyCxaKOxLmhc.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/07/31/1002/IQ0V15NeIar1lUCZ/hBaRpWpJ22cVXFl5.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/dmkul0RmRF00ZM0y/mQcQy7ShAYXiwCzd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/Z4WOzPM7jqW20ysD/zc8DBaT7QgcztwAQ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/IiwBWuu9JHKjqKCD/Q1h3orlJ1bZ2iFDm.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/lNvcLAA5gLuJalQR/ovmQQZbSvPEQpbTy.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/x5dXV0m7x4yIA6gK/n5j8gD7jOcwcqSao.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/0ysbCAmksYUkpmyi/pemAtvmonYtiCzSw.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/WUmSKD1hEUh3ad4N/ZjHAXRX2jmchuTqr.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/08/01/1002/2FrkPsZomRu6PSUC/yh8kuObZEp8IcS2E.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
       },
       {
         "id": "81848aee066a35252bcb295f",
@@ -24693,66 +26152,6 @@
         "images": [
           {
             "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/live/2026/09/03/1002/NxLuZEh2hhMek7is/p1h3XcoSoKvN2x1g.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "8bbd1f30aa5f59b626ca3411",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6812",
-        "title": "「ラブライブ！蓮ノ空女学院スクールアイドルクラブ Link Live Dream ～おいでよ！石川大観光Ⅱ～」シャトルバス運行について",
-        "first_seen_at": "2026-11-13T21:41:29.816Z",
-        "last_seen_at": "2026-11-13T21:41:29.816Z",
-        "changed_at": "2026-11-13T21:41:29.816Z",
-        "content_hash": "de5eda282f97a25d7bd4ef1b7e5e898ddc010bcff99dd2551c57638c6e253828",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
-        "id": "1a3c9673e6abad974918b807",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6785",
-        "title": "「Photoism × LoveLive! Series 15th Anniversary ラブライブ！フェス」コラボサービス開始の案内",
-        "first_seen_at": "2026-11-11T15:16:21.467Z",
-        "last_seen_at": "2026-11-12T22:50:54.637Z",
-        "changed_at": "2026-11-12T22:50:54.637Z",
-        "content_hash": "97b1968a85fe20583d6e064f26b497eb332d2507d0b62b2d86f2998cf0a5c918",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/9z2MMbwYtDJI4lLv/lWEUZ7NhZnV4GxPV.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/Ki7IghYIlGRw4PLL/xs9LrSZknvZxkZup.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/5SqP77IHgBQF5s0H/U9t5IOUvgpFlwqt2.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/QeqwDV2r2BgRw5qr/NmlZKGJgxFyDsj7t.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/iTHwWO5KBOcnLrUk/jPjHX3ZP9tRiGIF9.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/MkmiKr2KQA2qOk6S/OEfpFcv8doPLpKX4.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/DSje9yZ4GxK70BKK/VMOzGrdZYu48UK4c.jpeg",
             "alt": "",
             "kind": "unknown"
           }
@@ -24864,468 +26263,6 @@
         ]
       },
       {
-        "id": "a1e69e2b8d339baf7fc7fd31",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6789",
-        "title": "ラブライブ！シリーズ×GiGOコラボカフェ秋葉原3号館10周年コラボカフェ詳細更新のお知らせ",
-        "first_seen_at": "2026-11-11T15:16:21.467Z",
-        "last_seen_at": "2026-11-11T15:16:21.467Z",
-        "changed_at": "2026-11-11T15:16:21.467Z",
-        "content_hash": "7b2bf2b1d5ef3eea87ea563b517c1c948e5b630f5955ad4e3f635abb1d8915f5",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/JvXoGYe0uqoVxcAS/QoNemrO0gsqSSvVz.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/SPvAr5iSf3sV1UU3/DwwtVusm7GXwmz4U.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/KRb3I9AvyhcjBsH8/iGnOcOkWrmhC9tZB.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/hdyVf8m1eSmBUP5f/JXByjfuaK7KMuwMx.jpeg",
-            "alt": "",
-            "kind": "menu"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/jxK806LYsfpuheDC/IngoNrvY3DpqHHkz.jpeg",
-            "alt": "",
-            "kind": "menu"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/TEwHg0pkuE67meLC/2mmfc6QWV0PPhuKu.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/7MfQTfMDLLBEOaec/GKtiAvdnEE72usAk.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/Nh6xB7YdEA12tGbC/TcITO43i76cprNNd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/vbyaJjdQsJ05YGMX/ffb9ul9f9G0BH6nJ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/KZkTIqUOUQQsi2PT/XNGkyfHkrNWqVCzS.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/0Q0xfxBw0UqZ3iR5/2HFDbb8XrpruLJBk.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/VjjZqLbZ54Zv0xeh/MREudwDorgnJ6e3S.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/6Tf2hcdOYiZ5XctJ/WoHv7E8ZiQ7ZWbkb.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/IT6OksCQ5ATRsJfq/5NZ6yX2CUWqnsMEf.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/A4trTId8Rgx9knwv/hhKpiaNxMUpBFxSq.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/KonkMXIUG6hLme9x/ZafgtveTpvbwgA7l.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/XLVbgVxOFDkxsV0j/Q9n96EPXgab6jRU1.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/Kg7OviDKI6WPCozA/YdrIi6Xwbik8fXFA.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "aec255da837ed37967876207",
-        "source_id": "aqours-official",
-        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
-        "title": "「ラブライブ！サンシャイン!!」×HMV POP UP SHOP 詳細情報の解禁！",
-        "first_seen_at": "2026-11-11T15:16:21.467Z",
-        "last_seen_at": "2026-11-11T15:16:21.467Z",
-        "changed_at": "2026-11-11T15:16:21.467Z",
-        "content_hash": "514a741ee9c2aab70aca890443d97306c0ed963a52e3214ab2bcd05193911b03",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/fdkjSvijFjLfCssU/aWPhwvq8VD7uZFQF.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/VT5eEdNlWife53py/XmJ5Za9DPPIdr7o9.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/H9Gj42VuUDdLiQ1p/rMngoRImpRitjuFu.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/XAup0OfQghPSNAXl/udwQjPXtRLPAWwnR.jpeg",
-            "alt": "",
-            "kind": "bonus"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/8QPcFDkNvaPszI6I/4DRsE6CepMU3PV7f.jpeg",
-            "alt": "",
-            "kind": "bonus"
-          }
-        ]
-      },
-      {
-        "id": "fd3ef5b17cb41dec79c8a31d",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
-        "title": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』ニジガクメンバーからバレンタインのチョコサンドクッキーが予約開始＆2027年ホワイトデーPOP UP SHOPの開催が決定！",
-        "first_seen_at": "2026-11-11T15:16:21.467Z",
-        "last_seen_at": "2026-11-11T15:16:21.467Z",
-        "changed_at": "2026-11-11T15:16:21.467Z",
-        "content_hash": "93df8510971b1763d322c238b771141e45f35b3c4c776b7fdc69e5c247e0a279",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/K9Gk57ujWx1IqOiK/mKPXJ0byyDmsnMAC.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/mZNo5hJJD40P2tZm/gK32BJTOeX90m4nv.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/RlOIdLOyibOOsQxi/KgPaOQtrfBnt3Ao2.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/KAbuRCalkoBocARq/TWz4TvvGGDnVcMU3.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/jng8nMxnWRXiPYIW/g33OvvWIVT5ja1BX.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/D1NmnDAQYq7O8uq6/JtYCyCnB7vPUwChY.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/M57UqIF2ONG4N6de/uEb4WHOgcX4k2Pmw.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/IAWT9hmObMKwQtvr/uWE1upGc0cF5wSJn.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/xuNx2d1RxDi4MqI7/mMKejTsHKZvKGP33.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/wiy81Id1GdcFhNoL/Le7jkF2CJgSWEQir.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/h4ZMxkPK8hDbcZAU/7AsEWE51DuK8JQfO.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/XclCNnX7AGOwwdSI/Be2JKmklOXzIYjad.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/ybEJcleH0srLn2js/qblG9UnmWhn9PKBW.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/BcD9S7mDyDDE7nfh/XXoIyfm0YqTVc1T8.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/D4KD0bkPh544Tfsg/umdzAOye12QnM6G7.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/N7R4BLtKQTr8MPq9/LJZMOApIZ4ts4PpG.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/Y9fCX5yxyM6CJcbI/0lZscjZEslbIXOKr.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/Q9KLasJgzEAD0UO7/wdeXgBKgsCanuYYC.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/11/1002/PFqnF7XmJrjaYPxq/wC4H8pdNtHBZf042.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "fdc224fad7ccb987ec71bc17",
-        "source_id": "liella-official",
-        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6787",
-        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
-        "first_seen_at": "2026-11-10T14:09:50.431Z",
-        "last_seen_at": "2026-11-10T14:09:50.431Z",
-        "changed_at": "2026-11-10T14:09:50.431Z",
-        "content_hash": "9afb51845077ae00bc8b5f6351d6faf3c68875a587b4ef08235bad5c8c595637",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/91ODZKIJhXbvFDnQ/PD0JS0rmyil6o2Ze.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "67f9299edc54ad47e9153bc1",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
-        "title": "「クッピーラムネ」と「ラブライブ！シリーズ」のコラボレーション 商品情報＆購入特典のお知らせ",
-        "first_seen_at": "2026-11-09T14:21:29.990Z",
-        "last_seen_at": "2026-11-09T14:21:29.990Z",
-        "changed_at": "2026-11-09T14:21:29.990Z",
-        "content_hash": "f209ddec5b7b4bdfaf474c6f9c8053d72b8e64e8d96882bbae62778d67fae7ae",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/09/1002/LvoGeFVolADuC1jd/SrYTpYUeCF4QKK6O.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/09/1002/SoSGkQbVOPtr7paT/RzuSpHcBeK8DSbXD.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/09/1002/YpCGGFAuIF7ouJjs/fmx6eIOFGWllBSdd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/09/1002/2zWBeEvQiaxRIQog/ozMuNEeQ9pvzLjVr.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/09/1002/6bpOeawk4nlmhhx2/VqVZutNMvcnw3MVp.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "a86ac7299ac07946c73d4342",
-        "source_id": "liella-official",
-        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
-        "title": "『ラブライブ！スーパースター!!』Liella!が選んだバレンタインのチョコサンドクッキーが予約開始＆2027年バレンタインPOP UP SHOPの開催が決定！",
-        "first_seen_at": "2026-11-09T14:21:29.990Z",
-        "last_seen_at": "2026-11-09T14:21:29.990Z",
-        "changed_at": "2026-11-09T14:21:29.990Z",
-        "content_hash": "069dbc1dd7ff51cf70f750d523df71769ff44c7b732f0c7d22954c328753dd7e",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/1KrrDXeVQnnkeD4M/CM809WgBi7XiTvPl.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/WOeaR2bdnWHHvJw6/arEarvcyngFwPmT1.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/JdhPl5XBaGa3pqpl/TmQyMpA0FSuneD06.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/vPIelzOhEt0XdkwC/dvvnxH9oxWvd7X8S.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/CxFM55VqWLtoR6Df/KsD13KWAdoFAMLNQ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/s1fjWPboAPwtcX5h/ZM7RrigJkXnVtN9N.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/PI9aJOozxN3iAboe/3yo1BD6EL8fdyhhT.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/9Wxi5nY1J2iF8zFn/pVKYaPWcnQGmpXqv.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/WfPTtuKHd9yLmSPp/3457VdePXE8bjotG.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/xFFKNu3IvqISV7W2/gMm6vj4XSVhtpags.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/cpWsPPFAyiMw92XA/T2wIQz7bdas8mydK.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/s1A5XKZJRuxURUyT/8Y7VRskIc5gnGmS9.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/8oxruLUw21DtIs5c/3F7iAgfXadTzqBPh.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/IylDF5PpbSfzibbC/4Pkj1BviNtoF1UVW.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/yuigaoka/common/api/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/YlxCh3Gev3mBpCRi/CBSglfVU3IKRRtnW.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "e815358ba659fcb5106a0122",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
-        "title": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』×『チュッパチャプス』コラボ決定！",
-        "first_seen_at": "2026-11-09T14:21:29.990Z",
-        "last_seen_at": "2026-11-09T14:21:29.990Z",
-        "changed_at": "2026-11-09T14:21:29.990Z",
-        "content_hash": "f3aa90e49c963ef9c59b7567cf1b63926f51a00b1b3972ae22ab72c6bf5bed5e",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/qp6QxP4aYKiQa94s/UBBei1YMGpfvF0JB.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/I3JPJiKoHzucoGqz/aSu8kYDr08BudRKJ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/TC6i9SnfvqDDpQnE/Jg7GdatCP81uYOLo.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/06/1002/lhznAkrGQSsutufa/mX8oz46ejsazjqg0.jpeg",
-            "alt": "",
-            "kind": "bonus"
-          }
-        ]
-      },
-      {
-        "id": "24623a7ff0f1f2216c247974",
-        "source_id": "gakuen-idolmaster-portal",
-        "source_url": "https://idolmaster-official.jp/news/01_20238",
-        "title": "【学マス標ツアー】学園アイドルマスター LIVE TOUR -標- ファイナル公演 DAY2 のご鑑賞ありがとうございました！本日の告知内容まとめはこちら！",
-        "first_seen_at": "2026-11-08T14:34:08.544Z",
-        "last_seen_at": "2026-11-09T14:55:06.193Z",
-        "changed_at": "2026-11-08T14:34:08.544Z",
-        "content_hash": "1a7ff65f1ce8b0092f0bac099244bbe5cb32f4e44fc2da5d4ba716a2cc3e2db1",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
-        "id": "a447a8a4834657f3f4b80c1c",
-        "source_id": "gakuen-idolmaster-portal",
-        "source_url": "https://idolmaster-official.jp/news/01_20322",
-        "title": "【学マス】スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
-        "first_seen_at": "2026-11-07T14:04:00.169Z",
-        "last_seen_at": "2026-11-09T14:55:06.193Z",
-        "changed_at": "2026-11-07T14:04:00.169Z",
-        "content_hash": "205482a6d524288ad28a451363c0ecb7d923b894f49c1b7d4fcc56f23d2676fa",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
-        "id": "cd253c3e90d11e6b26970866",
-        "source_id": "gakuen-idolmaster-portal",
-        "source_url": "https://idolmaster-official.jp/news/01_20235",
-        "title": "【学マス標ツアー】学園アイドルマスター LIVE TOUR -標- ファイナル公演 DAY1 のご鑑賞ありがとうございました！本日の告知内容まとめはこちら！",
-        "first_seen_at": "2026-11-07T14:04:00.169Z",
-        "last_seen_at": "2026-11-09T14:55:06.193Z",
-        "changed_at": "2026-11-07T14:04:00.169Z",
-        "content_hash": "992c4c33044c87bc42a8e0ffb818243245ab9eb0f33ced40a25f2d1013008910",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
         "id": "1c624082c33b649c8b8ffd8f",
         "source_id": "aqours-official",
         "source_url": "https://www.lovelive-anime.jp/uranohoshi/live/live_detail.php?p=jimoai5th",
@@ -25426,24 +26363,6 @@
         ]
       },
       {
-        "id": "320d0e1c2e4b9dace6d51a0a",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6764",
-        "title": "「虹ヶ咲学園キッチンカー」よりバースデー記念ドリンクメニュー販売のお知らせ",
-        "first_seen_at": "2026-11-06T14:50:27.409Z",
-        "last_seen_at": "2026-11-06T14:50:27.409Z",
-        "changed_at": "2026-11-06T14:50:27.409Z",
-        "content_hash": "7b5003d3bc8fe171cd57f3e8aaf971f884df8a83e1242890b61ff84de64b7c86",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/AHZR4BJvztt9DHxJ/9dhHYEpTN5GvOtvW.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
         "id": "a4047cd6c06d1a1fdc013003",
         "source_id": "gakuen-idolmaster-portal",
         "source_url": "https://idolmaster-official.jp/news/01_20274",
@@ -25479,24 +26398,6 @@
             "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/11/02/1002/AaRAASppLtf9qQWw/pRBVeOeIRCvV6QBF.jpeg",
             "alt": "",
             "kind": "bonus"
-          }
-        ]
-      },
-      {
-        "id": "88df7796c9855181a61864d5",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6773",
-        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ×８番らーめんコラボの第二弾の開催決定のお知らせ",
-        "first_seen_at": "2026-11-05T14:06:24.884Z",
-        "last_seen_at": "2026-11-05T14:06:24.884Z",
-        "changed_at": "2026-11-05T14:06:24.884Z",
-        "content_hash": "0edee3c6a69c3066bf5fc7437cb22ae0b867534b8057be1e5cd4880b01eabe17",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/hasunosora/shared/api/image.php?img_path=/lovelive/jp/news/2026/11/05/1002/wcG6YEzP4acdSzmW/7TUw2CiCyY7SSAiA.jpeg",
-            "alt": "",
-            "kind": "unknown"
           }
         ]
       },
@@ -25682,54 +26583,6 @@
             "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/09/22181817/ZR_AGF2026_TRbromide_ALL_ari.jpg",
             "alt": "",
             "kind": "merchandise"
-          }
-        ]
-      },
-      {
-        "id": "126401a7a866f9f2eebe414b",
-        "source_id": "ikizulive-official",
-        "source_url": "https://www.lovelive-anime.jp/lovehigh/news/detail.php?p=01_6755",
-        "title": "コラボ限定オリジナルグッズがあたる「NTTドコモ×ラブライブ！シリーズコラボプレゼントキャンペーン」開催！",
-        "first_seen_at": "2026-11-03T19:51:01.164Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
-        "changed_at": "2026-11-03T19:51:01.164Z",
-        "content_hash": "94f5951f86140b72024ab946d3b6af7e5407f40ad080345c5bb6335c51071f1d",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/OYTJl0D12uFTiHys/bxKOwiBCVcqnLmVd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/EUPBREprNwzA8c0X/Lox51OXN5TgeHDHy.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/iAzgFc3sRtb1kPqo/aRVYLkXFHalQ6Jq8.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/3ajcyj7maio5YU3R/sqndFwzhqVPMNZNk.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/Yc0wWkqgYfDeTyFy/8JAFMwbjZxZ2wgyt.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/fzaLSvDyjT2nokmL/Scp9zYjjn7v7s9TZ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/lovelive/jp/news/2026/10/30/1002/S4b0xeUgxWbRKe94/i4f4LHNTwlXUyw2J.jpeg",
-            "alt": "",
-            "kind": "unknown"
           }
         ]
       },
@@ -25939,24 +26792,6 @@
         ]
       },
       {
-        "id": "09b2bb28952e5ad0c56e5153",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6760",
-        "title": "「虹ヶ咲学園キッチンカー」より通常メニュー発売のお知らせ",
-        "first_seen_at": "2026-11-02T13:56:17.834Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
-        "changed_at": "2026-11-02T13:56:17.834Z",
-        "content_hash": "54d2cb0dff89b45c15e43137eb076084664ec73c7b1b4c953eab466252bff0ad",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/d78BnMSVLB6FhFrP/BkLNWNB6nIkCo4d3.jpeg",
-            "alt": "",
-            "kind": "menu"
-          }
-        ]
-      },
-      {
         "id": "48935219a39829fb3413729e",
         "source_id": "aqours-official",
         "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6769",
@@ -25971,72 +26806,6 @@
         "images": [
           {
             "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/11/02/1002/CAw0u7gSHZTBbXOd/HWPPgl0RFxK7mf0F.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "5ff5514150c5e86f42a14369",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6755",
-        "title": "「NTTドコモ×ラブライブ！シリーズ コラボキャンペーン」第2弾がスタート！",
-        "first_seen_at": "2026-11-02T13:56:17.834Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
-        "changed_at": "2026-11-02T13:56:17.834Z",
-        "content_hash": "e26ceafbdc5cda181a2f810f06d259dc637106c64a3fb9dc4943eca9eebf9a07",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/OYTJl0D12uFTiHys/bxKOwiBCVcqnLmVd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/EUPBREprNwzA8c0X/Lox51OXN5TgeHDHy.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/iAzgFc3sRtb1kPqo/aRVYLkXFHalQ6Jq8.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/3ajcyj7maio5YU3R/sqndFwzhqVPMNZNk.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/Yc0wWkqgYfDeTyFy/8JAFMwbjZxZ2wgyt.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/fzaLSvDyjT2nokmL/Scp9zYjjn7v7s9TZ.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/S4b0xeUgxWbRKe94/i4f4LHNTwlXUyw2J.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "9fc593b0ca57187ca4af7768",
-        "source_id": "aqours-official",
-        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6756",
-        "title": "浦の星女学院キッチンカーより新メニューのお知らせ",
-        "first_seen_at": "2026-11-02T13:56:17.834Z",
-        "last_seen_at": "2026-11-03T19:51:01.164Z",
-        "changed_at": "2026-11-02T13:56:17.834Z",
-        "content_hash": "1f075ba05349d3478d774eca7c3c03b8d5f78cdcb4dd89c468518e9547f54ba4",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/uranohoshi/topics/image.php?img_path=/lovelive/jp/news/2026/10/30/1002/sCDCOaDoihE82w0w/le0CQwDKGNawZJ2J.jpeg",
             "alt": "",
             "kind": "unknown"
           }
@@ -26797,18 +27566,6 @@
         ]
       },
       {
-        "id": "05dc8574efdf67c49cc9e519",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
-        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 4th Live Dream ～Bloom, The Dream Believers～｜LIVE＆EVENT",
-        "first_seen_at": "2026-10-29T11:23:32.044Z",
-        "last_seen_at": "2026-10-29T11:23:32.044Z",
-        "changed_at": "2026-10-29T11:23:32.044Z",
-        "content_hash": "d50de4a2570bf74b8c8220b269abb4de96481dfb678f231539e650ae95147da3",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
         "id": "146b038a253352c20886e77b",
         "source_id": "sweets-paradise",
         "source_url": "https://www.sweets-paradise.jp/collaboration/gakumasu4th",
@@ -26947,18 +27704,6 @@
         ]
       },
       {
-        "id": "2a1bae84f11f661a20cad8b8",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
-        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 5th Live Tour ～4Pair Power Spread!!!!～｜LIVE＆EVENT",
-        "first_seen_at": "2026-10-29T11:23:32.044Z",
-        "last_seen_at": "2026-10-29T11:23:32.044Z",
-        "changed_at": "2026-10-29T11:23:32.044Z",
-        "content_hash": "61834a07b586a0ce0e327af9ec253de9bff20da0cc6674ac3e9672cfe41beab1",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
         "id": "2fe70e863233e59886e0186a",
         "source_id": "gakuen-idolmaster-live",
         "source_url": "https://idolmaster-official.jp/live_event/gkmas_livetour_shirube/information/iwate.php",
@@ -27011,18 +27756,6 @@
         "images": []
       },
       {
-        "id": "d85d9cb0248adf13fa7546c4",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
-        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 103-105th Fes×ReC：LIVE ～Road to Bloom～｜LIVE＆EVENT",
-        "first_seen_at": "2026-10-29T11:23:32.044Z",
-        "last_seen_at": "2026-10-29T11:23:32.044Z",
-        "changed_at": "2026-10-29T11:23:32.044Z",
-        "content_hash": "07b60d8cf71147156d0c5b39d78e86db70a4630af8cedbee949e1f6da0fc08cb",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
         "id": "f2d38c18557debf61f0b524a",
         "source_id": "gakuen-idolmaster-live",
         "source_url": "https://idolmaster-official.jp/live_event/gkmas_livetour_shirube/information/fukui.php",
@@ -27061,18 +27794,6 @@
             "kind": "unknown"
           }
         ]
-      },
-      {
-        "id": "f86ba6cf06b5aed7cf0cc58a",
-        "source_id": "hasunosora-official",
-        "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
-        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 6th Live Dream ～Bloom Garden Party～｜LIVE＆EVENT",
-        "first_seen_at": "2026-10-29T11:23:32.044Z",
-        "last_seen_at": "2026-10-29T11:23:32.044Z",
-        "changed_at": "2026-10-29T11:23:32.044Z",
-        "content_hash": "243182a580759a157de6cc40ac6dac2f97ddc6c2c72f7425b476084a616d7e6e",
-        "related_event_ids": [],
-        "images": []
       },
       {
         "id": "fca84b7613dfcf4c48c379fa",
@@ -28628,39 +29349,6 @@
           },
           {
             "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/08/24163916/bbab1fc7976794b69d46be206f662d9a.jpg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ]
-      },
-      {
-        "id": "63e9f9ae966e1ff95609391c",
-        "source_id": "nijigasaki-news",
-        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6696",
-        "title": "ラブライブ！ シリーズ オフィシャルカードゲーム モーリーファンタジー・PALO限定プライズ＆カプセルトイが登場！",
-        "first_seen_at": "2026-10-27T22:24:46.418Z",
-        "last_seen_at": "2026-10-27T22:29:18.836Z",
-        "changed_at": "2026-10-27T22:24:46.418Z",
-        "content_hash": "7051ff02d4ad77be03071904fe51ab3eb681bfe4783f0bf49d6526f27f9ceb9e",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/14/1002/HZeqhK3sg3SXRIW5/yTiXopm93MqeUit2.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/14/1002/FzIFWIId6pJxGFni/z4Wg96HDye33dBBd.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/14/1002/jWNjisvLVeeaUfQ2/Upq4jlDIDbxadSw7.jpeg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://www.lovelive-anime.jp/nijigasaki/module/image.php?img_path=/lovelive/jp/news/2026/10/14/1002/WHgEQXtJQseV97eM/jr3BXtVJsHZcj0gj.jpeg",
             "alt": "",
             "kind": "unknown"
           }

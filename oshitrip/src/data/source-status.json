@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:50:40.868Z",
+  "checked_at": "2026-12-16T19:13:52.091Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -44,16 +44,14 @@
       "id": "nijigasaki-news",
       "name": "虹咲官网新闻",
       "url": "https://www.lovelive-anime.jp/nijigasaki/topics.php",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
-      "discovered": 7,
-      "deferred": 7,
-      "retained": 20,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "pages": 9,
+      "discovered": 9,
+      "deferred": 0,
+      "retained": 11,
+      "issues": []
     },
     {
       "id": "starlight-news",
@@ -86,8 +84,8 @@
       "name": "SWEETS PARADISE",
       "url": "https://www.sweets-paradise.jp/collaboration/",
       "state": "success",
-      "last_attempt_at": "2026-12-16T18:50:40.868Z",
-      "last_success_at": "2026-12-16T18:50:40.868Z",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
+      "last_success_at": "2026-12-16T19:13:52.091Z",
       "pages": 2,
       "discovered": 2,
       "deferred": 0,
@@ -111,16 +109,14 @@
       "id": "aqours-official",
       "name": "Aqours · 新闻与 Live",
       "url": "https://www.lovelive-anime.jp/uranohoshi/topics.php",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
+      "pages": 2,
       "discovered": 2,
-      "deferred": 2,
-      "retained": 7,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "deferred": 0,
+      "retained": 5,
+      "issues": []
     },
     {
       "id": "muse-official",
@@ -141,16 +137,14 @@
       "id": "ikizulive-official",
       "name": "人生不易部 · 新闻与 Live",
       "url": "https://www.lovelive-anime.jp/lovehigh/news/",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
-      "discovered": 2,
-      "deferred": 2,
-      "retained": 5,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "pages": 1,
+      "discovered": 1,
+      "deferred": 0,
+      "retained": 4,
+      "issues": []
     },
     {
       "id": "lovelive-series-live",
@@ -171,31 +165,27 @@
       "id": "hasunosora-official",
       "name": "莲之空 · 新闻与 Live",
       "url": "https://www.lovelive-anime.jp/hasunosora/news/",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
-      "discovered": 4,
-      "deferred": 4,
-      "retained": 16,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "pages": 7,
+      "discovered": 7,
+      "deferred": 0,
+      "retained": 9,
+      "issues": []
     },
     {
       "id": "liella-official",
       "name": "Liella! · 新闻与 Live",
       "url": "https://www.lovelive-anime.jp/yuigaoka/topics/",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
+      "pages": 3,
       "discovered": 3,
-      "deferred": 3,
-      "retained": 7,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "deferred": 0,
+      "retained": 4,
+      "issues": []
     },
     {
       "id": "gakuen-idolmaster-live",
@@ -227,49 +217,27 @@
       "id": "gakuen-idolmaster-portal",
       "name": "学园偶像大师 · 综合门户新闻",
       "url": "https://idolmaster-official.jp/news?page_index=1",
-      "state": "blocked",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-16T19:13:52.091Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 0,
-      "discovered": 0,
+      "pages": 3,
+      "discovered": 3,
       "deferred": 0,
-      "retained": 6,
-      "issues": [
-        "访问规则未通过核实，已停止采集。"
-      ]
+      "retained": 3,
+      "issues": []
     }
   ],
   "unread_announcement_ids": [
-    "6c22247413ff4d8c2c212b09",
     "d507a8397d5b899272b84600",
-    "6e2351cd044a8967f55cafaf",
     "81f284dd403980ef9e9a209e",
-    "8bbd1f30aa5f59b626ca3411",
-    "1a3c9673e6abad974918b807",
     "9cfb2d214ec41aea7e96fcb8",
-    "a1e69e2b8d339baf7fc7fd31",
-    "aec255da837ed37967876207",
-    "fd3ef5b17cb41dec79c8a31d",
-    "fdc224fad7ccb987ec71bc17",
-    "67f9299edc54ad47e9153bc1",
-    "a86ac7299ac07946c73d4342",
-    "e815358ba659fcb5106a0122",
-    "24623a7ff0f1f2216c247974",
-    "a447a8a4834657f3f4b80c1c",
-    "cd253c3e90d11e6b26970866",
     "1c624082c33b649c8b8ffd8f",
-    "320d0e1c2e4b9dace6d51a0a",
     "a4047cd6c06d1a1fdc013003",
     "34c32074e759e14aaf4b918c",
-    "88df7796c9855181a61864d5",
     "9460e5aab33ea832d78b1290",
     "5967750a617af6af7a547eb7",
-    "126401a7a866f9f2eebe414b",
     "96f2d29dd4fe37bfdd690843",
-    "09b2bb28952e5ad0c56e5153",
     "48935219a39829fb3413729e",
-    "5ff5514150c5e86f42a14369",
-    "9fc593b0ca57187ca4af7768",
     "fa667bd396c53327f8365074",
     "50f5f45cf44080564f040924",
     "7fe220332289c14c7aa8cf97",
@@ -293,11 +261,7 @@
     "9efef2c6b6b816edc361d56e",
     "a48a7b8fd72221efc2194a11",
     "b82e1e70622c4cd68516d242",
-    "05dc8574efdf67c49cc9e519",
-    "2a1bae84f11f661a20cad8b8",
     "816362dea2b2656387551a7b",
-    "d85d9cb0248adf13fa7546c4",
-    "f86ba6cf06b5aed7cf0cc58a",
     "e8f9e7616b711e63b2e4a67e",
     "12799e94fdc2df297617c5c1",
     "35517508cbd07a8f008e9faf",
@@ -307,7 +271,6 @@
     "d7aa807ac7272d64679c41dc",
     "3e4377f79d9b13a6cabd2406",
     "460293924341f571b3abae18",
-    "63e9f9ae966e1ff95609391c",
     "6742ea1e9447868ab462ab22",
     "b0b1dd28461a3857a1fb917a",
     "b2f9cf322c26af286926d3b7",

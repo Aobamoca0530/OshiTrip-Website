@@ -17179,6 +17179,1270 @@
           "checked_at": "2026-12-16T18:43:58.738Z"
         }
       ]
+    },
+    {
+      "id": "auto-05dc8574efdf67c4",
+      "slug": "official-05dc8574efdf67c4",
+      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 4th Live Dream ～Bloom, The Dream Believers～",
+      "title_zh": "莲之空 4th Live Dream ～Bloom, The Dream Believers～",
+      "category": "音乐和声优活动",
+      "summary": "莲之空4th Live Dream共三站：石川公演2025年4月26日、27日在石川県産業展示館（4号館），兵库公演2025年5月31日、6月1日在GLION ARENA KOBE，102期毕业公演2025年6月7日、8日在Ｋアリーナ横浜。全席指定12,000日元（含税），另有当日券、U-20折扣票与见切席。最速先行抽选凭封入申込券受理，另有一般先着发售，售完即止；正文未列受理期间。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "石川公演",
+          "text_zh": "2025年4月26日15:30开场／16:30开演，4月27日14:30开场／15:30开演，石川県産業展示館（4号館）。",
+          "evidence_ja": "＜石川公演＞\nDay.1　2025年4月26日（土）15:30開場／16:30開演\nDay.2　2025年4月27日（日）14:30開場／15:30開演\n石川・石川県産業展示館（4号館）",
+          "id": "auto-05dc8574efdf67c4-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "兵库公演",
+          "text_zh": "2025年5月31日16:00开场／17:00开演，6月1日14:30开场／15:30开演，GLION ARENA KOBE。",
+          "evidence_ja": "＜兵庫公演＞\nDay.1　2025年5月31日（土）16:00開場／17:00開演\nDay.2　2025年6月1日（日）14:30開場／15:30開演\n兵庫・GLION ARENA KOBE",
+          "id": "auto-05dc8574efdf67c4-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "102期毕业公演",
+          "text_zh": "2025年6月7日15:30开场／17:00开演，6月8日14:00开场／15:30开演，Ｋアリーナ横浜。",
+          "evidence_ja": "＜102期卒業公演＞\nDay.1　2025年6月7日（土）15:30開場／17:00開演\nDay.2　2025年6月8日（日）14:00開場／15:30開演\n神奈川・Ｋアリーナ横浜",
+          "id": "auto-05dc8574efdf67c4-rule-2",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "票价",
+          "text_zh": "全席指定12,000日元（含税），当日券全席指定12,500日元（含税），U-20折扣票6,000日元（含税）。",
+          "evidence_ja": "全席指定：12,000円（税込）\n当日券/全席指定：12,500円（税込）\nU-20割引チケット：6,000円（税込）",
+          "id": "auto-05dc8574efdf67c4-rule-3",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "见切席",
+          "text_zh": "见切席11,000日元（含税）。",
+          "evidence_ja": "見切れ席：11,000円（税込）",
+          "id": "auto-05dc8574efdf67c4-rule-4",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "报名方式",
+          "text_zh": "最速先行抽选凭封入申込券受理；一般发售为先着，达到预定枚数即结束。正文未列受理期间。",
+          "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（先着）＞\n先着順での受付となりますので、予定枚数に達し次第受付終了となります。",
+          "id": "auto-05dc8574efdf67c4-rule-5",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:11:00.000Z",
+      "updated_at": "2026-12-16T19:11:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "venues": [
+        {
+          "id": "auto-05dc8574efdf67c4-venue-ab246440a8",
+          "city": "金泽",
+          "name": "石川県産業展示館（4号館）",
+          "address": null,
+          "start_date": "2025-04-26",
+          "end_date": "2025-04-27",
+          "rounds": [
+            {
+              "id": "auto-05dc8574efdf67c4-round-0",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-05dc8574efdf67c4-venue-0f1e0f7373",
+          "city": "神户",
+          "name": "GLION ARENA KOBE",
+          "address": null,
+          "start_date": "2025-05-31",
+          "end_date": "2025-06-01",
+          "rounds": [
+            {
+              "id": "auto-05dc8574efdf67c4-round-1",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-05dc8574efdf67c4-venue-42d4bdeb9a",
+          "city": "横滨",
+          "name": "Ｋアリーナ横浜",
+          "address": null,
+          "start_date": "2025-06-07",
+          "end_date": "2025-06-08",
+          "rounds": [
+            {
+              "id": "auto-05dc8574efdf67c4-round-2",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-05dc8574efdf67c4-source",
+          "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=BTDB",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-2a1bae84f11f661a",
+      "slug": "official-2a1bae84f11f661a",
+      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 5th Live Tour ～4Pair Power Spread!!!!～",
+      "title_zh": "莲之空 5th Live Tour ～4Pair Power Spread!!!!～",
+      "category": "音乐和声优活动",
+      "summary": "莲之空5th Live Tour共四站：东京站2025年10月4日、5日在国立代々木競技場第一体育館，爱知站2025年11月8日、9日在AichiSkyExpo（愛知県国際展示場）ホールA，大阪站2025年11月19日、20日在大阪城ホール，神奈川站2025年12月6日、7日在Ｋアリーナ横浜。全席指定12,000日元（含税），另有当日券与U-20折扣票。最速先行抽选凭封入申込券受理，另有一般先着发售，售完即止；正文未列受理期间。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "东京站",
+          "text_zh": "みらくらぱーく！ presents Heart Stage cross Bloom Days Extra ～Fes×ReC：LIVE～，2025年10月4日15:30开场／17:00开演，10月5日14:00开场／15:30开演，国立代々木競技場第一体育館。",
+          "evidence_ja": "＜みらくらぱーく！ presents Heart Stage cross Bloom Days Extra ～Fes×ReC：LIVE～＞\nDay.1　2025年10月4日（土）15:30開場／17:00開演\nDay.2　2025年10月5日（日）14:00開場／15:30開演\n東京・国立代々木競技場　第一体育館",
+          "id": "auto-2a1bae84f11f661a-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "爱知站",
+          "text_zh": "DOLLCHESTRA presents Diamond Stage，2025年11月8日16:00开场／17:00开演，11月9日14:30开场／15:30开演，AichiSkyExpo（愛知県国際展示場）ホールA。",
+          "evidence_ja": "＜DOLLCHESTRA presents Diamond Stage＞\nDay.1　2025年11月8日（土）16:00開場／17:00開演\nDay.2　2025年11月9日（日）14:30開場／15:30開演\n愛知・AichiSkyExpo（愛知県国際展示場）ホールA",
+          "id": "auto-2a1bae84f11f661a-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "大阪站",
+          "text_zh": "Edel Note presents Spade Stage，2025年11月19日16:30开场／17:30开演，11月20日16:30开场／17:30开演，大阪城ホール。",
+          "evidence_ja": "＜Edel Note presents Spade Stage＞\nDay.1　2025年11月19日（水）16:30開場／17:30開演\nDay.2　2025年11月20日（木）16:30開場／17:30 開演\n大阪・大阪城ホール",
+          "id": "auto-2a1bae84f11f661a-rule-2",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "神奈川站",
+          "text_zh": "スリーズブーケ presents Clover Stage，2025年12月6日15:30开场／17:00开演，12月7日14:00开场／15:30开演，Ｋアリーナ横浜。",
+          "evidence_ja": "＜スリーズブーケ presents Clover Stage＞\nDay.1　2025年12月6日（土）15:30開場／17:00開演\nDay.2　2025年12月7日（日）14:00開場／15:30開演\n神奈川・Ｋアリーナ横浜",
+          "id": "auto-2a1bae84f11f661a-rule-3",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "票价",
+          "text_zh": "全席指定12,000日元（含税），当日券全席指定12,500日元（含税），U-20折扣票6,000日元（含税）。",
+          "evidence_ja": "全席指定：12,000円（税込）\n当日券/全席指定：12,500円（税込）\nU-20割引チケット：6,000円（税込）",
+          "id": "auto-2a1bae84f11f661a-rule-4",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "报名方式",
+          "text_zh": "最速先行抽选凭封入申込券受理；一般发售为先着，达到预定枚数即结束。正文未列受理期间。",
+          "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（先着）＞\n先着順での受付となりますので、予定枚数に達し次第受付終了となります。",
+          "id": "auto-2a1bae84f11f661a-rule-5",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:11:00.000Z",
+      "updated_at": "2026-12-16T19:11:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "venues": [
+        {
+          "id": "auto-2a1bae84f11f661a-venue-7649cf503b",
+          "city": "东京",
+          "name": "国立代々木競技場　第一体育館",
+          "address": null,
+          "start_date": "2025-10-04",
+          "end_date": "2025-10-05",
+          "rounds": [
+            {
+              "id": "auto-2a1bae84f11f661a-round-0",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-51bd2df9db",
+          "city": "常滑",
+          "name": "AichiSkyExpo（愛知県国際展示場）ホールA",
+          "address": null,
+          "start_date": "2025-11-08",
+          "end_date": "2025-11-09",
+          "rounds": [
+            {
+              "id": "auto-2a1bae84f11f661a-round-1",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-997dc24381",
+          "city": "大阪",
+          "name": "大阪城ホール",
+          "address": null,
+          "start_date": "2025-11-19",
+          "end_date": "2025-11-20",
+          "rounds": [
+            {
+              "id": "auto-2a1bae84f11f661a-round-2",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-f151f1b964",
+          "city": "横滨",
+          "name": "Ｋアリーナ横浜",
+          "address": null,
+          "start_date": "2025-12-06",
+          "end_date": "2025-12-07",
+          "rounds": [
+            {
+              "id": "auto-2a1bae84f11f661a-round-3",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+              "note": "最速先行抽选凭封入申込券受理，另有一般先着发售；正文未列受理期间。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-2a1bae84f11f661a-source",
+          "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=4PPS",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-67f9299edc54ad47",
+      "slug": "official-67f9299edc54ad47",
+      "title_ja": "「クッピーラムネ」と「ラブライブ！シリーズ」のコラボレーション 商品情報＆購入特典のお知らせ",
+      "title_zh": "クッピーラムネ×Love Live! Series 联动商品销售（名古屋）",
+      "category": "快闪店",
+      "summary": "「クッピーラムネ」与「Love Live! Series」联动商品在Love Live! Series PremiumShop销售：イオンモールナゴヤドーム前2楼美食广场旁天桥，2026年11月13日至11月16日；バンテリンドーム ナゴヤ北停车场，2026年11月14日、15日。入场方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "イオンモールナゴヤドーム前",
+          "text_zh": "地址爱知県名古屋市東区矢田南4丁目102番3号，2楼美食广场旁天桥；2026年11月13日至11月16日。",
+          "evidence_ja": "◆イオンモールナゴヤドーム前\n開催場所：〒461-0048 愛知県名古屋市東区矢田南4丁目102番3号\nイオンモールナゴヤドーム前2階フードコート横ブリッジ\n開催期間：2026年11月13日(金)～11月16日(月)",
+          "id": "auto-67f9299edc54ad47-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "バンテリンドーム ナゴヤ",
+          "text_zh": "地址爱知県名古屋市東区大幸南1丁目1番1号，北停车场；2026年11月14日、15日。",
+          "evidence_ja": "◆バンテリンドーム ナゴヤ\n開催場所：〒461-0047 愛知県名古屋市東区大幸南1丁目1番1号\nバンテリンドーム ナゴヤ 北駐車場\n開催期間：2026年11月14日(土)・15日(日)",
+          "id": "auto-67f9299edc54ad47-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:12:00.000Z",
+      "updated_at": "2026-12-16T19:12:00.000Z",
+      "franchise_ids": [
+        "lovelive"
+      ],
+      "venues": [
+        {
+          "id": "auto-67f9299edc54ad47-venue-d3694a1782",
+          "city": "名古屋",
+          "name": "イオンモールナゴヤドーム前",
+          "address": null,
+          "start_date": "2026-11-13",
+          "end_date": "2026-11-16",
+          "rounds": [
+            {
+              "id": "auto-67f9299edc54ad47-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-67f9299edc54ad47-venue-1f96b2a272",
+          "city": "名古屋",
+          "name": "バンテリンドーム ナゴヤ",
+          "address": null,
+          "start_date": "2026-11-14",
+          "end_date": "2026-11-15",
+          "rounds": [
+            {
+              "id": "auto-67f9299edc54ad47-round-1",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-67f9299edc54ad47-source",
+          "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-6e2351cd044a8967",
+      "slug": "official-6e2351cd044a8967",
+      "title_ja": "『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』× 加賀温泉郷コラボ　コラボ詳細のお知らせ",
+      "title_zh": "莲之空×加贺温泉乡联动：集章拉力与联动商品",
+      "category": "其他联动",
+      "summary": "2026年8月10日至11月30日，在加贺温泉乡（山中、片山津、山代、粟津）及加贺地区举办联动：各处设置成员新绘立牌，另有周游集章拉力、限定商品附带旅行方案与数字票等。集章点为山中温泉総湯、片山津温泉総湯、山代温泉総湯、粟津温泉総湯。参加方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "联动期间与内容",
+          "text_zh": "2026年8月10日至11月30日，内容包括加贺温泉乡周游集章拉力、原创商品销售、店铺联动商品销售，以及附限定商品的旅行方案和数字票等。",
+          "evidence_ja": "《開催期間》\n2026年8月10日(月)～2026年11月30日(月)\n《開催概要》\n・加賀温泉郷周遊スタンプラリー\n・オリジナルグッズ販売\n・店舗コラボグッズ販売",
+          "id": "auto-6e2351cd044a8967-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "集章点",
+          "text_zh": "集章点四处：山中温泉総湯（石川県加賀市山中温泉湯の出町１）、片山津温泉総湯（石川県加賀市片山津温泉６５−２）、山代温泉総湯（石川県加賀市山代温泉万松園通２−１）、粟津温泉総湯（石川県小松市粟津町イ７９−１）。",
+          "evidence_ja": "▽スタンプラリースポット▽\n①山中温泉総湯／住所：石川県加賀市山中温泉湯の出町１\n②片山津温泉総湯／住所：石川県加賀市片山津温泉６５−２\n③山代温泉総湯／住所：石川県加賀市山代温泉万松園通２−１\n④粟津温泉総湯／住所：石川県小松市粟津町イ７９−１",
+          "id": "auto-6e2351cd044a8967-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:11:00.000Z",
+      "updated_at": "2026-12-16T19:11:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "venues": [
+        {
+          "id": "auto-6e2351cd044a8967-venue-dd51e501b8",
+          "city": "加贺",
+          "name": "山中温泉総湯",
+          "address": null,
+          "start_date": "2026-08-10",
+          "end_date": "2026-11-30",
+          "rounds": [
+            {
+              "id": "auto-6e2351cd044a8967-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-bab3e7d54f",
+          "city": "加贺",
+          "name": "片山津温泉総湯",
+          "address": null,
+          "start_date": "2026-08-10",
+          "end_date": "2026-11-30",
+          "rounds": [
+            {
+              "id": "auto-6e2351cd044a8967-round-1",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-d68a850015",
+          "city": "加贺",
+          "name": "山代温泉総湯",
+          "address": null,
+          "start_date": "2026-08-10",
+          "end_date": "2026-11-30",
+          "rounds": [
+            {
+              "id": "auto-6e2351cd044a8967-round-2",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-bfdd66bd81",
+          "city": "小松",
+          "name": "粟津温泉総湯",
+          "address": null,
+          "start_date": "2026-08-10",
+          "end_date": "2026-11-30",
+          "rounds": [
+            {
+              "id": "auto-6e2351cd044a8967-round-3",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-6e2351cd044a8967-source",
+          "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-a86ac7299ac07946",
+      "slug": "official-a86ac7299ac07946",
+      "title_ja": "『ラブライブ！スーパースター!!』Liella!が選んだバレンタインのチョコサンドクッキーが予約開始＆2027年バレンタインPOP UP SHOPの開催が決定！",
+      "title_zh": "Liella! Valentine 2027 POP UP SHOP（有乐町丸井）及巧克力饼干预订",
+      "category": "快闪店",
+      "summary": "「LoveLive!Days」presents Liella! Valentine 2027 POP UP SHOP 将于2027年2月5日至2月23日在有楽町マルイ8F举办。另有Liella! 11位成员所选情人节巧克力夹心饼干在カドスト开放预订，预订期2026年11月9日至11月29日23:59，各款3,850日元（含税）。快闪店入场方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "快闪店期间与地点",
+          "text_zh": "2027年2月5日至2月23日，在有楽町マルイ8F举办。入场或预约方式正文未公布，不能认定无需预约。",
+          "evidence_ja": "■開催期間：2027年2月5日(金)～2月23日(火・祝)\n■開催場所：有楽町マルイ8F",
+          "id": "auto-a86ac7299ac07946-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "饼干预订",
+          "text_zh": "Liella! 11位成员所选情人节巧克力夹心饼干在カドスト预订，预订期2026年11月9日至11月29日23:59，各款3,850日元（含税）。",
+          "evidence_ja": "カドストにて『ラブライブ！スーパースター!!』より、Liella!のメンバー11人が選んだバレンタインのチョコサンドクッキーが予約開始！\n予約期間：2026年11月9日(月)～11月29日(日)23:59\n「LoveLive!Days」presents 『ラブライブ！スーパースター!!』Valentine 2027 POP UP SHOP in有楽町マルイ\n■開催期間：2027年2月5日(金)～2月23日(火・祝)\n■開催場所：有楽町マルイ8F\n各価格：3,850円（税込）",
+          "id": "auto-a86ac7299ac07946-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:12:00.000Z",
+      "updated_at": "2026-12-16T19:12:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "liella"
+      ],
+      "venues": [
+        {
+          "id": "auto-a86ac7299ac07946-venue-b728b4f5ff",
+          "city": "东京",
+          "name": "有楽町マルイ8F",
+          "address": null,
+          "start_date": "2027-02-05",
+          "end_date": "2027-02-23",
+          "rounds": [
+            {
+              "id": "auto-a86ac7299ac07946-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-a86ac7299ac07946-source",
+          "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6786",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-aec255da837ed379",
+      "slug": "official-aec255da837ed379",
+      "title_ja": "「ラブライブ！サンシャイン!!」×HMV POP UP SHOP 詳細情報の解禁！",
+      "title_zh": "Aqours×HMV POP UP SHOP（东京・大阪）",
+      "category": "快闪店",
+      "summary": "「Love Live! Sunshine!!」×HMV POP UP SHOP：东京会场2026年12月2日至12月15日在HMV&BOOKS SHIBUYA，大阪会场2027年1月13日至1月31日在HMV&BOOKS NAMBA。入场方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "东京会场",
+          "text_zh": "2026年12月2日至12月15日，HMV&BOOKS SHIBUYA。入场方式正文未公布。",
+          "evidence_ja": "＜東京会場＞\n2026年12月2日（水）～2026年12月15日（火）\nHMV&BOOKS SHIBUYA",
+          "id": "auto-aec255da837ed379-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "大阪会场",
+          "text_zh": "2027年1月13日至1月31日，HMV&BOOKS NAMBA。入场方式正文未公布。",
+          "evidence_ja": "＜大阪会場＞\n2027年1月13日（水）～2027年1月31日（日）\nHMV&BOOKS NAMBA",
+          "id": "auto-aec255da837ed379-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:12:00.000Z",
+      "updated_at": "2026-12-16T19:12:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "aqours"
+      ],
+      "venues": [
+        {
+          "id": "auto-aec255da837ed379-venue-b5550b2526",
+          "city": "东京",
+          "name": "HMV&BOOKS SHIBUYA",
+          "address": null,
+          "start_date": "2026-12-02",
+          "end_date": "2026-12-15",
+          "rounds": [
+            {
+              "id": "auto-aec255da837ed379-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-aec255da837ed379-venue-316f679152",
+          "city": "大阪",
+          "name": "HMV&BOOKS NAMBA",
+          "address": null,
+          "start_date": "2027-01-13",
+          "end_date": "2027-01-31",
+          "rounds": [
+            {
+              "id": "auto-aec255da837ed379-round-1",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-aec255da837ed379-source",
+          "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6782",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-d85d9cb0248adf13",
+      "slug": "official-d85d9cb0248adf13",
+      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 103-105th Fes×ReC：LIVE ～Road to Bloom～",
+      "title_zh": "莲之空 103-105th Fes×ReC：LIVE ～Road to Bloom～",
+      "category": "音乐和声优活动",
+      "summary": "莲之空103-105th Fes×ReC：LIVE于2026年1月21日、22日在Zepp Haneda（TOKYO）共四场。第1至第3场1F站票7,000日元、2F指定席8,000日元、2F后方站票7,000日元；第4场全席指定8,000日元、2F后方站票7,000日元，均含税，入场另需饮料费。预订先行抽选受理期2025年12月6日12:00至12月14日23:59，一般先着发售自2025年12月27日10:00起，售完即止。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "场次与会场",
+          "text_zh": "2026年1月21日第1场18:00开场／19:00开演；1月22日第2场10:30开场／11:30开演，第3场13:30开场／14:30开演，第4场18:15开场／19:00开演。会场Zepp Haneda（TOKYO）。",
+          "evidence_ja": "●2026年1月21日（水）\n＜第1回公演＞18:00開場／19:00開演\n●2026年1月22日（木）\n＜第2回公演＞10:30開場／11:30開演\n＜第3回公演＞13:30開場／14:30開演\n＜第4回公演＞18:15開場／19:00開演\n\nZepp Haneda（TOKYO）",
+          "id": "auto-d85d9cb0248adf13-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "票价",
+          "text_zh": "第1至第3场：1F站票7,000日元、2F指定席8,000日元、2F后方站票7,000日元；第4场：全席指定8,000日元、2F后方站票7,000日元，均含税。入场时另需饮料费。",
+          "evidence_ja": "★第1回、第2回、第3回公演\n1Fスタンディング：7,000円（税込）\n2F指定席：8,000円（税込）\n2F後方スタンディング：7,000円（税込）\n★第4回公演\n全席指定：8,000円（税込）\n2F後方スタンディング：7,000円（税込）\n※入場時別途ドリンク代必要",
+          "id": "auto-d85d9cb0248adf13-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "报名方式",
+          "text_zh": "预订先行抽选受理期2025年12月6日12:00至12月14日23:59；一般先着发售自2025年12月27日10:00起，达到预定枚数即结束。",
+          "evidence_ja": "＜プレオーダー先行（抽選）＞\n■受付期間：2025年12月6日（土）12:00～12月14日（日）23:59\n＜一般発売（先着）＞\n■発売日：2025年12月27日（土）AM10:00～\n※先着順での販売となりますので予定枚数に達し次第受付終了となります。",
+          "id": "auto-d85d9cb0248adf13-rule-2",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "预订先行抽选；另有一般先着发售自2025年12月27日10:00起，售完即止。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:11:00.000Z",
+      "updated_at": "2026-12-16T19:11:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "venues": [
+        {
+          "id": "auto-d85d9cb0248adf13-venue-7e93ff97fb",
+          "city": "东京",
+          "name": "Zepp Haneda（TOKYO）",
+          "address": null,
+          "start_date": "2026-01-21",
+          "end_date": "2026-01-22",
+          "rounds": [
+            {
+              "id": "auto-d85d9cb0248adf13-round-0",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "fixed",
+              "opens_at": "2025-12-06T12:00:00+09:00",
+              "closes_at": "2025-12-14T23:59:00+09:00",
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+              "note": "预订先行抽选；另有一般先着发售自2025年12月27日10:00起，售完即止。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-d85d9cb0248adf13-source",
+          "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=RTB",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-e815358ba659fcb5",
+      "slug": "official-e815358ba659fcb5",
+      "title_ja": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』×『チュッパチャプス』コラボ決定！",
+      "title_zh": "虹咲×珍宝珠联动快闪（池袋P′PARCO）",
+      "category": "快闪店",
+      "summary": "虹咲×「チュッパチャプス」联动：店头举办期间2026年12月25日至2027年1月6日，地点为eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F。此前开放到店取货预订，预订期至2026年11月15日。入场方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "店头期间与地点",
+          "text_zh": "2026年12月25日至2027年1月6日，eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F。入场方式正文未公布。",
+          "evidence_ja": "〇店頭開催期間：2026/12/25(金)～2027/01/06(水)\neeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
+          "id": "auto-e815358ba659fcb5-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "到店取货预订",
+          "text_zh": "12月25日店头发售前开放到店取货预订，预订期至2026年11月15日。",
+          "evidence_ja": "12/25(金)からの店頭発売に先駆けて、本日より店頭受取予約が開始！\n〇店頭受取予約期間：～2026/11/15(日)",
+          "id": "auto-e815358ba659fcb5-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:12:00.000Z",
+      "updated_at": "2026-12-16T19:12:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "nijigasaki"
+      ],
+      "venues": [
+        {
+          "id": "auto-e815358ba659fcb5-venue-20bc023918",
+          "city": "东京",
+          "name": "eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
+          "address": null,
+          "start_date": "2026-12-25",
+          "end_date": "2027-01-06",
+          "rounds": [
+            {
+              "id": "auto-e815358ba659fcb5-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-e815358ba659fcb5-source",
+          "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6783",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:12:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-f86ba6cf06b5aed7",
+      "slug": "official-f86ba6cf06b5aed7",
+      "title_ja": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ 6th Live Dream ～Bloom Garden Party～",
+      "title_zh": "莲之空 6th Live Dream ～Bloom Garden Party～",
+      "category": "音乐和声优活动",
+      "summary": "莲之空6th Live Dream共四站：福冈站2026年5月2日、3日在マリンメッセ福岡B館，兵库站2026年5月23日、24日在神戸ワールド記念ホール，神奈川站2026年5月30日、31日在ぴあアリーナMM，埼玉站2026年7月11日、12日在ベルーナドーム。福冈、兵库、神奈川站全席指定13,000日元，埼玉站全席指定14,500日元，另有U-20折扣票等。最速先行抽选凭封入申込券受理，一般发售一次抽选受理期2026年3月7日12:00至3月22日23:59。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "福冈站",
+          "text_zh": "Bloom Stage，2026年5月2日16:00开场／17:00开演，5月3日14:00开场／15:00开演，マリンメッセ福岡B館。",
+          "evidence_ja": "＜Bloom Stage／福岡公演＞\nDay.1　2026年5月2日（土）16:00開場／17:00開演\nDay.2　2026年5月3日（日）14:00開場／15:00開演\n福岡・マリンメッセ福岡B館",
+          "id": "auto-f86ba6cf06b5aed7-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "兵库站",
+          "text_zh": "Garden Stage，2026年5月23日16:00开场／17:00开演，5月24日14:00开场／15:00开演，神戸ワールド記念ホール。",
+          "evidence_ja": "＜Garden Stage／兵庫公演＞\nDay.1　2026年5月23日（土）16:00開場／17:00開演\nDay.2　2026年5月24日（日）14:00開場／15:00開演\n兵庫・神戸ワールド記念ホール",
+          "id": "auto-f86ba6cf06b5aed7-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "神奈川站",
+          "text_zh": "Party Stage，2026年5月30日16:00开场／17:00开演，5月31日14:00开场／15:00开演，ぴあアリーナMM。",
+          "evidence_ja": "＜Party Stage／神奈川公演＞\nDay.1　2026年5月30日（土）16:00開場／17:00開演\nDay.2　2026年5月31日（日）14:00開場／15:00開演\n神奈川・ぴあアリーナMM",
+          "id": "auto-f86ba6cf06b5aed7-rule-2",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "埼玉站",
+          "text_zh": "Bloom Garden Party Stage，2026年7月11日14:00开场／16:00开演，7月12日13:00开场／15:00开演，ベルーナドーム。",
+          "evidence_ja": "＜Bloom Garden Party Stage／埼玉公演＞\nDay.1　2026年7月11日（土）14:00開場／16:00開演\nDay.2　2026年7月12日（日）13:00開場／15:00開演\n埼玉・ベルーナドーム",
+          "id": "auto-f86ba6cf06b5aed7-rule-3",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "票价",
+          "text_zh": "福冈、兵库、神奈川站：全席指定13,000日元、U-20折扣票6,500日元、站票12,000日元；埼玉站：全席指定14,500日元、当日券全席指定15,000日元、看台后方指定席10,000日元、U-20折扣票7,000日元，均含税。",
+          "evidence_ja": "★対象公演：＜Bloom Stage／福岡公演＞、＜Garden Stage／兵庫公演＞、＜Party Stage／神奈川公演＞\n全席指定：13,000円（税込）\nU-20割引チケット：6,500円（税込）\n立見：12,000円（税込）\n★対象公演：＜Bloom Garden Party Stage／埼玉公演＞\n全席指定：14,500円（税込）\n当日券／全席指定：15,000円（税込）\nスタンド後方指定席：10,000円（税込）\nU-20割引チケット：7,000円（税込）",
+          "id": "auto-f86ba6cf06b5aed7-rule-4",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "报名方式",
+          "text_zh": "最速先行抽选凭封入申込券受理；一般发售一次抽选受理期2026年3月7日12:00至3月22日23:59。",
+          "evidence_ja": "＜最速先行抽選＞\n封入申込券にて受付\n＜一般発売（一次抽選）＞\n■受付期間：2026年3月7日（土）12:00～3月22日（日）23:59",
+          "id": "auto-f86ba6cf06b5aed7-rule-5",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:11:00.000Z",
+      "updated_at": "2026-12-16T19:11:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "venues": [
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-9cb3bbaabf",
+          "city": "福冈",
+          "name": "マリンメッセ福岡B館",
+          "address": null,
+          "start_date": "2026-05-02",
+          "end_date": "2026-05-03",
+          "rounds": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-round-0",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "fixed",
+              "opens_at": "2026-03-07T12:00:00+09:00",
+              "closes_at": "2026-03-22T23:59:00+09:00",
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-68c5cd814a",
+          "city": "神户",
+          "name": "神戸ワールド記念ホール",
+          "address": null,
+          "start_date": "2026-05-23",
+          "end_date": "2026-05-24",
+          "rounds": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-round-1",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "fixed",
+              "opens_at": "2026-03-07T12:00:00+09:00",
+              "closes_at": "2026-03-22T23:59:00+09:00",
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-0817752de2",
+          "city": "横滨",
+          "name": "ぴあアリーナMM",
+          "address": null,
+          "start_date": "2026-05-30",
+          "end_date": "2026-05-31",
+          "rounds": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-round-2",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "fixed",
+              "opens_at": "2026-03-07T12:00:00+09:00",
+              "closes_at": "2026-03-22T23:59:00+09:00",
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+            }
+          ]
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-28200ff720",
+          "city": "所泽",
+          "name": "ベルーナドーム",
+          "address": null,
+          "start_date": "2026-07-11",
+          "end_date": "2026-07-12",
+          "rounds": [
+            {
+              "id": "auto-f86ba6cf06b5aed7-round-3",
+              "label": "官方抽选报名",
+              "method": "抽选报名",
+              "kind": "fixed",
+              "opens_at": "2026-03-07T12:00:00+09:00",
+              "closes_at": "2026-03-22T23:59:00+09:00",
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+              "note": "一般发售一次抽选；另有最速先行抽选凭封入申込券受理，正文未列其期间。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-f86ba6cf06b5aed7-source",
+          "url": "https://www.lovelive-anime.jp/hasunosora/live-event/live_detail.php?p=6thBGP",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:11:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-fd3ef5b17cb41dec",
+      "slug": "official-fd3ef5b17cb41dec",
+      "title_ja": "『ラブライブ！虹ヶ咲学園スクールアイドル同好会』ニジガクメンバーからバレンタインのチョコサンドクッキーが予約開始＆2027年ホワイトデーPOP UP SHOPの開催が決定！",
+      "title_zh": "虹咲 White Day 2027 POP UP SHOP（有乐町丸井）及巧克力饼干预订",
+      "category": "快闪店",
+      "summary": "「LoveLive!Days」presents 虹咲 White Day 2027 POP UP SHOP 将于2027年3月1日至3月14日在有楽町マルイ8F举办。另有虹咲13位成员白色情人节巧克力夹心饼干与周边套装在カドスト开放预订，预订期为2026年11月9日至12月6日23:59，各款价格3,850日元（含税）。快闪店入场方式正文未公布。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "快闪店期间与地点",
+          "text_zh": "2027年3月1日至3月14日，在有楽町マルイ8F举办。入场或预约方式正文未公布，不能认定无需预约。",
+          "evidence_ja": "■開催期間：2027年3月1日(月)～3月14日(日)\n■開催場所：有楽町マルイ8F",
+          "id": "auto-fd3ef5b17cb41dec-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        },
+        {
+          "title": "饼干套装预订",
+          "text_zh": "虹咲13位成员的白色情人节巧克力夹心饼干与周边套装在カドスト预订，预订期2026年11月9日至12月6日23:59，各款3,850日元（含税）。",
+          "evidence_ja": "カドストにて『ラブライブ！虹ヶ咲学園スクールアイドル同好会』より、ニジガクメンバー13人からホワイトデーのチョコサンドクッキーとグッズセットが予約開始！\n予約期間：2026年11月9日(月)～12月6日(日)23:59\n「LoveLive!Days」presents 『ラブライブ！虹ヶ咲学園スクールアイドル同好会』White Day 2027 POP UP SHOP in有楽町マルイ\n■開催期間：2027年3月1日(月)～3月14日(日)\n■開催場所：有楽町マルイ8F\n各価格：3,850円（税込）",
+          "id": "auto-fd3ef5b17cb41dec-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-16"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-16T19:07:00.000Z",
+      "updated_at": "2026-12-16T19:07:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "nijigasaki"
+      ],
+      "venues": [
+        {
+          "id": "auto-fd3ef5b17cb41dec-venue-d014550971",
+          "city": "东京",
+          "name": "有楽町マルイ8F",
+          "address": null,
+          "start_date": "2027-03-01",
+          "end_date": "2027-03-14",
+          "rounds": [
+            {
+              "id": "auto-fd3ef5b17cb41dec-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+              "note": "官方正文未公布预约或入场方式，不能据此认定无需预约或正在受理；请以官方后续公布为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-fd3ef5b17cb41dec-source",
+          "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-16T19:07:00.000Z"
+        }
+      ]
     }
   ]
 }
