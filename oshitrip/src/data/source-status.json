@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:48:23.454Z",
+  "checked_at": "2026-12-16T18:50:40.868Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -86,12 +86,12 @@
       "name": "SWEETS PARADISE",
       "url": "https://www.sweets-paradise.jp/collaboration/",
       "state": "success",
-      "last_attempt_at": "2026-12-16T18:32:23.199Z",
-      "last_success_at": "2026-12-16T18:32:23.199Z",
-      "pages": 1,
-      "discovered": 1,
+      "last_attempt_at": "2026-12-16T18:50:40.868Z",
+      "last_success_at": "2026-12-16T18:50:40.868Z",
+      "pages": 2,
+      "discovered": 2,
       "deferred": 0,
-      "retained": 1,
+      "retained": 0,
       "issues": []
     },
     {
@@ -294,7 +294,6 @@
     "a48a7b8fd72221efc2194a11",
     "b82e1e70622c4cd68516d242",
     "05dc8574efdf67c49cc9e519",
-    "146b038a253352c20886e77b",
     "2a1bae84f11f661a20cad8b8",
     "816362dea2b2656387551a7b",
     "d85d9cb0248adf13fa7546c4",

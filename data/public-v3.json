@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
-  "revision": "9ec9419d4dff52689db91f8e6360156d67ed5af0fabd80f3f5dc7ecd64ed29be",
-  "publishedAt": "2026-12-16T18:49:48.802Z",
+  "revision": "c945c5a4ede55b5689583c8cdd7cf2575ce192fec4daede476a44d12534958de",
+  "publishedAt": "2026-12-16T18:50:58.891Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -30311,7 +30311,7 @@
         "source_url": "https://www.sweets-paradise.jp/collaboration/gakumasu4th",
         "title": "学園アイドルマスター COLLABORATION CAFE～Deep Marine Stage～が開催決定！",
         "first_seen_at": "2026-10-29T11:23:32.044Z",
-        "last_seen_at": "2026-10-29T14:02:14.341Z",
+        "last_seen_at": "2026-12-16T18:50:40.868Z",
         "changed_at": "2026-10-29T11:23:32.044Z",
         "content_hash": "0fb28ba2ece56dd48c978485a4147c6ddca0f39b1f59f3a1aca8ae377c2e7749",
         "related_event_ids": [],
@@ -33342,7 +33342,7 @@
         "source_url": "https://www.sweets-paradise.jp/collaboration/ournotes",
         "title": "『BanG Dream! Our Notes（バンドリ！アワーノーツ）』とのコラボカフェ開催決定！！",
         "first_seen_at": "2026-10-27T21:54:41.782Z",
-        "last_seen_at": "2026-12-16T18:32:23.199Z",
+        "last_seen_at": "2026-12-16T18:50:40.868Z",
         "changed_at": "2026-10-28T08:55:22.990Z",
         "content_hash": "48a64cb32df926075d5352c4561c9eccee489a4e30c1bf2d850bd0640add5863",
         "related_event_ids": [
