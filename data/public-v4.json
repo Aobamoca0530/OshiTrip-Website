@@ -1,7 +1,7 @@
 {
   "formatVersion": 4,
-  "revision": "ef84d8f5047a86dad3d511ae9ed3ae9d1ada2b8636f3a8de4aa7a7aca03ee960",
-  "publishedAt": "2026-12-16T19:15:42.823Z",
+  "revision": "67971f514c578665674c41401b2927ebe7d1c155881073613762cc820f0a73fc",
+  "publishedAt": "2026-12-16T19:17:42.624Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25687,6 +25687,40 @@
         }
       },
       {
+        "id": "a447a8a4834657f3f4b80c1c",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20322",
+        "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
+        "first_seen_at": "2026-12-16T19:11:00.000Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "e2c8cda90350ea5aad994d1bbff8414572c06dbff867605953590d7ca66c6bc7",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "学园偶像大师 Gearbeat Concerto 快闪店（日本・上海）",
+          "summary_zh": "蒸汽朋克主题新周边「Gearbeat Concerto」发售，日本与中国同时举办快闪店。日本会场「学园偶像大师」快闪店2026 ～Gearbeat Concerto～于2026年12月24日至2027年1月11日在偶像大师官方商店各店铺（315!!!SHOP除外）举办，正文未列各店铺城市。上海会场2026年12月24日至2027年1月3日在上海・新世界城4F（上海市黄浦区南京西路2-68号）。入场方式正文未公布；日本各店铺地点未确认，保留待核。",
+          "source_hash": "8b47e750b6897242519dabd48137f4cfd069da93e891636294fbed0ca79a12dc",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。",
+          "rules": [
+            {
+              "title": "日本会场",
+              "text_zh": "2026年12月24日至2027年1月11日，偶像大师官方商店各店铺（315!!!SHOP除外）；各店铺城市正文未列。",
+              "evidence_ja": "ポップアップストア日本会場開催概要\nポップアップストア名\n「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～\n実施期間\n2026年12月24日(木)～2027年1月11日(月・祝)\n日本会場開催場所\nアイドルマスター オフィシャルショップ 各店舗 (315!!!SHOPを除く)"
+            },
+            {
+              "title": "上海会场",
+              "text_zh": "2026年12月24日至2027年1月3日，上海・新世界城4F，地址上海市黄浦区南京西路2-68号。",
+              "evidence_ja": "ポップアップストア上海会場開催概要\n開催期間\n2026年12月24日(木)～2027年1月3日(日)\n上海会場開催場所\n上海・新世界城4F（住所：上海市黄浦区南京西路2-68号）"
+            }
+          ]
+        }
+      },
+      {
         "id": "cd253c3e90d11e6b26970866",
         "source_id": "gakuen-idolmaster-portal",
         "source_url": "https://idolmaster-official.jp/news/01_20235",
@@ -35639,7 +35673,7 @@
       }
     ],
     "monitoring": {
-      "checked_at": "2026-12-16T19:13:52.091Z",
+      "checked_at": "2026-12-16T19:17:37.550Z",
       "sources": [
         {
           "id": "bang-dream-live",
@@ -35685,7 +35719,7 @@
           "name": "虹咲官网新闻",
           "url": "https://www.lovelive-anime.jp/nijigasaki/topics.php",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 9,
           "discovered": 9,
@@ -35724,8 +35758,8 @@
           "name": "SWEETS PARADISE",
           "url": "https://www.sweets-paradise.jp/collaboration/",
           "state": "success",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
-          "last_success_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
+          "last_success_at": "2026-12-16T19:17:37.550Z",
           "pages": 2,
           "discovered": 2,
           "deferred": 0,
@@ -35750,7 +35784,7 @@
           "name": "Aqours · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/uranohoshi/topics.php",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 2,
           "discovered": 2,
@@ -35778,7 +35812,7 @@
           "name": "人生不易部 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/lovehigh/news/",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 1,
           "discovered": 1,
@@ -35806,7 +35840,7 @@
           "name": "莲之空 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/hasunosora/news/",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 7,
           "discovered": 7,
@@ -35819,7 +35853,7 @@
           "name": "Liella! · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/yuigaoka/topics/",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 3,
           "discovered": 3,
@@ -35858,7 +35892,7 @@
           "name": "学园偶像大师 · 综合门户新闻",
           "url": "https://idolmaster-official.jp/news?page_index=1",
           "state": "partial",
-          "last_attempt_at": "2026-12-16T19:13:52.091Z",
+          "last_attempt_at": "2026-12-16T19:17:37.550Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 3,
           "discovered": 3,

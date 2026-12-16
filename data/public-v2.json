@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "89d6f511479414a82f6ae5c4a7ebaa481ae6c2ef71b52c5a376cb2550b309624",
-  "publishedAt": "2026-12-16T19:15:42.823Z",
+  "revision": "f16da38d54e973db6e11b3250a20a3478b56b77aa2d69ce85bd3bae8a14c6d2f",
+  "publishedAt": "2026-12-16T19:17:42.624Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25260,6 +25260,18 @@
         "last_seen_at": "2026-12-16T19:11:00.000Z",
         "changed_at": "2026-12-16T19:11:00.000Z",
         "content_hash": "ad4534157ebbadf1ef7ce98da5f50321819e51fdae7ffc62a12e07b1eac31196",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "a447a8a4834657f3f4b80c1c",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20322",
+        "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
+        "first_seen_at": "2026-12-16T19:11:00.000Z",
+        "last_seen_at": "2026-12-16T19:11:00.000Z",
+        "changed_at": "2026-12-16T19:11:00.000Z",
+        "content_hash": "e2c8cda90350ea5aad994d1bbff8414572c06dbff867605953590d7ca66c6bc7",
         "related_event_ids": [],
         "images": []
       },

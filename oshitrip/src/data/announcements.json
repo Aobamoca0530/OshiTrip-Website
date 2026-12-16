@@ -12,6 +12,22 @@
       "auto-67f9299edc54ad47"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-67f9299edc54ad47",
+      "slug": "official-67f9299edc54ad47",
+      "venues": [
+        {
+          "id": "auto-67f9299edc54ad47-venue-d3694a1782",
+          "name": "イオンモールナゴヤドーム前",
+          "start_date": "2026-11-13"
+        },
+        {
+          "id": "auto-67f9299edc54ad47-venue-1f96b2a272",
+          "name": "バンテリンドーム ナゴヤ",
+          "start_date": "2026-11-14"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -39,22 +55,6 @@
         "reason": "现场销售，两处名古屋场地的地址、位置与日期均对应原文，城市由正文地址明示，入场方式如实标注为未公布。"
       }
     },
-    "event_identity": {
-      "id": "auto-67f9299edc54ad47",
-      "slug": "official-67f9299edc54ad47",
-      "venues": [
-        {
-          "id": "auto-67f9299edc54ad47-venue-d3694a1782",
-          "name": "イオンモールナゴヤドーム前",
-          "start_date": "2026-11-13"
-        },
-        {
-          "id": "auto-67f9299edc54ad47-venue-1f96b2a272",
-          "name": "バンテリンドーム ナゴヤ",
-          "start_date": "2026-11-14"
-        }
-      ]
-    },
     "image_readings": []
   },
   {
@@ -70,6 +70,17 @@
       "auto-a86ac7299ac07946"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-a86ac7299ac07946",
+      "slug": "official-a86ac7299ac07946",
+      "venues": [
+        {
+          "id": "auto-a86ac7299ac07946-venue-b728b4f5ff",
+          "name": "有楽町マルイ8F",
+          "start_date": "2027-02-05"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -97,17 +108,6 @@
         "reason": "快闪店期间、场地与东京城市对应无误，饼干预订期与价格忠实原文，入场方式如实标注未公布、未写成无需预约。"
       }
     },
-    "event_identity": {
-      "id": "auto-a86ac7299ac07946",
-      "slug": "official-a86ac7299ac07946",
-      "venues": [
-        {
-          "id": "auto-a86ac7299ac07946-venue-b728b4f5ff",
-          "name": "有楽町マルイ8F",
-          "start_date": "2027-02-05"
-        }
-      ]
-    },
     "image_readings": []
   },
   {
@@ -123,6 +123,22 @@
       "auto-aec255da837ed379"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-aec255da837ed379",
+      "slug": "official-aec255da837ed379",
+      "venues": [
+        {
+          "id": "auto-aec255da837ed379-venue-b5550b2526",
+          "name": "HMV&BOOKS SHIBUYA",
+          "start_date": "2026-12-02"
+        },
+        {
+          "id": "auto-aec255da837ed379-venue-316f679152",
+          "name": "HMV&BOOKS NAMBA",
+          "start_date": "2027-01-13"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -150,22 +166,6 @@
         "reason": "现场快闪店，东京与大阪两场地的日期、场地及城市对应原文，入场方式如实标注为正文未公布，未写成无需预约。"
       }
     },
-    "event_identity": {
-      "id": "auto-aec255da837ed379",
-      "slug": "official-aec255da837ed379",
-      "venues": [
-        {
-          "id": "auto-aec255da837ed379-venue-b5550b2526",
-          "name": "HMV&BOOKS SHIBUYA",
-          "start_date": "2026-12-02"
-        },
-        {
-          "id": "auto-aec255da837ed379-venue-316f679152",
-          "name": "HMV&BOOKS NAMBA",
-          "start_date": "2027-01-13"
-        }
-      ]
-    },
     "image_readings": []
   },
   {
@@ -181,6 +181,17 @@
       "auto-e815358ba659fcb5"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-e815358ba659fcb5",
+      "slug": "official-e815358ba659fcb5",
+      "venues": [
+        {
+          "id": "auto-e815358ba659fcb5-venue-20bc023918",
+          "name": "eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
+          "start_date": "2026-12-25"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -207,17 +218,6 @@
         "model": "source-reviewed",
         "reason": "店头期间与池袋PARCO场地及东京城市对应无误，到店取货预订截止日忠实原文，未混淆发售与活动期间，入场方式如实标注未公布。"
       }
-    },
-    "event_identity": {
-      "id": "auto-e815358ba659fcb5",
-      "slug": "official-e815358ba659fcb5",
-      "venues": [
-        {
-          "id": "auto-e815358ba659fcb5-venue-20bc023918",
-          "name": "eeo POP-UP STORE 池袋PARCO別館P′PARCO 3F",
-          "start_date": "2026-12-25"
-        }
-      ]
     },
     "image_readings": []
   },
@@ -269,6 +269,27 @@
       "auto-05dc8574efdf67c4"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-05dc8574efdf67c4",
+      "slug": "official-05dc8574efdf67c4",
+      "venues": [
+        {
+          "id": "auto-05dc8574efdf67c4-venue-ab246440a8",
+          "name": "石川県産業展示館（4号館）",
+          "start_date": "2025-04-26"
+        },
+        {
+          "id": "auto-05dc8574efdf67c4-venue-0f1e0f7373",
+          "name": "GLION ARENA KOBE",
+          "start_date": "2025-05-31"
+        },
+        {
+          "id": "auto-05dc8574efdf67c4-venue-42d4bdeb9a",
+          "name": "Ｋアリーナ横浜",
+          "start_date": "2025-06-07"
+        }
+      ]
+    },
     "activity": {
       "kind": "live",
       "state": "ready",
@@ -315,27 +336,6 @@
         "model": "source-reviewed",
         "reason": "三站日期、开场开演时刻、场地与票价均忠实原文，venues城市均为已核实场地位置，抽选与一般先着为正文统一报名且未虚构受理期间。"
       }
-    },
-    "event_identity": {
-      "id": "auto-05dc8574efdf67c4",
-      "slug": "official-05dc8574efdf67c4",
-      "venues": [
-        {
-          "id": "auto-05dc8574efdf67c4-venue-ab246440a8",
-          "name": "石川県産業展示館（4号館）",
-          "start_date": "2025-04-26"
-        },
-        {
-          "id": "auto-05dc8574efdf67c4-venue-0f1e0f7373",
-          "name": "GLION ARENA KOBE",
-          "start_date": "2025-05-31"
-        },
-        {
-          "id": "auto-05dc8574efdf67c4-venue-42d4bdeb9a",
-          "name": "Ｋアリーナ横浜",
-          "start_date": "2025-06-07"
-        }
-      ]
     },
     "image_readings": []
   },
@@ -457,6 +457,32 @@
       "auto-2a1bae84f11f661a"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-2a1bae84f11f661a",
+      "slug": "official-2a1bae84f11f661a",
+      "venues": [
+        {
+          "id": "auto-2a1bae84f11f661a-venue-7649cf503b",
+          "name": "国立代々木競技場　第一体育館",
+          "start_date": "2025-10-04"
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-51bd2df9db",
+          "name": "AichiSkyExpo（愛知県国際展示場）ホールA",
+          "start_date": "2025-11-08"
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-997dc24381",
+          "name": "大阪城ホール",
+          "start_date": "2025-11-19"
+        },
+        {
+          "id": "auto-2a1bae84f11f661a-venue-f151f1b964",
+          "name": "Ｋアリーナ横浜",
+          "start_date": "2025-12-06"
+        }
+      ]
+    },
     "activity": {
       "kind": "live",
       "state": "ready",
@@ -503,32 +529,6 @@
         "model": "source-reviewed",
         "reason": "四站日期、时刻、场地与票价均忠实原文，venues城市均为已核实场地位置，抽选与一般先着为正文统一报名且未虚构受理期间。"
       }
-    },
-    "event_identity": {
-      "id": "auto-2a1bae84f11f661a",
-      "slug": "official-2a1bae84f11f661a",
-      "venues": [
-        {
-          "id": "auto-2a1bae84f11f661a-venue-7649cf503b",
-          "name": "国立代々木競技場　第一体育館",
-          "start_date": "2025-10-04"
-        },
-        {
-          "id": "auto-2a1bae84f11f661a-venue-51bd2df9db",
-          "name": "AichiSkyExpo（愛知県国際展示場）ホールA",
-          "start_date": "2025-11-08"
-        },
-        {
-          "id": "auto-2a1bae84f11f661a-venue-997dc24381",
-          "name": "大阪城ホール",
-          "start_date": "2025-11-19"
-        },
-        {
-          "id": "auto-2a1bae84f11f661a-venue-f151f1b964",
-          "name": "Ｋアリーナ横浜",
-          "start_date": "2025-12-06"
-        }
-      ]
     },
     "image_readings": []
   },
@@ -695,6 +695,32 @@
       "auto-6e2351cd044a8967"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-6e2351cd044a8967",
+      "slug": "official-6e2351cd044a8967",
+      "venues": [
+        {
+          "id": "auto-6e2351cd044a8967-venue-dd51e501b8",
+          "name": "山中温泉総湯",
+          "start_date": "2026-08-10"
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-bab3e7d54f",
+          "name": "片山津温泉総湯",
+          "start_date": "2026-08-10"
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-d68a850015",
+          "name": "山代温泉総湯",
+          "start_date": "2026-08-10"
+        },
+        {
+          "id": "auto-6e2351cd044a8967-venue-bfdd66bd81",
+          "name": "粟津温泉総湯",
+          "start_date": "2026-08-10"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -721,32 +747,6 @@
         "model": "source-reviewed",
         "reason": "联动期间、内容与四处集章点均忠实原文，城市加贺与小松出自正文地址，各场地均有逐场地 booking 且未公布未写成无需预约。"
       }
-    },
-    "event_identity": {
-      "id": "auto-6e2351cd044a8967",
-      "slug": "official-6e2351cd044a8967",
-      "venues": [
-        {
-          "id": "auto-6e2351cd044a8967-venue-dd51e501b8",
-          "name": "山中温泉総湯",
-          "start_date": "2026-08-10"
-        },
-        {
-          "id": "auto-6e2351cd044a8967-venue-bab3e7d54f",
-          "name": "片山津温泉総湯",
-          "start_date": "2026-08-10"
-        },
-        {
-          "id": "auto-6e2351cd044a8967-venue-d68a850015",
-          "name": "山代温泉総湯",
-          "start_date": "2026-08-10"
-        },
-        {
-          "id": "auto-6e2351cd044a8967-venue-bfdd66bd81",
-          "name": "粟津温泉総湯",
-          "start_date": "2026-08-10"
-        }
-      ]
     },
     "image_readings": []
   },
@@ -906,6 +906,46 @@
     "image_readings": []
   },
   {
+    "id": "a447a8a4834657f3f4b80c1c",
+    "source_id": "gakuen-idolmaster-portal",
+    "source_url": "https://idolmaster-official.jp/news/01_20322",
+    "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
+    "first_seen_at": "2026-12-16T19:11:00.000Z",
+    "last_seen_at": "2026-12-16T19:11:00.000Z",
+    "changed_at": "2026-12-16T19:11:00.000Z",
+    "content_hash": "e2c8cda90350ea5aad994d1bbff8414572c06dbff867605953590d7ca66c6bc7",
+    "related_event_ids": [],
+    "images": [],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "学园偶像大师 Gearbeat Concerto 快闪店（日本・上海）",
+      "summary_zh": "蒸汽朋克主题新周边「Gearbeat Concerto」发售，日本与中国同时举办快闪店。日本会场「学园偶像大师」快闪店2026 ～Gearbeat Concerto～于2026年12月24日至2027年1月11日在偶像大师官方商店各店铺（315!!!SHOP除外）举办，正文未列各店铺城市。上海会场2026年12月24日至2027年1月3日在上海・新世界城4F（上海市黄浦区南京西路2-68号）。入场方式正文未公布；日本各店铺地点未确认，保留待核。",
+      "rules": [
+        {
+          "title": "日本会场",
+          "text_zh": "2026年12月24日至2027年1月11日，偶像大师官方商店各店铺（315!!!SHOP除外）；各店铺城市正文未列。",
+          "evidence_ja": "ポップアップストア日本会場開催概要\nポップアップストア名\n「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～\n実施期間\n2026年12月24日(木)～2027年1月11日(月・祝)\n日本会場開催場所\nアイドルマスター オフィシャルショップ 各店舗 (315!!!SHOPを除く)"
+        },
+        {
+          "title": "上海会场",
+          "text_zh": "2026年12月24日至2027年1月3日，上海・新世界城4F，地址上海市黄浦区南京西路2-68号。",
+          "evidence_ja": "ポップアップストア上海会場開催概要\n開催期間\n2026年12月24日(木)～2027年1月3日(日)\n上海会場開催場所\n上海・新世界城4F（住所：上海市黄浦区南京西路2-68号）"
+        }
+      ],
+      "source_hash": "8b47e750b6897242519dabd48137f4cfd069da93e891636294fbed0ca79a12dc",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。"
+      }
+    },
+    "image_readings": []
+  },
+  {
     "id": "cd253c3e90d11e6b26970866",
     "source_id": "gakuen-idolmaster-portal",
     "source_url": "https://idolmaster-official.jp/news/01_20235",
@@ -953,6 +993,17 @@
       "auto-d85d9cb0248adf13"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-d85d9cb0248adf13",
+      "slug": "official-d85d9cb0248adf13",
+      "venues": [
+        {
+          "id": "auto-d85d9cb0248adf13-venue-7e93ff97fb",
+          "name": "Zepp Haneda（TOKYO）",
+          "start_date": "2026-01-21"
+        }
+      ]
+    },
     "activity": {
       "kind": "live",
       "state": "ready",
@@ -985,17 +1036,6 @@
         "reason": "四场日期时刻、场地、分区票价与另付饮料费均忠实原文，抽选受理期与一般发售日未与活动日混淆，城市为已核实场地位置。"
       }
     },
-    "event_identity": {
-      "id": "auto-d85d9cb0248adf13",
-      "slug": "official-d85d9cb0248adf13",
-      "venues": [
-        {
-          "id": "auto-d85d9cb0248adf13-venue-7e93ff97fb",
-          "name": "Zepp Haneda（TOKYO）",
-          "start_date": "2026-01-21"
-        }
-      ]
-    },
     "image_readings": []
   },
   {
@@ -1011,6 +1051,32 @@
       "auto-f86ba6cf06b5aed7"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-f86ba6cf06b5aed7",
+      "slug": "official-f86ba6cf06b5aed7",
+      "venues": [
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-9cb3bbaabf",
+          "name": "マリンメッセ福岡B館",
+          "start_date": "2026-05-02"
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-68c5cd814a",
+          "name": "神戸ワールド記念ホール",
+          "start_date": "2026-05-23"
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-0817752de2",
+          "name": "ぴあアリーナMM",
+          "start_date": "2026-05-30"
+        },
+        {
+          "id": "auto-f86ba6cf06b5aed7-venue-28200ff720",
+          "name": "ベルーナドーム",
+          "start_date": "2026-07-11"
+        }
+      ]
+    },
     "activity": {
       "kind": "live",
       "state": "ready",
@@ -1058,32 +1124,6 @@
         "reason": "四站日期、开场开演时刻、场地与票价均与原文对应，venues.city均在已核实场地位置清单内，一般发售一次抽选期间与最速先行封入申込券说明有原文依据且未混淆发售日与活动日。"
       }
     },
-    "event_identity": {
-      "id": "auto-f86ba6cf06b5aed7",
-      "slug": "official-f86ba6cf06b5aed7",
-      "venues": [
-        {
-          "id": "auto-f86ba6cf06b5aed7-venue-9cb3bbaabf",
-          "name": "マリンメッセ福岡B館",
-          "start_date": "2026-05-02"
-        },
-        {
-          "id": "auto-f86ba6cf06b5aed7-venue-68c5cd814a",
-          "name": "神戸ワールド記念ホール",
-          "start_date": "2026-05-23"
-        },
-        {
-          "id": "auto-f86ba6cf06b5aed7-venue-0817752de2",
-          "name": "ぴあアリーナMM",
-          "start_date": "2026-05-30"
-        },
-        {
-          "id": "auto-f86ba6cf06b5aed7-venue-28200ff720",
-          "name": "ベルーナドーム",
-          "start_date": "2026-07-11"
-        }
-      ]
-    },
     "image_readings": []
   },
   {
@@ -1099,6 +1139,17 @@
       "auto-fd3ef5b17cb41dec"
     ],
     "images": [],
+    "event_identity": {
+      "id": "auto-fd3ef5b17cb41dec",
+      "slug": "official-fd3ef5b17cb41dec",
+      "venues": [
+        {
+          "id": "auto-fd3ef5b17cb41dec-venue-d014550971",
+          "name": "有楽町マルイ8F",
+          "start_date": "2027-03-01"
+        }
+      ]
+    },
     "activity": {
       "kind": "offline",
       "state": "ready",
@@ -1125,17 +1176,6 @@
         "model": "source-reviewed",
         "reason": "快闪店期间、场地与饼干预订期分别对应原文，未混淆预订与活动日期，有楽町マルイ的东京城市在已核实清单内，入场方式未公布已如实标注、未写成无需预约。"
       }
-    },
-    "event_identity": {
-      "id": "auto-fd3ef5b17cb41dec",
-      "slug": "official-fd3ef5b17cb41dec",
-      "venues": [
-        {
-          "id": "auto-fd3ef5b17cb41dec-venue-d014550971",
-          "name": "有楽町マルイ8F",
-          "start_date": "2027-03-01"
-        }
-      ]
     },
     "image_readings": []
   },
