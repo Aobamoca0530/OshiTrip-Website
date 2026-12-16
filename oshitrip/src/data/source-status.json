@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T18:20:35.677Z",
+  "checked_at": "2026-12-16T18:24:07.809Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -31,13 +31,13 @@
       "id": "bushiroad-creative",
       "name": "Bushiroad Creative",
       "url": "https://bushiroad-creative.com/",
-      "state": "empty",
-      "last_attempt_at": "2026-12-16T18:04:24.463Z",
-      "last_success_at": "2026-12-16T18:04:24.463Z",
-      "pages": 0,
-      "discovered": 0,
+      "state": "success",
+      "last_attempt_at": "2026-12-16T18:24:07.809Z",
+      "last_success_at": "2026-12-16T18:24:07.809Z",
+      "pages": 5,
+      "discovered": 5,
       "deferred": 0,
-      "retained": 6,
+      "retained": 3,
       "issues": []
     },
     {
@@ -325,9 +325,6 @@
     "b2f9cf322c26af286926d3b7",
     "b4ecb38087da7c5d83354e73",
     "3343638c4bc492da6585902d",
-    "056bc7026c1178cd372bd3f4",
-    "750b3c12f1bb5fec5dbbb9f2",
-    "a216c08c0bdd5b5a38f27d1b",
-    "fc5d725cc12f30d3100d6299"
+    "a216c08c0bdd5b5a38f27d1b"
   ]
 }
