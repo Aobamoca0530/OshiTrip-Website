@@ -50,7 +50,11 @@ export async function git(args) {
 
 export async function preparePublication(runGit = git) {
   const origin = await runGit(['remote', 'get-url', 'origin']);
-  if (!['https://github.com/Aobamoca0530/OshiTrip-Website.git', 'git@github.com:Aobamoca0530/OshiTrip-Website.git'].includes(origin))
+  // actions/checkout configures origin without the .git suffix, while a local
+  // clone usually keeps it; both spellings name the same repository.
+  const normalized = origin.replace(/\/$/, '').replace(/\.git$/, '');
+  if (!['https://github.com/Aobamoca0530/OshiTrip-Website', 'git@github.com:Aobamoca0530/OshiTrip-Website',
+    'ssh://git@github.com/Aobamoca0530/OshiTrip-Website'].includes(normalized))
     throw new Error('Automatic publication requires the configured OshiTrip repository.');
   const staged = await runGit(['diff', '--cached', '--name-only']);
   if (staged) throw new Error('Publication requires an empty Git index; existing staged changes were preserved.');

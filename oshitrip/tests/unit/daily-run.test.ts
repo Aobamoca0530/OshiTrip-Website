@@ -7,12 +7,12 @@ import { imageReviewQueue } from '../../scripts/crawler/image-queue.mjs';
 import { discoveryReport } from '../../scripts/crawler/discovery-promotion.mjs';
 import { syncVerifiedImageRules, verifiedImage } from '../../scripts/crawler/verified-images.mjs';
 
-function repository({ dirty = '', staged = '', remote = 'base', pushFailures = 0 } = {}) {
+function repository({ dirty = '', staged = '', remote = 'base', pushFailures = 0, origin = 'https://github.com/Aobamoca0530/OshiTrip-Website.git' } = {}) {
   const calls: string[][] = [];
   let head = 'base', index = staged, attempts = 0;
   const runGit = async (args: string[]) => {
     calls.push(args);
-    if (args[0] === 'remote') return 'https://github.com/Aobamoca0530/OshiTrip-Website.git';
+    if (args[0] === 'remote') return origin;
     if (args.includes('ls-files')) return dirty;
     if (args[0] === 'diff') return index;
     if (args[0] === 'rev-parse') return head;
@@ -38,6 +38,14 @@ describe('daily maintenance publication', () => {
       await release();
       await (await acquireRunLock(directory))();
     } finally { await fs.rm(directory, { recursive: true, force: true }); }
+  });
+  it('accepts the actions/checkout origin spelling without .git and rejects other repositories', async () => {
+    // GitHub Actions checkout writes origin without the .git suffix; the daily
+    // workflow failed before crawling while only the .git spelling was allowed.
+    await expect(preparePublication(repository({ origin: 'https://github.com/Aobamoca0530/OshiTrip-Website' }).runGit)).resolves.toBe('base');
+    await expect(preparePublication(repository({ origin: 'git@github.com:Aobamoca0530/OshiTrip-Website' }).runGit)).resolves.toBe('base');
+    await expect(preparePublication(repository({ origin: 'https://github.com/someone-else/OshiTrip-Website' }).runGit))
+      .rejects.toThrow('configured OshiTrip repository');
   });
   it('preserves a staged user change and rejects unrelated modifications including root files', async () => {
     for (const options of [{ staged: 'oshitrip/src/data/catalog.json' }, { dirty: 'README.md' }, { dirty: 'oshitrip/src/app/page.tsx' }, { remote: 'newer' }]) {
