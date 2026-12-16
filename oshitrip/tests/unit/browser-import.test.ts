@@ -5,7 +5,6 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
-// @ts-expect-error plain .mjs maintenance script without type declarations
 import { buildBrowserImportRows } from '../../scripts/import-browser-observations.mjs';
 
 const run = promisify(execFile);
