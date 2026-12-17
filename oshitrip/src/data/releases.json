@@ -6074,15 +6074,15 @@
   {
     "id": "ticket-ave-mujica-4th-anima-incorrupta",
     "slug": "ticket-ave-mujica-4th-anima-incorrupta",
-    "title": "Ave Mujica 4th Single",
+    "title": "Ave Mujica 4th Single「Vertigo」",
     "franchise_ids": [
       "bang-dream",
       "ave-mujica"
     ],
     "release_on": null,
-    "summary": "Ave Mujica第4张单曲初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
+    "summary": "Ave Mujica第4张单曲「Vertigo」初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
     "status": "published",
-    "updated_at": "2026-11-13T21:52:15.188Z",
+    "updated_at": "2026-12-17T14:34:56.000Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -6124,7 +6124,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-        "checked_on": "2026-11-13"
+        "checked_on": "2026-12-17"
       }
     ]
   },

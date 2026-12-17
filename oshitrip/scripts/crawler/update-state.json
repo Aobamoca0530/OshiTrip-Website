@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-12-16",
+      "first_seen_on": "2026-12-17",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -1751,11 +1751,11 @@
       "projects": [
         "ave-mujica"
       ],
-      "signature": "a4dfe7567a5b821b1f8264dc84b734d32465df4b1d7889e49c2ab7125bcf9bf0",
-      "first_seen_on": "2026-11-14",
-      "burst_day": "2026-11-14",
+      "signature": "d82ff507b020ce749499a779ae81ac1b1455705c8208053d09703dd978e90117",
+      "first_seen_on": "2026-12-17",
+      "burst_day": "2026-12-17",
       "pending": false,
-      "reason": "列表新增且未收录"
+      "reason": "列表标题或日期变化"
     },
     "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6468": {
       "source_id": "hasunosora-official",
@@ -2034,29 +2034,10 @@
     }
   },
   "daily_usage": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "projects": {
-      "millsage": [
-        "https://bang-dream.com/events/millsage_2nd/"
-      ],
-      "ikka-dumb-rock": [
-        "https://bang-dream.com/events/ikka-dumb-rock_2nd/"
-      ],
-      "raise-a-suilen": [
-        "https://bang-dream.com/events/megavegas2027/"
-      ],
       "ave-mujica": [
-        "https://bang-dream.com/news/2485/"
-      ],
-      "lovelive": [
-        "https://bushiroad-creative.com/topics/107867/"
-      ],
-      "starlight": [
-        "https://revuestarlight.com/news/11347/",
-        "https://revuestarlight.com/news/11352/",
-        "https://revuestarlight.com/event/11130/",
-        "https://revuestarlight.com/event/11346/",
-        "https://revuestarlight.com/event/11343/"
+        "https://bang-dream.com/events/avemujica_anima-incorrupta/"
       ]
     }
   }

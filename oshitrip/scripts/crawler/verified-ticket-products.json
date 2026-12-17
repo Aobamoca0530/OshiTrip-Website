@@ -759,17 +759,17 @@
     "product": {
       "id": "ticket-ave-mujica-4th-anima-incorrupta",
       "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-      "source_hash": "8bb29addf829a588e5b0d684556c4224151312f761b89fb9e1d9936ef3bb4da5",
-      "title_ja": "Ave Mujica 4th Single",
+      "source_hash": "a046995ba398c9fe32e2437c6f78222e1a9cdd969cbcd46d32577c9707735d0a",
+      "title_ja": "Ave Mujica 4th Single「Vertigo」",
       "franchise_ids": [
         "bang-dream",
         "ave-mujica"
       ],
       "release_on": null,
       "edition_ja": "初回生産分",
-      "summary_zh": "Ave Mujica第4张单曲初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
+      "summary_zh": "Ave Mujica第4张单曲「Vertigo」初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
       "qualification_zh": "仅初回生产份封入申请券，每个序列号限申请1张；购入商品不保证中选。",
-      "product_evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single 初回生産分に封入の申込券でご応募いただけます。",
+      "product_evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single「Vertigo」 初回生産分に封入の申込券でご応募いただけます。",
       "lotteries": [
         {
           "title_zh": "Anima Incorrupta 商品附券抽选",
@@ -784,20 +784,25 @@
             "站席11,000日元含税，入场另收饮料费。",
             "每个序列号限申请1张；日本时间2027年1月27日12:00至2月8日23:59。"
           ],
-          "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single 初回生産分に封入の申込券でご応募いただけます。",
+          "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single「Vertigo」 初回生産分に封入の申込券でご応募いただけます。",
           "schedule_evidence_ja": "日程\n2027年2月27日(土) 開場17:00／開演18:00（予定）\n※終演予定時刻は19:00頃を予定しております。\n会場\nduo MUSIC EXCHANGE"
         }
       ]
     },
     "review": {
       "approved": true,
-      "reason": "单独复核初回生产份封入申込券、每序列号1张、2月27日duo会场和抽选时段；没有发行日期依据则留空，未将演出标志当商品封面。",
+      "reason": "商品名与初回生产份版本、附券资格、场次日期与会场、报名期间、每序列号限申请1张及票价条件均与正文一致；正文未写发售日，候选为null，未用抽选开始日冒充；候选证据均为正文连续原句。",
       "evidence_ja": [
-        "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single 初回生産分に封入の申込券でご応募いただけます。",
-        "チケット\n料金\n一般エリア（スタンディング） ：11,000円(税込)\n※入場時に別途ドリンク代が必要となります。\n※スタンディングでの開催を予定しております。\n※シリアルコード1枚につき1枚までお申し込みいただけます。"
+        "※ Ave Mujica 4th Single「Vertigo」 初回生産分に封入の申込券でご応募いただけます。",
+        "受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで",
+        "2027年2月27日(土) 開場17:00／開演18:00（予定）",
+        "会場\nduo MUSIC EXCHANGE",
+        "一般エリア（スタンディング） ：11,000円(税込)",
+        "※入場時に別途ドリンク代が必要となります。",
+        "※シリアルコード1枚につき1枚までお申し込みいただけます。"
       ]
     },
-    "reviewed_at": "2026-11-13T21:52:15.188Z"
+    "reviewed_at": "2026-12-17T14:34:56.000Z"
   },
   {
     "product": {

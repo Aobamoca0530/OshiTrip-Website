@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
-  "revision": "a719337566c51aaebf3c2e5475594ed381bb7398a444125b1e05112231f4ec8a",
-  "publishedAt": "2026-12-17T13:37:39.250Z",
+  "revision": "7721facf8c55c0d7d551d4c79b108ee586630bf3cfa474117d5b918601d91af6",
+  "publishedAt": "2026-12-17T14:35:17.164Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -12506,143 +12506,6 @@
           ]
         },
         {
-          "id": "auto-81848aee066a3525",
-          "slug": "official-81848aee066a3525",
-          "title_ja": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」",
-          "title_zh": "Ave Mujica 第4张单曲发售纪念Live「Anima Incorrupta」",
-          "category": "音乐和声优活动",
-          "summary": "2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00结束；站席11,000日元含税，另收饮料费。须第4张单曲初回生产份附券，每序列号限申请1张，抽选2027年1月27日12:00至2月8日23:59日本时间。",
-          "image": {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/25205018/f1c5c17c-ca4777bb-2b1bd28c-b4dd00a0.png",
-            "alt": "Ave Mujica 第4张单曲发售纪念Live「Anima Incorrupta」",
-            "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-            "checked_on": "2026-12-16"
-          },
-          "gallery": [
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/25205018/f1c5c17c-ca4777bb-2b1bd28c-b4dd00a0.png",
-              "alt": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "benefits": [],
-          "translated_rules": [
-            {
-              "id": "auto-81848aee066a3525-rule-0",
-              "kind": "参加",
-              "title": "演出日程及票价",
-              "text_zh": "2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00结束；站席11,000日元含税，另收饮料费。须第4张单曲初回生产份附券，每序列号限申请1张，抽选2027年1月27日12:00至2月8日23:59日本时间。",
-              "evidence_ja": "公演名\nAve Mujica 4th single リリース記念ライブ「Anima Incorrupta」\n日程\n2027年2月27日(土) 開場17:00／開演18:00（予定）\n※終演予定時刻は19:00頃を予定しております。\n会場\nduo MUSIC EXCHANGE\n出演\nAve Mujica\nチケット\n料金\n一般エリア（スタンディング） ：11,000円(税込)\n※入場時に別途ドリンク代が必要となります。\n※スタンディングでの開催を予定しております。\n※シリアルコード1枚につき1枚までお申し込みいただけます。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-81848aee066a3525-rule-1",
-              "kind": "参加",
-              "title": "商品附券抽选",
-              "text_zh": "使用Ave Mujica 4th Single初回生产份封入的申请券；每序列号最多申请1张。2027年1月27日12:00至2月8日23:59日本时间受理，属于抽选而非先着；正文未公布商品发行日、价格或具体版号，不按抽选开始日猜发行日。",
-              "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single 初回生産分に封入の申込券でご応募いただけます。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-81848aee066a3525-rule-2",
-              "kind": "参加",
-              "title": "灯具限制",
-              "text_zh": "仅可携带使用三款指定官方手环灯：BanG Dream! Ave Mujica リストバンドライト、BanG Dream! リストバンドライト Ave Mujica vol.2/vol.3；Exitus台北追加场出售的手环灯亦可。其他荧光棒、手灯禁止携带和使用。",
-              "evidence_ja": "公演演出について\nサイリウム・ペンライト類に関して、本公演では演出の都合上、オフィシャルグッズ【BanG Dream! Ave Mujica リストバンドライト】【BanG Dream! リストバンドライト Ave Mujica vol.2】【BanG Dream! リストバンドライト Ave Mujica vol.3】のみ使用いただけます。\n※Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演で販売のリストバンドライトも使用いただけます。\nそれ以外のサイリウム・ペンライト類の持ち込み・使用は禁止 とさせていただきます。\n皆様のご理解・ご協力の程、何卒よろしくお願いいたします。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-81848aee066a3525-rule-3",
-              "kind": "参加",
-              "title": "手环灯控制",
-              "text_zh": "现场销售可无线控制的官方手环灯，预计与舞台灯光联动；非控制期间可从12色自选。开演前场内测试时，场馆附近手环灯可能自动变色或熄灭。不使用时隔绝电池接触，或演出前换新电池以防耗尽。",
-              "evidence_ja": "リストバンドライトについて\n本公演では、オフィシャルグッズとして販売の無線制御に対応したリストバンドライトを販売いたします。\n無線操作により、ステージ照明と連動する演出を予定しており、より一体感のある体験・素敵な景色をお届けします。\n※無線制御時以外は、全12色の中からお好きな色を選択可能です。\n・公演開始前の会場付近では、会場内にて一時的にリストバンドライトの制御に関するテストを行う際に、お客様のリストバンドライトカラーが自動で変更される、または消灯される場合がございますので、予めご了承ください。\n・電池の消耗を防ぐため、使用されない時は絶縁状態にしておく、もしくは公演前に新品の電池に変えることをおすすめします。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-81848aee066a3525-rule-4",
-              "kind": "参加",
-              "title": "直播及注意事项",
-              "text_zh": "计划通过YouTube「バンドリちゃんねる☆」及bilibili「MyGO_Ave Mujica」免费实时直播；须遵守官方链接中的主办方演出注意事项，其他细则将后续公布。直播不提供现场入场资格。",
-              "evidence_ja": "無料配信\nYouTube「バンドリちゃんねる☆」および、bilibili「MyGO_Ave Mujica」チャンネルでの無料リアルタイム配信を予定しております。\n公演に関する注意事項\nブシロードミュージック主催ライブイベントにおける注意事項につきましては、下記リンク先を必ずご一読の上、遵守いただけますようお願い申し上げます。\nhttps://bushiroad-music.com/news/321\n※その他の注意事項は後日公開いたします。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-81848aee066a3525-rule-5",
-              "kind": "参加",
-              "title": "轮椅区域",
-              "text_zh": "购票后须提前联系公演咨询窗口。不能指定观看位置，场地有限可能额满停止受理，部分舞台或演出可能看不清。票务问题联系eplus。",
-              "evidence_ja": "お問合せ先\n【公演に関するお問い合わせ】\n㈱ライブエグザム\nhttps://www.liveexsam.co.jp/contact_common/\n【チケットに関するお問い合わせ】\nイープラスお客様サポート\nhttps://support-qa.eplus.jp/\n車椅子エリアについて\n車椅子のご利用を希望される方は、当日のご案内をスムーズに行えますよう、恐れ入りますがチケット購入後、上記【公演に関するお問い合わせ】に記載の連絡先まで事前のご連絡をお願いいたします。\n※ご観覧位置のご指定は出来かねます。また、会場スペースの都合上、定員に達し次第受付を終了させていただく場合がございますので、あらかじめご容赦いただけますと幸いです。\n※一部ステージ・演出が見えにくい場合がございます。",
-              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "fees": null,
-          "conditions": [
-            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
-            "第4张单曲初回生产份附券；每序列号限申请1张，购商品不保证中选。"
-          ],
-          "status": "published",
-          "verified_at": "2026-12-16T18:43:58.738Z",
-          "updated_at": "2026-12-16T18:43:58.738Z",
-          "franchise_ids": [
-            "bang-dream",
-            "ave-mujica"
-          ],
-          "venues": [
-            {
-              "id": "auto-81848aee066a3525-venue-1817985a60",
-              "city": "东京",
-              "name": "duo MUSIC EXCHANGE",
-              "address": null,
-              "start_date": "2027-02-27",
-              "end_date": "2027-02-27",
-              "rounds": [
-                {
-                  "id": "auto-81848aee066a3525-round-0",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2027-01-27T12:00:00+09:00",
-                  "closes_at": "2027-02-08T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-                  "note": "第4张单曲初回生产份附券；每序列号限申请1张，购商品不保证中选。"
-                }
-              ]
-            }
-          ],
-          "sources": [
-            {
-              "id": "auto-81848aee066a3525-source",
-              "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-              "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:43:58.738Z"
-            }
-          ]
-        },
-        {
           "id": "auto-81f284dd403980ef",
           "slug": "official-81f284dd403980ef",
           "title_ja": "ラブライブ！スーパースター!! Liella! 8th LoveLive! Tour ～Our Song, Our Dreams～",
@@ -18458,6 +18321,441 @@
               "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6810",
               "label": "官方正文 · 机器辅助整理",
               "checked_at": "2026-12-16T19:07:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-08c563097ce88b6f",
+          "slug": "official-08c563097ce88b6f",
+          "title_ja": "【牛久】ラブライブ！スーパースター!! × 南部珈琲 コラボ商品「鬼塚冬毬ハッピーバースデーケーキセット」発売のお知らせ",
+          "title_zh": "【牛久】Love Live! Superstar!!×南部珈琲 鬼冢冬毬生日蛋糕套餐",
+          "category": "联动咖啡厅",
+          "summary": "茨城县牛久市南部珈琲为纪念鬼冢冬毬生日（12月28日），自2026年12月26日起销售「鬼塚冬毬ハッピーバースデーケーキセット」。销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店（茨城县牛久市牛久町280 エスカード牛久2F），套餐1,650日元含税，含蛋糕、饮品与原创杯垫；杯垫数量限定，送完即止。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-08c563097ce88b6f-rule-0",
+              "kind": "参加",
+              "title": "销售期间与店铺",
+              "text_zh": "销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店，地址茨城县牛久市牛久町280 エスカード牛久2F。",
+              "evidence_ja": "■販売期間\n2026年12月26日(土)～2027年1月11日(月・祝)\n■販売店舗\n南部珈琲 エスカード牛久店\n茨城県牛久市牛久町280 エスカード牛久 2F",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-08c563097ce88b6f-rule-1",
+              "kind": "参加",
+              "title": "套餐内容与价格",
+              "text_zh": "鬼冢冬毬生日蛋糕套餐1,650日元含税，含蛋糕、饮品与原创杯垫；原创杯垫数量限定，送完即止。详情请查南部珈琲官网。",
+              "evidence_ja": "■商品内容\n鬼塚冬毬ハッピーバースデーケーキセット\n価格：1,650円（税込）\n内容：ケーキ、ドリンク、オリジナルコースター\n※オリジナルコースターは数量限定となります。なくなり次第終了となります。\n※詳細は南部珈琲公式サイトをご確認ください。\nhttps://www.nanbucoffee.com/",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布预约方式，详情请查南部珈琲官网；不能据此认定无需预约或有库存。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-17T14:23:00.000Z",
+          "updated_at": "2026-12-17T14:23:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "liella"
+          ],
+          "venues": [
+            {
+              "id": "auto-08c563097ce88b6f-venue-5d32b1e14f",
+              "city": "牛久",
+              "name": "南部珈琲 エスカード牛久店",
+              "address": null,
+              "start_date": "2026-12-26",
+              "end_date": "2027-01-11",
+              "rounds": [
+                {
+                  "id": "auto-08c563097ce88b6f-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
+                  "note": "正文未公布预约方式，详情请查南部珈琲官网；不能据此认定无需预约或有库存。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-08c563097ce88b6f-source",
+              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-17T14:23:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-81848aee066a3525",
+          "slug": "official-81848aee066a3525",
+          "title_ja": "Ave Mujica「Vertigo」リリース記念ライブ「Anima Incorrupta」",
+          "title_zh": "Ave Mujica「Vertigo」发售纪念Live「Anima Incorrupta」",
+          "category": "音乐和声优活动",
+          "summary": "Ave Mujica第4张单曲「Vertigo」发售纪念Live「Anima Incorrupta」将于2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00左右结束。全场站席，一般区域票价11,000日元含税，入场另收饮料费。抽选受理期为2027年1月27日12:00至2月8日23:59（日本时间），须使用单曲初回生产分内附申请券，每张序列号限申请1张。另计划在YouTube与bilibili免费实时配信。",
+          "image": {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/14144350/3f7f8847-014eb967-87323205-00709009.png",
+            "alt": "Ave Mujica「Vertigo」发售纪念Live「Anima Incorrupta」",
+            "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+            "checked_on": "2026-12-17"
+          },
+          "gallery": [
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/14144350/3f7f8847-014eb967-87323205-00709009.png",
+              "alt": "Ave Mujica「Vertigo」リリース記念ライブ「Anima Incorrupta」",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "checked_on": "2026-12-17"
+            }
+          ],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-81848aee066a3525-rule-0",
+              "kind": "参加",
+              "title": "演出日程、会场与票价",
+              "text_zh": "2027年2月27日（周六）在duo MUSIC EXCHANGE举行，17:00开场、18:00开演（预计），预计19:00左右结束，出演为Ave Mujica。一般区域（站席）11,000日元含税，入场时另需饮料费；本公演以站席形式举办。每张序列号限申请1张。",
+              "evidence_ja": "公演名\nAve Mujica 「Vertigo」リリース記念ライブ「Anima Incorrupta」\n日程\n2027年2月27日(土) 開場17:00／開演18:00（予定）\n※終演予定時刻は19:00頃を予定しております。\n会場\nduo MUSIC EXCHANGE\n出演\nAve Mujica\nチケット\n料金\n一般エリア（スタンディング） ：11,000円(税込)\n※入場時に別途ドリンク代が必要となります。\n※スタンディングでの開催を予定しております。\n※シリアルコード1枚につき1枚までお申し込みいただけます。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-1",
+              "kind": "参加",
+              "title": "商品附券抽选",
+              "text_zh": "抽选受理期为2027年1月27日12:00至2月8日23:59（日本时间），须使用Ave Mujica第4张单曲「Vertigo」初回生产分内附的申请券报名；每张序列号限申请1张。正文未公布单曲发售日与价格，不据抽选开始日推断。",
+              "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single「Vertigo」 初回生産分に封入の申込券でご応募いただけます。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-2",
+              "kind": "参加",
+              "title": "站席与入场顺序",
+              "text_zh": "本公演为全站席。脚边放行李有跌倒危险，请尽量预先寄存于投币储物柜等处；会场内无投币储物柜，请使用寄存处或周边储物柜，行李箱及大型行李禁止带入。禁止以随身物品占位或坐地；整理编号不对应指定观看位置，可在区域内自由选择位置。开场时按电子票整理编号顺序叫号入场，错过叫号者按到场顺序入场。",
+              "evidence_ja": "スタンディングに関する注意事項\n本公演は、オールスタンディングでの開催となります。\nあらかじめ下記の注意事項をご確認の上、ご参加いただけますようお願い申し上げます。\n周囲の方にご配慮の上、安心・安全な公演の実施にご協力をお願いいたします。\n・足元に荷物を置くと転倒事故などに繋がり大変危険です。お荷物は可能な限り、あらかじめコインロッカー等にお預けいただくようお願いいたします。なお、会場にコインロッカーはございませんので、クロークもしくは近隣のコインロッカー等をご利用ください。また、キャリーバックや大きなお荷物の持ち込みは禁止とさせていただきます。\n・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・整理番号ごとにご観覧位置の指定はございません。エリア内の自由な位置でご観覧ください。\n・ご入場にあたっては、開場時間になりましたら電子チケットに記載の整理番号順にお呼び出しをさせていただきます。お呼び出し以降にお越しの場合は、会場にお越しいただいた順でのご入場となりますので、あらかじめご了承ください。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-3",
+              "kind": "参加",
+              "title": "应援灯限制",
+              "text_zh": "本公演仅可使用公告列出的3款Ave Mujica官方手环灯，以及Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演售卖的手环灯；其他荧光棒、应援灯类禁止带入和使用。",
+              "evidence_ja": "公演演出について\nサイリウム・ペンライト類に関して、本公演では演出の都合上、オフィシャルグッズ【BanG Dream! Ave Mujica リストバンドライト】【BanG Dream! リストバンドライト Ave Mujica vol.2】【BanG Dream! リストバンドライト Ave Mujica vol.3】のみ使用いただけます。\n※Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演で販売のリストバンドライトも使用いただけます。\nそれ以外のサイリウム・ペンライト類の持ち込み・使用は禁止 とさせていただきます。\n皆様のご理解・ご協力の程、何卒よろしくお願いいたします。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-4",
+              "kind": "参加",
+              "title": "无线控制手环灯",
+              "text_zh": "会场将售卖支持无线控制的官方手环灯，计划以无线操作与舞台照明联动演出；非无线控制时可从全12色中自选颜色。开演前会场附近测试控制时，手环灯颜色可能自动变化或熄灭。不使用时请保持绝缘状态，或在公演前换新电池以防耗电。",
+              "evidence_ja": "リストバンドライトについて\n本公演では、オフィシャルグッズとして販売の無線制御に対応したリストバンドライトを販売いたします。\n無線操作により、ステージ照明と連動する演出を予定しており、より一体感のある体験・素敵な景色をお届けします。\n※無線制御時以外は、全12色の中からお好きな色を選択可能です。\n・公演開始前の会場付近では、会場内にて一時的にリストバンドライトの制御に関するテストを行う際に、お客様のリストバンドライトカラーが自動で変更される、または消灯される場合がございますので、予めご了承ください。\n・電池の消耗を防ぐため、使用されない時は絶縁状態にしておく、もしくは公演前に新品の電池に変えることをおすすめします。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-5",
+              "kind": "参加",
+              "title": "免费配信",
+              "text_zh": "计划在YouTube「バンドリちゃんねる☆」与bilibili「MyGO_Ave Mujica」频道免费实时配信；配信不提供现场入场资格。",
+              "evidence_ja": "無料配信\nYouTube「バンドリちゃんねる☆」および、bilibili「MyGO_Ave Mujica」チャンネルでの無料リアルタイム配信を予定しております。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-6",
+              "kind": "参加",
+              "title": "转卖禁止与本人确认",
+              "text_zh": "门票转卖、转让一律禁止。为防转卖，入场前可能对所有观众实施本人确认，请务必准备1件带照片的官方身份证件或带照片学生证；无照片学生证者须另加本人名义保险证或其复印件共2件。无法出示身份证件时可能被拒绝入场。使用eplus电子票分配功能分给同行者没有问题。",
+              "evidence_ja": "2. チケットの転売・譲渡について\nチケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。\n顔写真付でない学生証（生徒手帳・学生手帳）をお持ちの方は、顔写真付でない学生証（生徒手帳・学生手帳）1点に加え、ご本人名義の保険証または保険証の写し1点の合計2点をご用意の上、ご来場ください。\n身分証をご提示いただけない場合、入場をお断りする場合がございます。\n※イープラス「スマチケ」など、電子チケットの分配機能を用いた同行者への分配は問題ございません。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-7",
+              "kind": "参加",
+              "title": "年龄、退款与拍摄",
+              "text_zh": "学龄前儿童不得入场。门票仅在票面所载公演日与会场有效，1张票限1人入场。除公演中止、延期外，任何理由均不退票。会场内原则上禁止摄影，仅终演后可在不打扰他人的范围内拍摄；含他人面孔的照片发布到SNS等网络时可能侵犯肖像权。当日可能因收录在会场内设置摄像机，观众可能出现在日后公开的影像与照片中。",
+              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。\n・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。その他入場時等の配布物につきましても同様とさせていただきます。\n・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。なお、他のお客様の顔が写っている画像をSNSなどインターネットに掲載された場合は肖像権の侵害となる恐れがありますので、十分にご注意ください。\n・当日は収録等のため、会場内にカメラを設置する場合がございます。後日公開の映像・写真にお客様が映り込むことがございますので、予めご了承ください。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-8",
+              "kind": "参加",
+              "title": "祝花不受理",
+              "text_zh": "因空间关系，本公演不受理立式花篮与后台花；仅可能受理相关企业及相关人士的祝花。",
+              "evidence_ja": "お祝い花について\nスペースの関係上、本公演でのスタンド花・楽屋花の受付は実施いたしません。\nご容赦の程、宜しくお願いいたします。\n※関係企業および関係者様からのお祝い花のみ受け付ける場合がございます。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-81848aee066a3525-rule-9",
+              "kind": "参加",
+              "title": "轮椅区域与咨询",
+              "text_zh": "希望使用轮椅区域者，请在购票后提前联系公演咨询窗口（㈱ライブエグザム）；票务问题联系eplus客服。观看位置不可指定，场地空间有限可能额满停止受理，部分舞台与演出可能难以看清。",
+              "evidence_ja": "お問合せ先\n【公演に関するお問い合わせ】\n㈱ライブエグザム\nhttps://www.liveexsam.co.jp/contact_common/\n【チケットに関するお問い合わせ】\nイープラスお客様サポート\nhttps://support-qa.eplus.jp/\n車椅子エリアについて\n車椅子のご利用を希望される方は、当日のご案内をスムーズに行えますよう、恐れ入りますがチケット購入後、上記【公演に関するお問い合わせ】に記載の連絡先まで事前のご連絡をお願いいたします。\n※ご観覧位置のご指定は出来かねます。また、会場スペースの都合上、定員に達し次第受付を終了させていただく場合がございますので、あらかじめご容赦いただけますと幸いです。\n※一部ステージ・演出が見えにくい場合がございます。",
+              "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "须使用Ave Mujica第4张单曲「Vertigo」初回生产分内附申请券，每张序列号限申请1张；购入商品不保证中选。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-17T13:57:35.800Z",
+          "updated_at": "2026-12-17T13:57:35.800Z",
+          "franchise_ids": [
+            "bang-dream",
+            "ave-mujica"
+          ],
+          "venues": [
+            {
+              "id": "auto-81848aee066a3525-venue-1817985a60",
+              "city": "东京",
+              "name": "duo MUSIC EXCHANGE",
+              "address": null,
+              "start_date": "2027-02-27",
+              "end_date": "2027-02-27",
+              "rounds": [
+                {
+                  "id": "auto-81848aee066a3525-round-0",
+                  "label": "官方抽选报名",
+                  "method": "抽选报名",
+                  "kind": "fixed",
+                  "opens_at": "2027-01-27T12:00:00+09:00",
+                  "closes_at": "2027-02-08T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+                  "note": "须使用Ave Mujica第4张单曲「Vertigo」初回生产分内附申请券，每张序列号限申请1张；购入商品不保证中选。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-81848aee066a3525-source",
+              "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-17T13:57:35.800Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-a5e9defd7d5ca1aa",
+          "slug": "official-a5e9defd7d5ca1aa",
+          "title_ja": "【2027年4月4日】ツエーゲン金沢×ラブライブ！蓮ノ空女学院スクールアイドルクラブ　コラボマッチ開催のお知らせ",
+          "title_zh": "ツエーゲン金沢×莲之空联动比赛（2027年4月4日）",
+          "category": "其他联动",
+          "summary": "2027年4月4日在石川县金泽市金沢ゴーゴーカレースタジアム举行的ツエーゲン金沢主场赛事，将举办与莲之空女学院学园偶像俱乐部的联动比赛。赛事为明治安田J2·J3百年构想联赛WEST-B组第9轮，ツエーゲン金沢对阵レイラック滋賀。详情日后在ツエーゲン金沢官网公布，正文未公布票务与联动内容细则。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-a5e9defd7d5ca1aa-rule-0",
+              "kind": "参加",
+              "title": "比赛概要",
+              "text_zh": "明治安田J2·J3百年构想联赛WEST-B组第9轮，ツエーゲン金沢对阵レイラック滋賀；2027年4月4日举行，会场为金沢ゴーゴーカレースタジアム。",
+              "evidence_ja": "■試合概要\n明治安田Ｊ２・Ｊ３百年構想リーグ WEST-Bグループ 第9節\nツエーゲン金沢 vs レイラック滋賀\n開催日：2027年4月4日(日)\n会場：金沢ゴーゴーカレースタジアム",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6913",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-a5e9defd7d5ca1aa-rule-1",
+              "kind": "参加",
+              "title": "详情后续公布",
+              "text_zh": "详情日后在ツエーゲン金沢官网公布；正文未公布票务方式、价格与联动内容。",
+              "evidence_ja": "詳細は後日ツエーゲン金沢公式サイトにて発表いたします。\nhttps://www.zweigen-kanazawa.jp/",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6913",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布票务与报名方式，详情日后在ツエーゲン金沢官网公布；不能据此认定无需预约或有余票。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-17T14:23:00.000Z",
+          "updated_at": "2026-12-17T14:23:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-a5e9defd7d5ca1aa-venue-6cdf626560",
+              "city": "金泽",
+              "name": "金沢ゴーゴーカレースタジアム",
+              "address": null,
+              "start_date": "2027-04-04",
+              "end_date": "2027-04-04",
+              "rounds": [
+                {
+                  "id": "auto-a5e9defd7d5ca1aa-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6913",
+                  "note": "正文未公布票务与报名方式，详情日后在ツエーゲン金沢官网公布；不能据此认定无需预约或有余票。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-a5e9defd7d5ca1aa-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6913",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-17T14:23:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-c58c254d1315d3dc",
+          "slug": "official-c58c254d1315d3dc",
+          "title_ja": "ラブライブ！シリーズ×GiGOコラボカフェ秋葉原3号館10周年第2弾の蓮ノ空開催のお知らせ",
+          "title_zh": "Love Live! Series×GiGO联动咖啡秋叶原3号馆10周年 第2弹莲之空",
+          "category": "联动咖啡厅",
+          "summary": "GiGO联动咖啡秋叶原3号馆10周年Love Live! Series联动咖啡第2弹为莲之空女学院学园偶像俱乐部，2027年1月16日至2月15日在GiGOコラボカフェ秋葉原3号館（东京都千代田区外神田1-15-9 GiGO秋叶原3号馆7F）举办。联动菜单含饮品与食物、甜点、芭菲，点单特典为原创杯垫（全10种）；联动商品含徽章、立牌、文件夹、钥匙扣、贴纸套装与马克杯。正文未公布菜单价格与预约方式，详情请查GiGO联动咖啡官网。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-c58c254d1315d3dc-rule-0",
+              "kind": "参加",
+              "title": "举办期间与店铺",
+              "text_zh": "2027年1月16日至2月15日在GiGOコラボカフェ秋葉原3号館举办，地址为东京都千代田区外神田1-15-9 GiGO秋叶原3号馆7F；详情请查GiGO联动咖啡官网。",
+              "evidence_ja": "【開催期間】\n2027年1月16日(土)～2027年2月15日(月)\n【開催店舗】\nGiGOコラボカフェ秋葉原3号館\n東京都千代田区外神田1-15-9 GiGO秋葉原3号館 7F\n※詳細はGiGOコラボカフェ公式サイトをご確認ください。\nhttps://tempo.gendagigo.jp/",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-c58c254d1315d3dc-rule-1",
+              "kind": "参加",
+              "title": "联动菜单与特典",
+              "text_zh": "联动菜单含饮品与食物菜单、甜点菜单、芭菲菜单，各菜单点单特典均为原创杯垫（全10种）；正文未公布菜单价格。",
+              "evidence_ja": "■コラボメニュー\n▲ドリンク＆フードメニュー\n▲ドリンク＆フードメニューご注文特典：オリジナルコースター（全10種）\n▲デザートメニュー\n▲デザートメニューご注文特典：オリジナルコースター（全10種）\n▲パフェメニュー\n▲パフェメニューご注文特典：オリジナルコースター（全10種）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            },
+            {
+              "id": "auto-c58c254d1315d3dc-rule-2",
+              "kind": "参加",
+              "title": "联动商品与价格",
+              "text_zh": "交易徽章（全10种）各660日元含税、交易亚克力立牌（全10种）各1,100日元含税、透明文件夹（全2种）各550日元含税、亚克力钥匙扣（全10种）各880日元含税、贴纸套装1,320日元含税、马克杯2,200日元含税。",
+              "evidence_ja": "■コラボグッズ\n▲トレーディング缶バッジ（全10種）\n価格：各660円（税込）\n▲トレーディングアクリルスタンド（全10種）\n価格：各1,100円（税込）\n▲クリアファイル（全2種）\n価格：各550円（税込）\n▲アクリルキーホルダー（全10種）\n価格：各880円（税込）\n▲ステッカーセット\n価格：1,320円（税込）\n▲マグカップ\n価格：2,200円（税込）",
+              "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-17"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布预约或入场方式，详情请查GiGO联动咖啡官网；不能据此认定无需预约。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-17T14:23:00.000Z",
+          "updated_at": "2026-12-17T14:23:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "hasunosora"
+          ],
+          "venues": [
+            {
+              "id": "auto-c58c254d1315d3dc-venue-01a82089ee",
+              "city": "东京",
+              "name": "GiGOコラボカフェ秋葉原3号館",
+              "address": null,
+              "start_date": "2027-01-16",
+              "end_date": "2027-02-15",
+              "rounds": [
+                {
+                  "id": "auto-c58c254d1315d3dc-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+                  "note": "正文未公布预约或入场方式，详情请查GiGO联动咖啡官网；不能据此认定无需预约。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-c58c254d1315d3dc-source",
+              "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-17T14:23:00.000Z"
             }
           ]
         }
@@ -24539,15 +24837,15 @@
       {
         "id": "ticket-ave-mujica-4th-anima-incorrupta",
         "slug": "ticket-ave-mujica-4th-anima-incorrupta",
-        "title": "Ave Mujica 4th Single",
+        "title": "Ave Mujica 4th Single「Vertigo」",
         "franchise_ids": [
           "bang-dream",
           "ave-mujica"
         ],
         "release_on": null,
-        "summary": "Ave Mujica第4张单曲初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
+        "summary": "Ave Mujica第4张单曲「Vertigo」初回生产份附Anima Incorrupta现场抽选申请券；发行日、具体版号及商品价格尚未在本页公布。",
         "status": "published",
-        "updated_at": "2026-11-13T21:52:15.188Z",
+        "updated_at": "2026-12-17T14:34:56.000Z",
         "editions": [
           {
             "id": "enclosed-ticket",
@@ -24589,7 +24887,7 @@
           {
             "label": "官方Live页面 · 附券商品与场次已复核",
             "url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-            "checked_on": "2026-11-13"
+            "checked_on": "2026-12-17"
           }
         ]
       },
@@ -25034,56 +25332,313 @@
     ],
     "announcements": [
       {
-        "id": "a447a8a4834657f3f4b80c1c",
-        "source_id": "gakuen-idolmaster-portal",
-        "source_url": "https://idolmaster-official.jp/news/01_20322",
-        "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
-        "first_seen_at": "2026-12-17T13:32:00.000Z",
-        "last_seen_at": "2026-12-17T13:32:00.000Z",
-        "changed_at": "2026-12-17T13:32:00.000Z",
-        "content_hash": "0232ddece9d00d03fc803a7f0763bea10982cc17375a5a6363d8ba9ec3106e4d",
-        "related_event_ids": [],
-        "images": [
-          {
-            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/r8MmCsj5laB10WhdmxB8sqAwkA8IhGBq.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/zWu2wshcTiK5aTCzJ2rYMYdWh7UoCwST.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/ek61JLrzo96SCX9gdzQqwF9us6Ca3bKq.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          },
-          {
-            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/EfHUQQPOmawPnfsvPnAJaQt8oIqgQOjB.jpeg",
-            "alt": "",
-            "kind": "merchandise"
-          }
+        "id": "08c563097ce88b6f96cd6289",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
+        "title": "【牛久】ラブライブ！スーパースター!! × 南部珈琲 コラボ商品「鬼塚冬毬ハッピーバースデーケーキセット」発売のお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "362fdf2009c7adf70fc12fe877a51a0b2b548643067289bc727640add72805fb",
+        "related_event_ids": [
+          "auto-08c563097ce88b6f"
         ],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "ready",
+          "title_zh": "【牛久】Love Live! Superstar!!×南部珈琲 鬼冢冬毬生日蛋糕套餐",
+          "summary_zh": "茨城县牛久市南部珈琲为纪念鬼冢冬毬生日（12月28日），自2026年12月26日起销售「鬼塚冬毬ハッピーバースデーケーキセット」。销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店（茨城县牛久市牛久町280 エスカード牛久2F），套餐1,650日元含税，含蛋糕、饮品与原创杯垫；杯垫数量限定，送完即止。",
+          "source_hash": "68d7ec4fa7a1c0fda9ecbc3928493d7439fa893a14f0d82efebc028e5a6942d2",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "销售期间与店铺",
+              "text_zh": "销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店，地址茨城县牛久市牛久町280 エスカード牛久2F。",
+              "evidence_ja": "■販売期間\n2026年12月26日(土)～2027年1月11日(月・祝)\n■販売店舗\n南部珈琲 エスカード牛久店\n茨城県牛久市牛久町280 エスカード牛久 2F"
+            },
+            {
+              "title": "套餐内容与价格",
+              "text_zh": "鬼冢冬毬生日蛋糕套餐1,650日元含税，含蛋糕、饮品与原创杯垫；原创杯垫数量限定，送完即止。详情请查南部珈琲官网。",
+              "evidence_ja": "■商品内容\n鬼塚冬毬ハッピーバースデーケーキセット\n価格：1,650円（税込）\n内容：ケーキ、ドリンク、オリジナルコースター\n※オリジナルコースターは数量限定となります。なくなり次第終了となります。\n※詳細は南部珈琲公式サイトをご確認ください。\nhttps://www.nanbucoffee.com/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "40c6ddaa6abc1a643eb34d87",
+        "source_id": "aqours-official",
+        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6900",
+        "title": "浦の星女学院キッチンカーより新メニューのお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "e56f4e62902e443696d4b4317d9f44530ba27458f23d84d8274276e49dd3c783",
+        "related_event_ids": [],
+        "images": [],
         "image_readings": [],
         "activity": {
           "kind": "offline",
           "state": "needs_review",
-          "title_zh": "学园偶像大师 Gearbeat Concerto 快闪店（日本・上海）",
-          "summary_zh": "蒸汽朋克主题新周边「Gearbeat Concerto」发售，日本与中国同时举办快闪店。日本会场「学园偶像大师」快闪店2026 ～Gearbeat Concerto～于2026年12月24日至2027年1月11日在偶像大师官方商店各店铺（315!!!SHOP除外）举办，正文未列各店铺城市。上海会场2026年12月24日至2027年1月3日在上海・新世界城4F（上海市黄浦区南京西路2-68号）。入场方式正文未公布；日本各店铺地点未确认，保留待核。",
-          "source_hash": "8b47e750b6897242519dabd48137f4cfd069da93e891636294fbed0ca79a12dc",
+          "title_zh": "浦之星女学院餐车冬季新菜单",
+          "summary_zh": "位于沼津的浦之星女学院餐车自12月13日起销售冬季新菜单，包括圣诞限定与冬季菜单两类：松浦果南生日饮品（草莓酸奶牛奶，12月13日至12月28日）、圣诞限定热巧克力（12月13日至12月25日）、樱内梨子生日饮品（草莓柠檬苏打，1月10日至1月25日）、黑泽黛雅生日饮品（苹果综合莓果茶，12月27日至1月12日）、热柠檬水（12月13日至2月下旬）、热巧克力牛奶（12月26日至2月下旬）。正文未写年份、价格、营业时间与具体地点，营业信息请查餐车官方X（@UranohoshiKC）；按餐车维护偏好不额外追查地点与参加安排。",
+          "source_hash": "8ca298f89e7839a0239095fd179e9f28bd636d23fed4c533b0834aa13cab0f28",
           "model": "source-reviewed",
-          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；餐车线下销售活动，中文标题、摘要与各菜单销售期均与正文一致；未推断年份、价格、营业时间或具体地点，uncertain=true、venues=[]、预约方式保留尚未公布，符合餐车条目处理偏好；企划分类正确，证据为正文连续原句。",
           "rules": [
             {
-              "title": "日本会场",
-              "text_zh": "2026年12月24日至2027年1月11日，偶像大师官方商店各店铺（315!!!SHOP除外）；各店铺城市正文未列。",
-              "evidence_ja": "ポップアップストア日本会場開催概要\nポップアップストア名\n「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～\n実施期間\n2026年12月24日(木)～2027年1月11日(月・祝)\n日本会場開催場所\nアイドルマスター オフィシャルショップ 各店舗 (315!!!SHOPを除く)"
+              "title": "圣诞限定菜单",
+              "text_zh": "松浦果南生日饮品（草莓酸奶牛奶）销售期12月13日至12月28日；圣诞限定饮品（热巧克力）销售期12月13日至12月25日。正文未写年份与价格。",
+              "evidence_ja": "【クリスマス期間限定メニュー】\n〇松浦果南バースデードリンク（ストロベリーヨーグルトミルク）\n販売期間：12月13日(土)～12月28日(日)\n〇クリスマス限定ドリンク（ホットチョコレート）\n販売期間：12月13日(土)～12月25日(木)"
             },
             {
-              "title": "上海会场",
-              "text_zh": "2026年12月24日至2027年1月3日，上海・新世界城4F，地址上海市黄浦区南京西路2-68号。",
-              "evidence_ja": "ポップアップストア上海会場開催概要\n開催期間\n2026年12月24日(木)～2027年1月3日(日)\n上海会場開催場所\n上海・新世界城4F（住所：上海市黄浦区南京西路2-68号）"
+              "title": "冬季菜单",
+              "text_zh": "樱内梨子生日饮品（草莓柠檬苏打）1月10日至1月25日；黑泽黛雅生日饮品（苹果综合莓果茶）12月27日至1月12日；冬季热饮热柠檬水12月13日至2月下旬；热巧克力牛奶12月26日至2月下旬。正文未写年份与价格。",
+              "evidence_ja": "【冬メニュー】\n〇桜内梨子バースデードリンク（ストロベリーレモンソーダ）\n販売期間：1月10日(土)～1月25日(日)\n〇黒澤ダイヤバースデードリンク（アップル＆ミックスベリーティー）\n販売期間：12月27日(土)～1月12日(月)\n〇冬のホットドリンク（ホットレモネード）\n販売期間：12月13日(土)～2月下旬\n〇冬のホットドリンク（ホットチョコレートミルク）\n販売期間：12月26日(金)～2月下旬"
+            },
+            {
+              "title": "营业信息未公布",
+              "text_zh": "营业时间与地点等信息正文请查浦之星女学院餐车官方X（@UranohoshiKC），正文未公布具体地点与参加安排。",
+              "evidence_ja": "※営業時間や場所などの情報については、浦の星女学院キッチンカー公式Xアカウント（@UranohoshiKC）をご確認ください。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "4371aac534567e8936121e18",
+        "source_id": "muse-official",
+        "source_url": "https://www.lovelive-anime.jp/otonokizaka/detail.php?p=01_6916",
+        "title": "「虹ヶ咲学園キッチンカー」より新メニューのお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "6a13654bf3027b1483ac295b6058eb6999fcc00acbd6c046e3e4962c98c3437c",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "虹咲学园餐车冬季新菜单",
+          "summary_zh": "虹咲学园餐车自12月19日起销售冬季新菜单，包括圣诞限定与冬季菜单两类：近江彼方生日饮品（蓝色树莓苏打，12月19日至12月28日）、圣诞限定热巧克力（12月19日至12月25日）、上原步梦生日饮品（桃子牛奶，2月21日至3月8日）、艾玛·维尔德生日饮品（蜜瓜苏打，1月31日至2月15日）、米娅·泰勒生日饮品（草莓苏打，11月29日至12月14日）、热柠檬水（12月19日至2月下旬）、热巧克力牛奶（12月26日至2月下旬）。正文未写年份、价格、营业时间与地点，营业信息请查餐车官方X（@NijigasakiKC）；按餐车维护偏好不额外追查地点与参加安排。",
+          "source_hash": "fae75d7a13ca04e075a64cf4b0727383d01c49a8f46968aa89ee3bf4a57ddf0c",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；餐车线下销售活动，中文标题、摘要与各菜单销售期均与正文一致；未推断年份、价格、营业时间、地点或城市，uncertain=true、venues=[]、预约方式保留尚未公布，符合餐车条目处理偏好；企划分类正确，证据为正文连续原句。",
+          "rules": [
+            {
+              "title": "圣诞限定菜单",
+              "text_zh": "近江彼方生日饮品（蓝色树莓苏打）销售期12月19日至12月28日；圣诞限定饮品（热巧克力）销售期12月19日至12月25日。正文未写年份与价格。",
+              "evidence_ja": "【クリスマス期間限定メニュー】\n〇近江彼方バースデードリンク（ブルーラズベリーソーダ）\n販売期間：12月19日(土)～12月28日(日)\n〇クリスマス限定ドリンク（ホットチョコレート）\n販売期間：12月19日(土)～12月25日(木)"
+            },
+            {
+              "title": "冬季菜单",
+              "text_zh": "上原步梦生日饮品（桃子牛奶）2月21日至3月8日；艾玛·维尔德生日饮品（蜜瓜苏打）1月31日至2月15日；米娅·泰勒生日饮品（草莓苏打）11月29日至12月14日；热柠檬水12月19日至2月下旬；热巧克力牛奶12月26日至2月下旬。正文未写年份与价格。",
+              "evidence_ja": "【冬メニュー】\n〇上原歩夢バースデードリンク（ピーチミルク）\n販売期間：2月21日(土)～3月8日(日)\n〇エマ・ヴェルデバースデードリンク（メロンソーダ）\n販売期間：1月31日(土)～2月15日(日)\n〇ミア・テイラーバースデードリンク（ストロベリーソーダ）\n販売期間：11月29日(土)～12月14日(日)\n〇冬のホットドリンク（ホットレモネード）\n販売期間：12月19日(土)～2月下旬\n〇冬のホットドリンク（ホットチョコレートミルク）\n販売期間：12月26日(金)～2月下旬"
+            },
+            {
+              "title": "营业信息未公布",
+              "text_zh": "营业时间与地点等信息正文请查虹咲学园餐车官方X（@NijigasakiKC），正文未公布具体地点与参加安排。",
+              "evidence_ja": "※営業時間や場所などの情報については、虹ヶ咲学園キッチンカー公式Xアカウント（@NijigasakiKC）をご確認ください。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "96600561b2475fe46ffe0bb1",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6881",
+        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニューのお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "48a60aead7be047c755d9b0d07a5cbedbd749228db4f92dffe1056963390d82e",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "结丘女子高等学校餐车冬季新菜单",
+          "summary_zh": "结丘女子高等学校餐车自12月6日起销售冬季新菜单，包括圣诞限定与冬季菜单两类：米女芽衣与若菜四季生日饮品（综合莓果苏打，12月6日至12月21日）、圣诞限定热巧克力（12月6日至12月25日）、岚千砂都生日饮品（草莓牛奶，1月31日至2月15日）、鬼冢冬毬生日饮品（蓝夏威夷苏打，12月20日至1月4日）、热柠檬水（12月6日至2月下旬）、热巧克力牛奶（12月26日至2月下旬）。正文未写年份、价格、营业时间与地点，营业信息请查餐车官方X（@YuigaokaKC）；按餐车维护偏好不额外追查地点与参加安排。",
+          "source_hash": "21633effc71093bb85ab1ad3fd4c89d4991f8c9a0d0fe0d46ba94023baa3123e",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；餐车现场销售条目，标题、摘要、菜单及各销售期间准确；正文未写年份、价格、营业时间与地点，候选已设为不确定、venues为空且未推断年份或城市，符合餐车不追查地点与参加安排的偏好，预约方式未公布已如实保留。",
+          "rules": [
+            {
+              "title": "圣诞限定菜单",
+              "text_zh": "米女芽衣与若菜四季生日饮品（综合莓果苏打）销售期12月6日至12月21日；圣诞限定饮品（热巧克力）销售期12月6日至12月25日。正文未写年份与价格。",
+              "evidence_ja": "【クリスマス期間限定メニュー】\n〇米女メイ＆若菜四季バースデードリンク（ミックスベリーソーダ）\n販売期間：12月6日(土)～12月21日(日)\n〇クリスマス限定ドリンク（ホットチョコレート）\n販売期間：12月6日(土)～12月25日(木)"
+            },
+            {
+              "title": "冬季菜单",
+              "text_zh": "岚千砂都生日饮品（草莓牛奶）1月31日至2月15日；鬼冢冬毬生日饮品（蓝夏威夷苏打）12月20日至1月4日；热柠檬水12月6日至2月下旬；热巧克力牛奶12月26日至2月下旬。正文未写年份与价格。",
+              "evidence_ja": "【冬メニュー】\n〇嵐 千砂都バースデードリンク（ストロベリーミルク）\n販売期間：1月31日(土)～2月15日(日)\n〇鬼塚冬毬バースデードリンク（ブルーハワイソーダ）\n販売期間：12月20日(土)～1月4日(日)\n〇冬のホットドリンク（ホットレモネード）\n販売期間：12月6日(土)～2月下旬\n〇冬のホットドリンク（ホットチョコレートミルク）\n販売期間：12月26日(金)～2月下旬"
+            },
+            {
+              "title": "营业信息未公布",
+              "text_zh": "营业时间与地点等信息正文请查结丘女子高等学校餐车官方X（@YuigaokaKC），正文未公布具体地点与参加安排。",
+              "evidence_ja": "※営業時間や場所などの情報については、結ヶ丘女子高等学校キッチンカー公式Xアカウント（@YuigaokaKC）をご確認ください。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "a5e9defd7d5ca1aabf57b719",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6913",
+        "title": "【2027年4月4日】ツエーゲン金沢×ラブライブ！蓮ノ空女学院スクールアイドルクラブ　コラボマッチ開催のお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "018c45171a770eaa996bcbbb050c104ea80a3433c25346af6140b4810d824bf6",
+        "related_event_ids": [
+          "auto-a5e9defd7d5ca1aa"
+        ],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "ready",
+          "title_zh": "ツエーゲン金沢×莲之空联动比赛（2027年4月4日）",
+          "summary_zh": "2027年4月4日在石川县金泽市金沢ゴーゴーカレースタジアム举行的ツエーゲン金沢主场赛事，将举办与莲之空女学院学园偶像俱乐部的联动比赛。赛事为明治安田J2·J3百年构想联赛WEST-B组第9轮，ツエーゲン金沢对阵レイラック滋賀。详情日后在ツエーゲン金沢官网公布，正文未公布票务与联动内容细则。",
+          "source_hash": "a50eebbac16129248debf33ca681ae309bb0c60faaf099cea165792189441fe8",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "比赛概要",
+              "text_zh": "明治安田J2·J3百年构想联赛WEST-B组第9轮，ツエーゲン金沢对阵レイラック滋賀；2027年4月4日举行，会场为金沢ゴーゴーカレースタジアム。",
+              "evidence_ja": "■試合概要\n明治安田Ｊ２・Ｊ３百年構想リーグ WEST-Bグループ 第9節\nツエーゲン金沢 vs レイラック滋賀\n開催日：2027年4月4日(日)\n会場：金沢ゴーゴーカレースタジアム"
+            },
+            {
+              "title": "详情后续公布",
+              "text_zh": "详情日后在ツエーゲン金沢官网公布；正文未公布票务方式、价格与联动内容。",
+              "evidence_ja": "詳細は後日ツエーゲン金沢公式サイトにて発表いたします。\nhttps://www.zweigen-kanazawa.jp/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "c58c254d1315d3dcd650bbb5",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
+        "title": "ラブライブ！シリーズ×GiGOコラボカフェ秋葉原3号館10周年第2弾の蓮ノ空開催のお知らせ",
+        "first_seen_at": "2026-12-17T14:23:00.000Z",
+        "last_seen_at": "2026-12-17T14:23:00.000Z",
+        "changed_at": "2026-12-17T14:23:00.000Z",
+        "content_hash": "5b4f0c2efea2610c7aa16308a61943c913a3b7a623afb6ed492d4c2d0ae09881",
+        "related_event_ids": [
+          "auto-c58c254d1315d3dc"
+        ],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "ready",
+          "title_zh": "Love Live! Series×GiGO联动咖啡秋叶原3号馆10周年 第2弹莲之空",
+          "summary_zh": "GiGO联动咖啡秋叶原3号馆10周年Love Live! Series联动咖啡第2弹为莲之空女学院学园偶像俱乐部，2027年1月16日至2月15日在GiGOコラボカフェ秋葉原3号館（东京都千代田区外神田1-15-9 GiGO秋叶原3号馆7F）举办。联动菜单含饮品与食物、甜点、芭菲，点单特典为原创杯垫（全10种）；联动商品含徽章、立牌、文件夹、钥匙扣、贴纸套装与马克杯。正文未公布菜单价格与预约方式，详情请查GiGO联动咖啡官网。",
+          "source_hash": "6ed88b58a6d31bb533572789d8f92a32790650726cced4c056aec8d29fe79f74",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "举办期间与店铺",
+              "text_zh": "2027年1月16日至2月15日在GiGOコラボカフェ秋葉原3号館举办，地址为东京都千代田区外神田1-15-9 GiGO秋叶原3号馆7F；详情请查GiGO联动咖啡官网。",
+              "evidence_ja": "【開催期間】\n2027年1月16日(土)～2027年2月15日(月)\n【開催店舗】\nGiGOコラボカフェ秋葉原3号館\n東京都千代田区外神田1-15-9 GiGO秋葉原3号館 7F\n※詳細はGiGOコラボカフェ公式サイトをご確認ください。\nhttps://tempo.gendagigo.jp/"
+            },
+            {
+              "title": "联动菜单与特典",
+              "text_zh": "联动菜单含饮品与食物菜单、甜点菜单、芭菲菜单，各菜单点单特典均为原创杯垫（全10种）；正文未公布菜单价格。",
+              "evidence_ja": "■コラボメニュー\n▲ドリンク＆フードメニュー\n▲ドリンク＆フードメニューご注文特典：オリジナルコースター（全10種）\n▲デザートメニュー\n▲デザートメニューご注文特典：オリジナルコースター（全10種）\n▲パフェメニュー\n▲パフェメニューご注文特典：オリジナルコースター（全10種）"
+            },
+            {
+              "title": "联动商品与价格",
+              "text_zh": "交易徽章（全10种）各660日元含税、交易亚克力立牌（全10种）各1,100日元含税、透明文件夹（全2种）各550日元含税、亚克力钥匙扣（全10种）各880日元含税、贴纸套装1,320日元含税、马克杯2,200日元含税。",
+              "evidence_ja": "■コラボグッズ\n▲トレーディング缶バッジ（全10種）\n価格：各660円（税込）\n▲トレーディングアクリルスタンド（全10種）\n価格：各1,100円（税込）\n▲クリアファイル（全2種）\n価格：各550円（税込）\n▲アクリルキーホルダー（全10種）\n価格：各880円（税込）\n▲ステッカーセット\n価格：1,320円（税込）\n▲マグカップ\n価格：2,200円（税込）"
+            }
+          ]
+        }
+      },
+      {
+        "id": "81848aee066a35252bcb295f",
+        "source_id": "bang-dream-live",
+        "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
+        "title": "Ave Mujica「Vertigo」リリース記念ライブ「Anima Incorrupta」",
+        "first_seen_at": "2026-11-13T21:41:29.816Z",
+        "last_seen_at": "2026-12-17T13:57:35.800Z",
+        "changed_at": "2026-12-17T13:57:35.800Z",
+        "content_hash": "def75154acacd9f1d93ae16a6281249ac2060349787857d4914918cffe8dea0c",
+        "related_event_ids": [
+          "auto-81848aee066a3525"
+        ],
+        "images": [
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/14144350/3f7f8847-014eb967-87323205-00709009.png",
+            "alt": "Ave Mujica「Vertigo」リリース記念ライブ「Anima Incorrupta」",
+            "kind": "unknown"
+          }
+        ],
+        "image_readings": [],
+        "activity": {
+          "kind": "live",
+          "state": "ready",
+          "title_zh": "Ave Mujica「Vertigo」发售纪念Live「Anima Incorrupta」",
+          "summary_zh": "Ave Mujica第4张单曲「Vertigo」发售纪念Live「Anima Incorrupta」将于2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00左右结束。全场站席，一般区域票价11,000日元含税，入场另收饮料费。抽选受理期为2027年1月27日12:00至2月8日23:59（日本时间），须使用单曲初回生产分内附申请券，每张序列号限申请1张。另计划在YouTube与bilibili免费实时配信。",
+          "source_hash": "a046995ba398c9fe32e2437c6f78222e1a9cdd969cbcd46d32577c9707735d0a",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "演出日程、会场与票价",
+              "text_zh": "2027年2月27日（周六）在duo MUSIC EXCHANGE举行，17:00开场、18:00开演（预计），预计19:00左右结束，出演为Ave Mujica。一般区域（站席）11,000日元含税，入场时另需饮料费；本公演以站席形式举办。每张序列号限申请1张。",
+              "evidence_ja": "公演名\nAve Mujica 「Vertigo」リリース記念ライブ「Anima Incorrupta」\n日程\n2027年2月27日(土) 開場17:00／開演18:00（予定）\n※終演予定時刻は19:00頃を予定しております。\n会場\nduo MUSIC EXCHANGE\n出演\nAve Mujica\nチケット\n料金\n一般エリア（スタンディング） ：11,000円(税込)\n※入場時に別途ドリンク代が必要となります。\n※スタンディングでの開催を予定しております。\n※シリアルコード1枚につき1枚までお申し込みいただけます。"
+            },
+            {
+              "title": "商品附券抽选",
+              "text_zh": "抽选受理期为2027年1月27日12:00至2月8日23:59（日本时间），须使用Ave Mujica第4张单曲「Vertigo」初回生产分内附的申请券报名；每张序列号限申请1张。正文未公布单曲发售日与价格，不据抽选开始日推断。",
+              "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single「Vertigo」 初回生産分に封入の申込券でご応募いただけます。"
+            },
+            {
+              "title": "站席与入场顺序",
+              "text_zh": "本公演为全站席。脚边放行李有跌倒危险，请尽量预先寄存于投币储物柜等处；会场内无投币储物柜，请使用寄存处或周边储物柜，行李箱及大型行李禁止带入。禁止以随身物品占位或坐地；整理编号不对应指定观看位置，可在区域内自由选择位置。开场时按电子票整理编号顺序叫号入场，错过叫号者按到场顺序入场。",
+              "evidence_ja": "スタンディングに関する注意事項\n本公演は、オールスタンディングでの開催となります。\nあらかじめ下記の注意事項をご確認の上、ご参加いただけますようお願い申し上げます。\n周囲の方にご配慮の上、安心・安全な公演の実施にご協力をお願いいたします。\n・足元に荷物を置くと転倒事故などに繋がり大変危険です。お荷物は可能な限り、あらかじめコインロッカー等にお預けいただくようお願いいたします。なお、会場にコインロッカーはございませんので、クロークもしくは近隣のコインロッカー等をご利用ください。また、キャリーバックや大きなお荷物の持ち込みは禁止とさせていただきます。\n・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・整理番号ごとにご観覧位置の指定はございません。エリア内の自由な位置でご観覧ください。\n・ご入場にあたっては、開場時間になりましたら電子チケットに記載の整理番号順にお呼び出しをさせていただきます。お呼び出し以降にお越しの場合は、会場にお越しいただいた順でのご入場となりますので、あらかじめご了承ください。"
+            },
+            {
+              "title": "应援灯限制",
+              "text_zh": "本公演仅可使用公告列出的3款Ave Mujica官方手环灯，以及Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演售卖的手环灯；其他荧光棒、应援灯类禁止带入和使用。",
+              "evidence_ja": "公演演出について\nサイリウム・ペンライト類に関して、本公演では演出の都合上、オフィシャルグッズ【BanG Dream! Ave Mujica リストバンドライト】【BanG Dream! リストバンドライト Ave Mujica vol.2】【BanG Dream! リストバンドライト Ave Mujica vol.3】のみ使用いただけます。\n※Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演で販売のリストバンドライトも使用いただけます。\nそれ以外のサイリウム・ペンライト類の持ち込み・使用は禁止 とさせていただきます。\n皆様のご理解・ご協力の程、何卒よろしくお願いいたします。"
+            },
+            {
+              "title": "无线控制手环灯",
+              "text_zh": "会场将售卖支持无线控制的官方手环灯，计划以无线操作与舞台照明联动演出；非无线控制时可从全12色中自选颜色。开演前会场附近测试控制时，手环灯颜色可能自动变化或熄灭。不使用时请保持绝缘状态，或在公演前换新电池以防耗电。",
+              "evidence_ja": "リストバンドライトについて\n本公演では、オフィシャルグッズとして販売の無線制御に対応したリストバンドライトを販売いたします。\n無線操作により、ステージ照明と連動する演出を予定しており、より一体感のある体験・素敵な景色をお届けします。\n※無線制御時以外は、全12色の中からお好きな色を選択可能です。\n・公演開始前の会場付近では、会場内にて一時的にリストバンドライトの制御に関するテストを行う際に、お客様のリストバンドライトカラーが自動で変更される、または消灯される場合がございますので、予めご了承ください。\n・電池の消耗を防ぐため、使用されない時は絶縁状態にしておく、もしくは公演前に新品の電池に変えることをおすすめします。"
+            },
+            {
+              "title": "免费配信",
+              "text_zh": "计划在YouTube「バンドリちゃんねる☆」与bilibili「MyGO_Ave Mujica」频道免费实时配信；配信不提供现场入场资格。",
+              "evidence_ja": "無料配信\nYouTube「バンドリちゃんねる☆」および、bilibili「MyGO_Ave Mujica」チャンネルでの無料リアルタイム配信を予定しております。"
+            },
+            {
+              "title": "转卖禁止与本人确认",
+              "text_zh": "门票转卖、转让一律禁止。为防转卖，入场前可能对所有观众实施本人确认，请务必准备1件带照片的官方身份证件或带照片学生证；无照片学生证者须另加本人名义保险证或其复印件共2件。无法出示身份证件时可能被拒绝入场。使用eplus电子票分配功能分给同行者没有问题。",
+              "evidence_ja": "2. チケットの転売・譲渡について\nチケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。\n顔写真付でない学生証（生徒手帳・学生手帳）をお持ちの方は、顔写真付でない学生証（生徒手帳・学生手帳）1点に加え、ご本人名義の保険証または保険証の写し1点の合計2点をご用意の上、ご来場ください。\n身分証をご提示いただけない場合、入場をお断りする場合がございます。\n※イープラス「スマチケ」など、電子チケットの分配機能を用いた同行者への分配は問題ございません。"
+            },
+            {
+              "title": "年龄、退款与拍摄",
+              "text_zh": "学龄前儿童不得入场。门票仅在票面所载公演日与会场有效，1张票限1人入场。除公演中止、延期外，任何理由均不退票。会场内原则上禁止摄影，仅终演后可在不打扰他人的范围内拍摄；含他人面孔的照片发布到SNS等网络时可能侵犯肖像权。当日可能因收录在会场内设置摄像机，观众可能出现在日后公开的影像与照片中。",
+              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。\n・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。その他入場時等の配布物につきましても同様とさせていただきます。\n・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。なお、他のお客様の顔が写っている画像をSNSなどインターネットに掲載された場合は肖像権の侵害となる恐れがありますので、十分にご注意ください。\n・当日は収録等のため、会場内にカメラを設置する場合がございます。後日公開の映像・写真にお客様が映り込むことがございますので、予めご了承ください。"
+            },
+            {
+              "title": "祝花不受理",
+              "text_zh": "因空间关系，本公演不受理立式花篮与后台花；仅可能受理相关企业及相关人士的祝花。",
+              "evidence_ja": "お祝い花について\nスペースの関係上、本公演でのスタンド花・楽屋花の受付は実施いたしません。\nご容赦の程、宜しくお願いいたします。\n※関係企業および関係者様からのお祝い花のみ受け付ける場合がございます。"
+            },
+            {
+              "title": "轮椅区域与咨询",
+              "text_zh": "希望使用轮椅区域者，请在购票后提前联系公演咨询窗口（㈱ライブエグザム）；票务问题联系eplus客服。观看位置不可指定，场地空间有限可能额满停止受理，部分舞台与演出可能难以看清。",
+              "evidence_ja": "お問合せ先\n【公演に関するお問い合わせ】\n㈱ライブエグザム\nhttps://www.liveexsam.co.jp/contact_common/\n【チケットに関するお問い合わせ】\nイープラスお客様サポート\nhttps://support-qa.eplus.jp/\n車椅子エリアについて\n車椅子のご利用を希望される方は、当日のご案内をスムーズに行えますよう、恐れ入りますがチケット購入後、上記【公演に関するお問い合わせ】に記載の連絡先まで事前のご連絡をお願いいたします。\n※ご観覧位置のご指定は出来かねます。また、会場スペースの都合上、定員に達し次第受付を終了させていただく場合がございますので、あらかじめご容赦いただけますと幸いです。\n※一部ステージ・演出が見えにくい場合がございます。"
             }
           ]
         }
@@ -28126,68 +28681,6 @@
               "title": "实名入场与一般注意",
               "text_zh": "3岁以上收费，申请需免费eplus会员。使用人脸识别入场，申请人及同行者须登记脸部照片；无法判定时需出示带照片公身份证件。抽选不按先后顺序，申请仅可在受理期内变更或取消，中选后不可取消。",
               "evidence_ja": "注意事項\n※3歳以上有料\n※お申込み時にイープラスの会員登録（無料）が必要です。\n※必ず受付画面にて、注意事項をご確認の上、お申込みください。\n※抽選販売分は先着順での受付ではございませんので、受付期間内にお申込みください。当落および座席などは、先着順ではなく、期間内にお申込みいただいた中から抽選で決定いたします。\n※お席に関してのお問合せには、お答えできません。\n※お申込み内容の変更・取消しは受付期間中のみおこなえます。当選後の変更・取消し(購入辞退)は一切お受けできませんのでご注意ください。\n※チケット代金の他に各種手数料が必要となります。\n※アルコール類の持込、及び飲酒してのご入場は固くお断りいたします。\n※開場・開演時間、出演者は諸事情により変更になる場合がございます。それに伴うチケット代・交通費等の払い戻しはいたしません。あらかじめご了承ください。\n※ご来場のお客様におかれましては、公演における注意事項を必ずお読みいただき、遵守くださいますようお願いいたします。ご協力いただけない場合、ご入場いただけない可能性もございますので、あらかじめご了承ください。\n※顔認証入場システムを利用したチケット販売のため、顔写真登録が必要となります。必ず来場者ご本人様がお申込みください。（チケットを複数枚購入される場合、同行者の顔写真登録も必要となります。）\n※顔認証入場システムでご本人と判断できない場合、顔写真付きの公的身分証でご本人確認をさせていただきますので、必ずご持参ください。\n▼顔認証入場システムのご利用について\nhttps://eplus.jp/faceticket_about/\n■同行者登録とは？\nhttps://eplus.jp/sf/guide/fellow-ep/\n■【同行者登録】手続きはこちら\nhttps://member.eplus.jp/update-dokosha\n※受付開始前からお手続きいただけます。"
-            }
-          ]
-        }
-      },
-      {
-        "id": "81848aee066a35252bcb295f",
-        "source_id": "bang-dream-live",
-        "source_url": "https://bang-dream.com/events/avemujica_anima-incorrupta/",
-        "title": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」",
-        "first_seen_at": "2026-11-13T21:41:29.816Z",
-        "last_seen_at": "2026-12-16T18:43:58.738Z",
-        "changed_at": "2026-11-13T21:41:29.816Z",
-        "content_hash": "50b1fae8b38fb0cb48e19b8d2b0631d5a9da294db7f6bc30e45717c28bcde660",
-        "related_event_ids": [
-          "auto-81848aee066a3525"
-        ],
-        "images": [
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/02/25205018/f1c5c17c-ca4777bb-2b1bd28c-b4dd00a0.png",
-            "alt": "Ave Mujica 4th single リリース記念ライブ「Anima Incorrupta」",
-            "kind": "unknown"
-          }
-        ],
-        "image_readings": [],
-        "activity": {
-          "kind": "live",
-          "state": "ready",
-          "title_zh": "Ave Mujica 第4张单曲发售纪念Live「Anima Incorrupta」",
-          "summary_zh": "2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00结束；站席11,000日元含税，另收饮料费。须第4张单曲初回生产份附券，每序列号限申请1张，抽选2027年1月27日12:00至2月8日23:59日本时间。",
-          "source_hash": "8bb29addf829a588e5b0d684556c4224151312f761b89fb9e1d9936ef3bb4da5",
-          "model": "source-reviewed",
-          "reason": "正文日期、地点及规则证据通过校验",
-          "rules": [
-            {
-              "title": "演出日程及票价",
-              "text_zh": "2027年2月27日在duo MUSIC EXCHANGE举行，17:00开场、18:00开演，预计19:00结束；站席11,000日元含税，另收饮料费。须第4张单曲初回生产份附券，每序列号限申请1张，抽选2027年1月27日12:00至2月8日23:59日本时间。",
-              "evidence_ja": "公演名\nAve Mujica 4th single リリース記念ライブ「Anima Incorrupta」\n日程\n2027年2月27日(土) 開場17:00／開演18:00（予定）\n※終演予定時刻は19:00頃を予定しております。\n会場\nduo MUSIC EXCHANGE\n出演\nAve Mujica\nチケット\n料金\n一般エリア（スタンディング） ：11,000円(税込)\n※入場時に別途ドリンク代が必要となります。\n※スタンディングでの開催を予定しております。\n※シリアルコード1枚につき1枚までお申し込みいただけます。"
-            },
-            {
-              "title": "商品附券抽选",
-              "text_zh": "使用Ave Mujica 4th Single初回生产份封入的申请券；每序列号最多申请1张。2027年1月27日12:00至2月8日23:59日本时间受理，属于抽选而非先着；正文未公布商品发行日、价格或具体版号，不按抽选开始日猜发行日。",
-              "evidence_ja": "抽選受付\n受付期間：2027年1月27日(水) 12:00～2月8日(月) 23:59まで\n※ Ave Mujica 4th Single 初回生産分に封入の申込券でご応募いただけます。"
-            },
-            {
-              "title": "灯具限制",
-              "text_zh": "仅可携带使用三款指定官方手环灯：BanG Dream! Ave Mujica リストバンドライト、BanG Dream! リストバンドライト Ave Mujica vol.2/vol.3；Exitus台北追加场出售的手环灯亦可。其他荧光棒、手灯禁止携带和使用。",
-              "evidence_ja": "公演演出について\nサイリウム・ペンライト類に関して、本公演では演出の都合上、オフィシャルグッズ【BanG Dream! Ave Mujica リストバンドライト】【BanG Dream! リストバンドライト Ave Mujica vol.2】【BanG Dream! リストバンドライト Ave Mujica vol.3】のみ使用いただけます。\n※Ave Mujica LIVE TOUR 2026「Exitus」台北追加公演で販売のリストバンドライトも使用いただけます。\nそれ以外のサイリウム・ペンライト類の持ち込み・使用は禁止 とさせていただきます。\n皆様のご理解・ご協力の程、何卒よろしくお願いいたします。"
-            },
-            {
-              "title": "手环灯控制",
-              "text_zh": "现场销售可无线控制的官方手环灯，预计与舞台灯光联动；非控制期间可从12色自选。开演前场内测试时，场馆附近手环灯可能自动变色或熄灭。不使用时隔绝电池接触，或演出前换新电池以防耗尽。",
-              "evidence_ja": "リストバンドライトについて\n本公演では、オフィシャルグッズとして販売の無線制御に対応したリストバンドライトを販売いたします。\n無線操作により、ステージ照明と連動する演出を予定しており、より一体感のある体験・素敵な景色をお届けします。\n※無線制御時以外は、全12色の中からお好きな色を選択可能です。\n・公演開始前の会場付近では、会場内にて一時的にリストバンドライトの制御に関するテストを行う際に、お客様のリストバンドライトカラーが自動で変更される、または消灯される場合がございますので、予めご了承ください。\n・電池の消耗を防ぐため、使用されない時は絶縁状態にしておく、もしくは公演前に新品の電池に変えることをおすすめします。"
-            },
-            {
-              "title": "直播及注意事项",
-              "text_zh": "计划通过YouTube「バンドリちゃんねる☆」及bilibili「MyGO_Ave Mujica」免费实时直播；须遵守官方链接中的主办方演出注意事项，其他细则将后续公布。直播不提供现场入场资格。",
-              "evidence_ja": "無料配信\nYouTube「バンドリちゃんねる☆」および、bilibili「MyGO_Ave Mujica」チャンネルでの無料リアルタイム配信を予定しております。\n公演に関する注意事項\nブシロードミュージック主催ライブイベントにおける注意事項につきましては、下記リンク先を必ずご一読の上、遵守いただけますようお願い申し上げます。\nhttps://bushiroad-music.com/news/321\n※その他の注意事項は後日公開いたします。"
-            },
-            {
-              "title": "轮椅区域",
-              "text_zh": "购票后须提前联系公演咨询窗口。不能指定观看位置，场地有限可能额满停止受理，部分舞台或演出可能看不清。票务问题联系eplus。",
-              "evidence_ja": "お問合せ先\n【公演に関するお問い合わせ】\n㈱ライブエグザム\nhttps://www.liveexsam.co.jp/contact_common/\n【チケットに関するお問い合わせ】\nイープラスお客様サポート\nhttps://support-qa.eplus.jp/\n車椅子エリアについて\n車椅子のご利用を希望される方は、当日のご案内をスムーズに行えますよう、恐れ入りますがチケット購入後、上記【公演に関するお問い合わせ】に記載の連絡先まで事前のご連絡をお願いいたします。\n※ご観覧位置のご指定は出来かねます。また、会場スペースの都合上、定員に達し次第受付を終了させていただく場合がございますので、あらかじめご容赦いただけますと幸いです。\n※一部ステージ・演出が見えにくい場合がございます。"
             }
           ]
         }
