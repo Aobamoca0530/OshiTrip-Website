@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
-  "revision": "3f60473a9d0b2adedff3113626b4125d800d7d25f374618a6e442d9d30416af9",
-  "publishedAt": "2026-12-16T19:15:42.823Z",
+  "revision": "3d326073851beb675440cfe9333b77b68953d381eab7cdff25fab739af839306",
+  "publishedAt": "2026-12-17T13:37:39.250Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -13412,8 +13412,20 @@
           "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
           "category": "音乐和声优活动",
           "summary": "2027年1月18日16:45至18:15（预定）在 Starlight 剧场（旧飞行船剧场）现场手售中等部单独演唱会「Reflection」门票，青木阳菜、深川瑠华将到场。仅限持有同日舞台3作品连映会门票者参加，售2月27日昼场与夜场的当日兑换券，每张12,000日元（含税）另加500日元出票手续费。入场 Rebellion 放映时每人发1张购票整理券，按号优先购买。",
-          "image": null,
-          "gallery": [],
+          "image": {
+            "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+            "alt": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
+            "source_url": "https://revuestarlight.com/news/11347/",
+            "checked_on": "2026-12-17"
+          },
+          "gallery": [
+            {
+              "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://revuestarlight.com/news/11347/",
+              "checked_on": "2026-12-17"
+            }
+          ],
           "benefits": [],
           "translated_rules": [
             {
@@ -13425,7 +13437,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-1",
@@ -13436,7 +13448,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-2",
@@ -13447,7 +13459,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-3",
@@ -13458,7 +13470,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-4",
@@ -13469,7 +13481,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-5",
@@ -13480,7 +13492,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-6",
@@ -13491,7 +13503,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             }
           ],
           "fees": null,
@@ -13500,8 +13512,8 @@
             "2027年1月18日16:45至18:15预定现场手售；仅限同日连映会持票者，入场 Rebellion 时每人发1张购票整理券并按号优先购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:41:04.775Z",
-          "updated_at": "2026-12-16T18:41:04.775Z",
+          "verified_at": "2026-12-17T13:32:00.000Z",
+          "updated_at": "2026-12-17T13:32:00.000Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13536,7 +13548,7 @@
               "id": "auto-c09a0d4615311cd5-source",
               "url": "https://revuestarlight.com/news/11347/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:41:04.775Z"
+              "checked_at": "2026-12-17T13:32:00.000Z"
             }
           ]
         },

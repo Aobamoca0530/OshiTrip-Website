@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T19:17:37.550Z",
+  "checked_at": "2026-12-17T13:37:27.839Z",
   "sources": [
     {
       "id": "bang-dream-live",
@@ -57,11 +57,11 @@
       "id": "starlight-news",
       "name": "少女歌剧新闻",
       "url": "https://revuestarlight.com/news/",
-      "state": "success",
-      "last_attempt_at": "2026-12-16T18:41:04.775Z",
+      "state": "partial",
+      "last_attempt_at": "2026-12-17T13:37:27.839Z",
       "last_success_at": "2026-12-16T18:41:04.775Z",
-      "pages": 15,
-      "discovered": 15,
+      "pages": 1,
+      "discovered": 1,
       "deferred": 0,
       "retained": 0,
       "issues": []
@@ -84,8 +84,8 @@
       "name": "SWEETS PARADISE",
       "url": "https://www.sweets-paradise.jp/collaboration/",
       "state": "success",
-      "last_attempt_at": "2026-12-16T19:17:37.550Z",
-      "last_success_at": "2026-12-16T19:17:37.550Z",
+      "last_attempt_at": "2026-12-17T13:37:27.839Z",
+      "last_success_at": "2026-12-17T13:37:27.839Z",
       "pages": 2,
       "discovered": 2,
       "deferred": 0,
@@ -218,10 +218,10 @@
       "name": "学园偶像大师 · 综合门户新闻",
       "url": "https://idolmaster-official.jp/news?page_index=1",
       "state": "partial",
-      "last_attempt_at": "2026-12-16T19:17:37.550Z",
+      "last_attempt_at": "2026-12-17T13:37:27.839Z",
       "last_success_at": "2026-11-16T16:07:56.885Z",
-      "pages": 3,
-      "discovered": 3,
+      "pages": 1,
+      "discovered": 1,
       "deferred": 0,
       "retained": 3,
       "issues": []

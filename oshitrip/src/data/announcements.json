@@ -1,5 +1,150 @@
 [
   {
+    "id": "a447a8a4834657f3f4b80c1c",
+    "source_id": "gakuen-idolmaster-portal",
+    "source_url": "https://idolmaster-official.jp/news/01_20322",
+    "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
+    "first_seen_at": "2026-12-17T13:32:00.000Z",
+    "last_seen_at": "2026-12-17T13:32:00.000Z",
+    "changed_at": "2026-12-17T13:32:00.000Z",
+    "content_hash": "0232ddece9d00d03fc803a7f0763bea10982cc17375a5a6363d8ba9ec3106e4d",
+    "related_event_ids": [],
+    "images": [
+      {
+        "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/r8MmCsj5laB10WhdmxB8sqAwkA8IhGBq.jpeg",
+        "alt": "",
+        "kind": "merchandise"
+      },
+      {
+        "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/zWu2wshcTiK5aTCzJ2rYMYdWh7UoCwST.jpeg",
+        "alt": "",
+        "kind": "merchandise"
+      },
+      {
+        "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/ek61JLrzo96SCX9gdzQqwF9us6Ca3bKq.jpeg",
+        "alt": "",
+        "kind": "merchandise"
+      },
+      {
+        "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/EfHUQQPOmawPnfsvPnAJaQt8oIqgQOjB.jpeg",
+        "alt": "",
+        "kind": "merchandise"
+      }
+    ],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "学园偶像大师 Gearbeat Concerto 快闪店（日本・上海）",
+      "summary_zh": "蒸汽朋克主题新周边「Gearbeat Concerto」发售，日本与中国同时举办快闪店。日本会场「学园偶像大师」快闪店2026 ～Gearbeat Concerto～于2026年12月24日至2027年1月11日在偶像大师官方商店各店铺（315!!!SHOP除外）举办，正文未列各店铺城市。上海会场2026年12月24日至2027年1月3日在上海・新世界城4F（上海市黄浦区南京西路2-68号）。入场方式正文未公布；日本各店铺地点未确认，保留待核。",
+      "rules": [
+        {
+          "title": "日本会场",
+          "text_zh": "2026年12月24日至2027年1月11日，偶像大师官方商店各店铺（315!!!SHOP除外）；各店铺城市正文未列。",
+          "evidence_ja": "ポップアップストア日本会場開催概要\nポップアップストア名\n「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～\n実施期間\n2026年12月24日(木)～2027年1月11日(月・祝)\n日本会場開催場所\nアイドルマスター オフィシャルショップ 各店舗 (315!!!SHOPを除く)"
+        },
+        {
+          "title": "上海会场",
+          "text_zh": "2026年12月24日至2027年1月3日，上海・新世界城4F，地址上海市黄浦区南京西路2-68号。",
+          "evidence_ja": "ポップアップストア上海会場開催概要\n開催期間\n2026年12月24日(木)～2027年1月3日(日)\n上海会場開催場所\n上海・新世界城4F（住所：上海市黄浦区南京西路2-68号）"
+        }
+      ],
+      "source_hash": "8b47e750b6897242519dabd48137f4cfd069da93e891636294fbed0ca79a12dc",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "c09a0d4615311cd599a17596",
+    "source_id": "starlight-news",
+    "source_url": "https://revuestarlight.com/news/11347/",
+    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
+    "first_seen_at": "2026-12-16T14:36:50.572Z",
+    "last_seen_at": "2026-12-17T13:32:00.000Z",
+    "changed_at": "2026-12-17T13:32:00.000Z",
+    "content_hash": "a6bf54f672cf6399e84226b79558b90cd082ac6a68883d647e55a888cd935c06",
+    "related_event_ids": [
+      "auto-c09a0d4615311cd5"
+    ],
+    "images": [
+      {
+        "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+        "alt": "",
+        "kind": "unknown"
+      }
+    ],
+    "event_identity": {
+      "id": "auto-c09a0d4615311cd5",
+      "slug": "official-c09a0d4615311cd5",
+      "venues": [
+        {
+          "id": "auto-c09a0d4615311cd5-venue-4502eed564",
+          "name": "スタァライト劇場（旧：飛行船シアター）",
+          "start_date": "2027-01-18"
+        }
+      ]
+    },
+    "activity": {
+      "kind": "live",
+      "state": "ready",
+      "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
+      "summary_zh": "2027年1月18日16:45至18:15（预定）在 Starlight 剧场（旧飞行船剧场）现场手售中等部单独演唱会「Reflection」门票，青木阳菜、深川瑠华将到场。仅限持有同日舞台3作品连映会门票者参加，售2月27日昼场与夜场的当日兑换券，每张12,000日元（含税）另加500日元出票手续费。入场 Rebellion 放映时每人发1张购票整理券，按号优先购买。",
+      "rules": [
+        {
+          "title": "参加资格",
+          "text_zh": "仅限持有同日在 Starlight 剧场举行的舞台3作品连映会门票者参加手售。",
+          "evidence_ja": "※手売り販売は当日開催されております「シークフェルト音楽学院中等部 舞台3作品一挙上映会」のチケットをお持ちのお客様のみご参加頂けます。"
+        },
+        {
+          "title": "售票对象与价格",
+          "text_zh": "售2027年2月27日昼场（15:00开演）与夜场（18:30开演）的当日兑换券，每张12,000日元（含税），另收500日元出票手续费；兑换券不能直接入场，演出当日须在接待处换整理番号券。",
+          "evidence_ja": "販売券種・価格\n当日引換券 12,000円(税込)\n※発券手数料として、チケット額面に加えて500円頂戴します。"
+        },
+        {
+          "title": "整理券",
+          "text_zh": "入场 Rebellion 放映时每人发1张手售购票整理券，放映后按整理番号排队优先购买；无整理券者在持有者之后。整理券每人限1张，禁止转让或持有多张。",
+          "evidence_ja": "「-The STAGE 中等部- Rebellion」のご入場時に一人1枚手売りチケット購入整理券をお配り致します。"
+        },
+        {
+          "title": "购买上限与数量",
+          "text_zh": "每次结账限购任一场次1张；数量有限，各场次达到预定张数即售罄，排队断流或达上限时即使在售票时间内也会结束。",
+          "evidence_ja": "※一回のお会計につきいずれかの公演1枚までの購入となります"
+        },
+        {
+          "title": "年龄限制",
+          "text_zh": "学龄前儿童不可入场。",
+          "evidence_ja": "※未就学児入場不可"
+        },
+        {
+          "title": "支付方式",
+          "text_zh": "可使用现金或信用卡支付。",
+          "evidence_ja": "※お支払いは現金・クレジットカードがご利用頂けます。"
+        },
+        {
+          "title": "到场嘉宾",
+          "text_zh": "青木阳菜、深川瑠华将到访销售区；到访嘉宾与售票时间可能临时变更，禁止与嘉宾接触。",
+          "evidence_ja": "訪問キャスト：青木陽菜、深川瑠華\n※訪問キャスト・販売時間は急遽変更となる場合がございます。予めご了承ください。"
+        }
+      ],
+      "source_hash": "007d60a6dc44923b5244be221800978ef71635f781b1d089d23257170d9d42b1",
+      "model": "source-reviewed",
+      "reason": "正文日期、地点及规则证据通过校验",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "译文正确把2027年1月18日作为现场手售日期、把2月27日昼夜场作为售票对象，未混淆手售日与演出日；同日连映会持票资格、整理券优先顺序与禁止转让、每次限购1张、兑换券价格及手续费、学龄前儿童限制和支付方式均有正文依据。venues.city=东京虽非正文明示，但维护者已另行核实スタァライト劇場位于東京都台東区東上野，属于可接受的场馆所在地元数据；摘要未把城市冒充为正文信息。"
+      }
+    },
+    "image_readings": []
+  },
+  {
     "id": "67f9299edc54ad47e9153bc1",
     "source_id": "nijigasaki-news",
     "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
@@ -901,46 +1046,6 @@
         "provider": "manual",
         "model": "source-reviewed",
         "reason": "译文忠实：秋叶原3号馆期间2026-11-21至2027-04-11与第1弹虹咲至12-17日对应正确，9家咖啡站全名、自由入场可能发整理券、饮品750日元均如实；咖啡站未逐场地确认期间与参加方式、主馆入场未公布已在摘要明示，uncertain=true整条保留待核不进入行程匹配，足以处理不完整问题。"
-      }
-    },
-    "image_readings": []
-  },
-  {
-    "id": "a447a8a4834657f3f4b80c1c",
-    "source_id": "gakuen-idolmaster-portal",
-    "source_url": "https://idolmaster-official.jp/news/01_20322",
-    "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
-    "first_seen_at": "2026-12-16T19:11:00.000Z",
-    "last_seen_at": "2026-12-16T19:11:00.000Z",
-    "changed_at": "2026-12-16T19:11:00.000Z",
-    "content_hash": "e2c8cda90350ea5aad994d1bbff8414572c06dbff867605953590d7ca66c6bc7",
-    "related_event_ids": [],
-    "images": [],
-    "activity": {
-      "kind": "offline",
-      "state": "needs_review",
-      "title_zh": "学园偶像大师 Gearbeat Concerto 快闪店（日本・上海）",
-      "summary_zh": "蒸汽朋克主题新周边「Gearbeat Concerto」发售，日本与中国同时举办快闪店。日本会场「学园偶像大师」快闪店2026 ～Gearbeat Concerto～于2026年12月24日至2027年1月11日在偶像大师官方商店各店铺（315!!!SHOP除外）举办，正文未列各店铺城市。上海会场2026年12月24日至2027年1月3日在上海・新世界城4F（上海市黄浦区南京西路2-68号）。入场方式正文未公布；日本各店铺地点未确认，保留待核。",
-      "rules": [
-        {
-          "title": "日本会场",
-          "text_zh": "2026年12月24日至2027年1月11日，偶像大师官方商店各店铺（315!!!SHOP除外）；各店铺城市正文未列。",
-          "evidence_ja": "ポップアップストア日本会場開催概要\nポップアップストア名\n「学園アイドルマスター」ポップアップストア 2026 ～Gearbeat Concerto～\n実施期間\n2026年12月24日(木)～2027年1月11日(月・祝)\n日本会場開催場所\nアイドルマスター オフィシャルショップ 各店舗 (315!!!SHOPを除く)"
-        },
-        {
-          "title": "上海会场",
-          "text_zh": "2026年12月24日至2027年1月3日，上海・新世界城4F，地址上海市黄浦区南京西路2-68号。",
-          "evidence_ja": "ポップアップストア上海会場開催概要\n開催期間\n2026年12月24日(木)～2027年1月3日(日)\n上海会場開催場所\n上海・新世界城4F（住所：上海市黄浦区南京西路2-68号）"
-        }
-      ],
-      "source_hash": "8b47e750b6897242519dabd48137f4cfd069da93e891636294fbed0ca79a12dc",
-      "model": "source-reviewed",
-      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。",
-      "review": {
-        "state": "approved",
-        "provider": "manual",
-        "model": "source-reviewed",
-        "reason": "现场快闪店，日本与上海两会场日期、场地与除外店铺均忠实原文，未断言正文未写的日本各店城市，入场方式如实标未公布，uncertain且venues为空可通过。"
       }
     },
     "image_readings": []
@@ -3462,84 +3567,6 @@
         "provider": "manual",
         "model": "source-reviewed",
         "reason": "现场单独演唱会的日期、昼夜场时刻、东京池袋场馆、出演者、全站席票价与饮料费、女性区和年龄限制、最速先行抽选、手售与一般售票均与正文一致；抽选开始时刻未公布时正确保留 opens_at 为空，未擅自推断。"
-      }
-    },
-    "image_readings": []
-  },
-  {
-    "id": "c09a0d4615311cd599a17596",
-    "source_id": "starlight-news",
-    "source_url": "https://revuestarlight.com/news/11347/",
-    "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
-    "first_seen_at": "2026-12-16T14:36:50.572Z",
-    "last_seen_at": "2026-12-16T18:41:04.775Z",
-    "changed_at": "2026-12-16T14:36:50.572Z",
-    "content_hash": "3ff08ac72f734864f83e6f0aea819afe33cd31fc9881dc973dac18d0872e4409",
-    "related_event_ids": [
-      "auto-c09a0d4615311cd5"
-    ],
-    "images": [],
-    "event_identity": {
-      "id": "auto-c09a0d4615311cd5",
-      "slug": "official-c09a0d4615311cd5",
-      "venues": [
-        {
-          "id": "auto-c09a0d4615311cd5-venue-4502eed564",
-          "name": "スタァライト劇場（旧：飛行船シアター）",
-          "start_date": "2027-01-18"
-        }
-      ]
-    },
-    "activity": {
-      "kind": "live",
-      "state": "ready",
-      "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
-      "summary_zh": "2027年1月18日16:45至18:15（预定）在 Starlight 剧场（旧飞行船剧场）现场手售中等部单独演唱会「Reflection」门票，青木阳菜、深川瑠华将到场。仅限持有同日舞台3作品连映会门票者参加，售2月27日昼场与夜场的当日兑换券，每张12,000日元（含税）另加500日元出票手续费。入场 Rebellion 放映时每人发1张购票整理券，按号优先购买。",
-      "rules": [
-        {
-          "title": "参加资格",
-          "text_zh": "仅限持有同日在 Starlight 剧场举行的舞台3作品连映会门票者参加手售。",
-          "evidence_ja": "※手売り販売は当日開催されております「シークフェルト音楽学院中等部 舞台3作品一挙上映会」のチケットをお持ちのお客様のみご参加頂けます。"
-        },
-        {
-          "title": "售票对象与价格",
-          "text_zh": "售2027年2月27日昼场（15:00开演）与夜场（18:30开演）的当日兑换券，每张12,000日元（含税），另收500日元出票手续费；兑换券不能直接入场，演出当日须在接待处换整理番号券。",
-          "evidence_ja": "販売券種・価格\n当日引換券 12,000円(税込)\n※発券手数料として、チケット額面に加えて500円頂戴します。"
-        },
-        {
-          "title": "整理券",
-          "text_zh": "入场 Rebellion 放映时每人发1张手售购票整理券，放映后按整理番号排队优先购买；无整理券者在持有者之后。整理券每人限1张，禁止转让或持有多张。",
-          "evidence_ja": "「-The STAGE 中等部- Rebellion」のご入場時に一人1枚手売りチケット購入整理券をお配り致します。"
-        },
-        {
-          "title": "购买上限与数量",
-          "text_zh": "每次结账限购任一场次1张；数量有限，各场次达到预定张数即售罄，排队断流或达上限时即使在售票时间内也会结束。",
-          "evidence_ja": "※一回のお会計につきいずれかの公演1枚までの購入となります"
-        },
-        {
-          "title": "年龄限制",
-          "text_zh": "学龄前儿童不可入场。",
-          "evidence_ja": "※未就学児入場不可"
-        },
-        {
-          "title": "支付方式",
-          "text_zh": "可使用现金或信用卡支付。",
-          "evidence_ja": "※お支払いは現金・クレジットカードがご利用頂けます。"
-        },
-        {
-          "title": "到场嘉宾",
-          "text_zh": "青木阳菜、深川瑠华将到访销售区；到访嘉宾与售票时间可能临时变更，禁止与嘉宾接触。",
-          "evidence_ja": "訪問キャスト：青木陽菜、深川瑠華\n※訪問キャスト・販売時間は急遽変更となる場合がございます。予めご了承ください。"
-        }
-      ],
-      "source_hash": "007d60a6dc44923b5244be221800978ef71635f781b1d089d23257170d9d42b1",
-      "model": "source-reviewed",
-      "reason": "正文日期、地点及规则证据通过校验",
-      "review": {
-        "state": "approved",
-        "provider": "manual",
-        "model": "source-reviewed",
-        "reason": "译文正确把2027年1月18日作为现场手售日期、把2月27日昼夜场作为售票对象，未混淆手售日与演出日；同日连映会持票资格、整理券优先顺序与禁止转让、每次限购1张、兑换券价格及手续费、学龄前儿童限制和支付方式均有正文依据。venues.city=东京虽非正文明示，但维护者已另行核实スタァライト劇場位于東京都台東区東上野，属于可接受的场馆所在地元数据；摘要未把城市冒充为正文信息。"
       }
     },
     "image_readings": []

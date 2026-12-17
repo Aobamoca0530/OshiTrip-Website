@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "f16da38d54e973db6e11b3250a20a3478b56b77aa2d69ce85bd3bae8a14c6d2f",
-  "publishedAt": "2026-12-16T19:17:42.624Z",
+  "revision": "31c440496963568c020e2d17360b040befc046e4fe3b62060e65d834658528d2",
+  "publishedAt": "2026-12-17T13:37:39.250Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -13412,8 +13412,20 @@
           "title_zh": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
           "category": "音乐和声优活动",
           "summary": "2027年1月18日16:45至18:15（预定）在 Starlight 剧场（旧飞行船剧场）现场手售中等部单独演唱会「Reflection」门票，青木阳菜、深川瑠华将到场。仅限持有同日舞台3作品连映会门票者参加，售2月27日昼场与夜场的当日兑换券，每张12,000日元（含税）另加500日元出票手续费。入场 Rebellion 放映时每人发1张购票整理券，按号优先购买。",
-          "image": null,
-          "gallery": [],
+          "image": {
+            "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+            "alt": "Siegfeld音乐学院中等部单独演唱会「Reflection」现场手售票",
+            "source_url": "https://revuestarlight.com/news/11347/",
+            "checked_on": "2026-12-17"
+          },
+          "gallery": [
+            {
+              "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://revuestarlight.com/news/11347/",
+              "checked_on": "2026-12-17"
+            }
+          ],
           "benefits": [],
           "translated_rules": [
             {
@@ -13425,7 +13437,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-1",
@@ -13436,7 +13448,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-2",
@@ -13447,7 +13459,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-3",
@@ -13458,7 +13470,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-4",
@@ -13469,7 +13481,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-5",
@@ -13480,7 +13492,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             },
             {
               "id": "auto-c09a0d4615311cd5-rule-6",
@@ -13491,7 +13503,7 @@
               "source_url": "https://revuestarlight.com/news/11347/",
               "image_url": null,
               "image_sha256": null,
-              "checked_on": "2026-12-16"
+              "checked_on": "2026-12-17"
             }
           ],
           "fees": null,
@@ -13500,8 +13512,8 @@
             "2027年1月18日16:45至18:15预定现场手售；仅限同日连映会持票者，入场 Rebellion 时每人发1张购票整理券并按号优先购买。"
           ],
           "status": "published",
-          "verified_at": "2026-12-16T18:41:04.775Z",
-          "updated_at": "2026-12-16T18:41:04.775Z",
+          "verified_at": "2026-12-17T13:32:00.000Z",
+          "updated_at": "2026-12-17T13:32:00.000Z",
           "franchise_ids": [
             "starlight"
           ],
@@ -13536,7 +13548,7 @@
               "id": "auto-c09a0d4615311cd5-source",
               "url": "https://revuestarlight.com/news/11347/",
               "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:41:04.775Z"
+              "checked_at": "2026-12-17T13:32:00.000Z"
             }
           ]
         },
@@ -25022,6 +25034,59 @@
     ],
     "announcements": [
       {
+        "id": "a447a8a4834657f3f4b80c1c",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20322",
+        "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
+        "first_seen_at": "2026-12-17T13:32:00.000Z",
+        "last_seen_at": "2026-12-17T13:32:00.000Z",
+        "changed_at": "2026-12-17T13:32:00.000Z",
+        "content_hash": "0232ddece9d00d03fc803a7f0763bea10982cc17375a5a6363d8ba9ec3106e4d",
+        "related_event_ids": [],
+        "images": [
+          {
+            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/r8MmCsj5laB10WhdmxB8sqAwkA8IhGBq.jpeg",
+            "alt": "",
+            "kind": "merchandise"
+          },
+          {
+            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/zWu2wshcTiK5aTCzJ2rYMYdWh7UoCwST.jpeg",
+            "alt": "",
+            "kind": "merchandise"
+          },
+          {
+            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/ek61JLrzo96SCX9gdzQqwF9us6Ca3bKq.jpeg",
+            "alt": "",
+            "kind": "merchandise"
+          },
+          {
+            "url": "https://idolmaster-official.jp/idolmaster/jp/article/013/2026/11/EfHUQQPOmawPnfsvPnAJaQt8oIqgQOjB.jpeg",
+            "alt": "",
+            "kind": "merchandise"
+          }
+        ]
+      },
+      {
+        "id": "c09a0d4615311cd599a17596",
+        "source_id": "starlight-news",
+        "source_url": "https://revuestarlight.com/news/11347/",
+        "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
+        "first_seen_at": "2026-12-16T14:36:50.572Z",
+        "last_seen_at": "2026-12-17T13:32:00.000Z",
+        "changed_at": "2026-12-17T13:32:00.000Z",
+        "content_hash": "a6bf54f672cf6399e84226b79558b90cd082ac6a68883d647e55a888cd935c06",
+        "related_event_ids": [
+          "auto-c09a0d4615311cd5"
+        ],
+        "images": [
+          {
+            "url": "https://revuestarlight.com/wordpress/wp-content/uploads/2026/12/15154941/sf_reflection_ticket_kokuchi_3-scaled.jpg",
+            "alt": "",
+            "kind": "unknown"
+          }
+        ]
+      },
+      {
         "id": "67f9299edc54ad47e9153bc1",
         "source_id": "nijigasaki-news",
         "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6791",
@@ -25260,18 +25325,6 @@
         "last_seen_at": "2026-12-16T19:11:00.000Z",
         "changed_at": "2026-12-16T19:11:00.000Z",
         "content_hash": "ad4534157ebbadf1ef7ce98da5f50321819e51fdae7ffc62a12e07b1eac31196",
-        "related_event_ids": [],
-        "images": []
-      },
-      {
-        "id": "a447a8a4834657f3f4b80c1c",
-        "source_id": "gakuen-idolmaster-portal",
-        "source_url": "https://idolmaster-official.jp/news/01_20322",
-        "title": "スチームパンクテーマの新作グッズ ～Gearbeat Concerto～ 発売決定！日本・中国にて本グッズのポップアップストアを同時開催♪",
-        "first_seen_at": "2026-12-16T19:11:00.000Z",
-        "last_seen_at": "2026-12-16T19:11:00.000Z",
-        "changed_at": "2026-12-16T19:11:00.000Z",
-        "content_hash": "e2c8cda90350ea5aad994d1bbff8414572c06dbff867605953590d7ca66c6bc7",
         "related_event_ids": [],
         "images": []
       },
@@ -26023,20 +26076,6 @@
         "content_hash": "920546ec7d3a4e6e791c5adc639071b29f31cd8b23dd18c35e615018b08581bf",
         "related_event_ids": [
           "auto-a2c6c7774c4e55e3"
-        ],
-        "images": []
-      },
-      {
-        "id": "c09a0d4615311cd599a17596",
-        "source_id": "starlight-news",
-        "source_url": "https://revuestarlight.com/news/11347/",
-        "title": "シークフェルト音楽学院中等部 単独ライブ「Reflection」 チケット手売り販売の実施が決定！",
-        "first_seen_at": "2026-12-16T14:36:50.572Z",
-        "last_seen_at": "2026-12-16T18:41:04.775Z",
-        "changed_at": "2026-12-16T14:36:50.572Z",
-        "content_hash": "3ff08ac72f734864f83e6f0aea819afe33cd31fc9881dc973dac18d0872e4409",
-        "related_event_ids": [
-          "auto-c09a0d4615311cd5"
         ],
         "images": []
       },
