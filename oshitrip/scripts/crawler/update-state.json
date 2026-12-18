@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-12-17",
+      "first_seen_on": "2026-12-18",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -1080,11 +1080,11 @@
       "projects": [
         "bang-dream"
       ],
-      "signature": "82af2b2cdb5448c3e6cb22d095521f40e373a8f861360b50d2e68bc41412941a",
-      "first_seen_on": "2026-11-04",
-      "burst_day": "2026-11-04",
+      "signature": "3f72ebca8f335baa517cdf17a6f53bc54f02868705095473ef2ca8bd5720e661",
+      "first_seen_on": "2026-12-18",
+      "burst_day": "2026-12-18",
       "pending": false,
-      "reason": "列表新增且未收录"
+      "reason": "列表标题或日期变化"
     },
     "https://revuestarlight.com/news/11324/": {
       "source_id": "starlight-news",
@@ -2034,10 +2034,10 @@
     }
   },
   "daily_usage": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "projects": {
-      "ave-mujica": [
-        "https://bang-dream.com/events/avemujica_anima-incorrupta/"
+      "bang-dream": [
+        "https://bang-dream.com/events/anisama-fukuoka-2027/"
       ]
     }
   }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 4,
-  "revision": "13846335fbe524e0e9e29782db0c0b5a7a4384bed8b0641c126b50c045d27e6e",
-  "publishedAt": "2026-12-17T14:35:17.164Z",
+  "revision": "82b2420a1d579039fd83216272dc9100b96ee42c4377de06eea7406199991596",
+  "publishedAt": "2026-12-18T14:13:30.783Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -10621,148 +10621,6 @@
           ]
         },
         {
-          "id": "auto-1c1071d3e690470e",
-          "slug": "official-1c1071d3e690470e",
-          "title_ja": "ANISAMA FUKUOKA 2027",
-          "title_zh": "ANISAMA FUKUOKA 2027：MyGO!!!!!与Ave Mujica分日出演",
-          "category": "音乐和声优活动",
-          "summary": "2027年3月13、14日在福冈みずほPayPayドーム福岡举行。MyGO!!!!!于3月13日出演，Ave Mujica于3月14日出演；不能据此认为两组都参加两天。该出演公告未载票价、开演时间或报名方式，须另查音乐节官网。",
-          "image": {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
-            "alt": "ANISAMA FUKUOKA 2027：MyGO!!!!!与Ave Mujica分日出演",
-            "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-            "checked_on": "2026-12-16"
-          },
-          "gallery": [
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
-              "alt": "ANISAMA FUKUOKA 2027",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/09141046/d0a3d557-5ea2f301-996e6402-7535e781.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/25102810/1b53ad57-5622dcb7-25c9c849-114aacb3.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172653/c9228550-74c93a59-c3aa99f5-764ac7e6-1024x576.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172650/d0074386-30b4e6ab-4034d650-fea5b327-1024x576.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "benefits": [],
-          "translated_rules": [
-            {
-              "id": "auto-1c1071d3e690470e-rule-0",
-              "kind": "参加",
-              "title": "分日出演",
-              "text_zh": "MyGO!!!!!出演2027年3月13日（周六），Ave Mujica出演3月14日（周日）；两日地点均为福冈みずほPayPayドーム福岡。",
-              "evidence_ja": "日程\n2027年3月13日(土)・14日(日)\n3月13日(土)にMyGO!!!!!が出演！\n3月14日(日)にAve Mujicaが出演！\n出演アーティスト情報\n会場\nみずほPayPayドーム福岡",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-1c1071d3e690470e-rule-1",
-              "kind": "参加",
-              "title": "官方后续信息入口",
-              "text_zh": "出演公告列出的音乐节官网为 https://anisama.tv/2027/fukuoka/。此页没有公布具体票务或入场条件，未知信息保持未公布。",
-              "evidence_ja": "「ANISAMA FUKUOKA 2027」公式サイト\nhttps://anisama.tv/2027/fukuoka/",
-              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "fees": null,
-          "conditions": [
-            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
-            "这篇出演公告未列票价、开场/开演时刻、购票方式、报名轮次或参与限制。请在购票和出行前查阅ANISAMA FUKUOKA 2027官方页面 https://anisama.tv/2027/fukuoka/；不能据此认定无需预约、仍有余票或需要购买附券商品。"
-          ],
-          "status": "published",
-          "verified_at": "2026-12-16T18:43:58.738Z",
-          "updated_at": "2026-12-16T18:43:58.738Z",
-          "franchise_ids": [
-            "bang-dream",
-            "mygo",
-            "ave-mujica"
-          ],
-          "venues": [
-            {
-              "id": "auto-1c1071d3e690470e-venue-74ad52fe41",
-              "city": "福冈",
-              "name": "みずほPayPayドーム福岡",
-              "address": null,
-              "start_date": "2027-03-13",
-              "end_date": "2027-03-13",
-              "rounds": [
-                {
-                  "id": "auto-1c1071d3e690470e-round-0",
-                  "label": "官方参加方式",
-                  "method": "尚未公布",
-                  "kind": "unannounced",
-                  "opens_at": null,
-                  "closes_at": null,
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-                  "note": "这篇出演公告未列票价、开场/开演时刻、购票方式、报名轮次或参与限制。请在购票和出行前查阅ANISAMA FUKUOKA 2027官方页面 https://anisama.tv/2027/fukuoka/；不能据此认定无需预约、仍有余票或需要购买附券商品。"
-                }
-              ]
-            },
-            {
-              "id": "auto-1c1071d3e690470e-venue-dc1b70c54c",
-              "city": "福冈",
-              "name": "みずほPayPayドーム福岡",
-              "address": null,
-              "start_date": "2027-03-14",
-              "end_date": "2027-03-14",
-              "rounds": [
-                {
-                  "id": "auto-1c1071d3e690470e-round-1",
-                  "label": "官方参加方式",
-                  "method": "尚未公布",
-                  "kind": "unannounced",
-                  "opens_at": null,
-                  "closes_at": null,
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-                  "note": "这篇出演公告未列票价、开场/开演时刻、购票方式、报名轮次或参与限制。请在购票和出行前查阅ANISAMA FUKUOKA 2027官方页面 https://anisama.tv/2027/fukuoka/；不能据此认定无需预约、仍有余票或需要购买附券商品。"
-                }
-              ]
-            }
-          ],
-          "sources": [
-            {
-              "id": "auto-1c1071d3e690470e-source",
-              "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-              "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:43:58.738Z"
-            }
-          ]
-        },
-        {
           "id": "auto-34c32074e759e14a",
           "slug": "official-34c32074e759e14a",
           "title_ja": "『LoveLive! Series 15th Anniversary ラブライブ！フェス』にて、キッチンカーの出店が決定！",
@@ -18325,87 +18183,6 @@
           ]
         },
         {
-          "id": "auto-08c563097ce88b6f",
-          "slug": "official-08c563097ce88b6f",
-          "title_ja": "【牛久】ラブライブ！スーパースター!! × 南部珈琲 コラボ商品「鬼塚冬毬ハッピーバースデーケーキセット」発売のお知らせ",
-          "title_zh": "【牛久】Love Live! Superstar!!×南部珈琲 鬼冢冬毬生日蛋糕套餐",
-          "category": "联动咖啡厅",
-          "summary": "茨城县牛久市南部珈琲为纪念鬼冢冬毬生日（12月28日），自2026年12月26日起销售「鬼塚冬毬ハッピーバースデーケーキセット」。销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店（茨城县牛久市牛久町280 エスカード牛久2F），套餐1,650日元含税，含蛋糕、饮品与原创杯垫；杯垫数量限定，送完即止。",
-          "image": null,
-          "gallery": [],
-          "benefits": [],
-          "translated_rules": [
-            {
-              "id": "auto-08c563097ce88b6f-rule-0",
-              "kind": "参加",
-              "title": "销售期间与店铺",
-              "text_zh": "销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店，地址茨城县牛久市牛久町280 エスカード牛久2F。",
-              "evidence_ja": "■販売期間\n2026年12月26日(土)～2027年1月11日(月・祝)\n■販売店舗\n南部珈琲 エスカード牛久店\n茨城県牛久市牛久町280 エスカード牛久 2F",
-              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-17"
-            },
-            {
-              "id": "auto-08c563097ce88b6f-rule-1",
-              "kind": "参加",
-              "title": "套餐内容与价格",
-              "text_zh": "鬼冢冬毬生日蛋糕套餐1,650日元含税，含蛋糕、饮品与原创杯垫；原创杯垫数量限定，送完即止。详情请查南部珈琲官网。",
-              "evidence_ja": "■商品内容\n鬼塚冬毬ハッピーバースデーケーキセット\n価格：1,650円（税込）\n内容：ケーキ、ドリンク、オリジナルコースター\n※オリジナルコースターは数量限定となります。なくなり次第終了となります。\n※詳細は南部珈琲公式サイトをご確認ください。\nhttps://www.nanbucoffee.com/",
-              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-17"
-            }
-          ],
-          "fees": null,
-          "conditions": [
-            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
-            "正文未公布预约方式，详情请查南部珈琲官网；不能据此认定无需预约或有库存。"
-          ],
-          "status": "published",
-          "verified_at": "2026-12-17T14:23:00.000Z",
-          "updated_at": "2026-12-17T14:23:00.000Z",
-          "franchise_ids": [
-            "lovelive",
-            "liella"
-          ],
-          "venues": [
-            {
-              "id": "auto-08c563097ce88b6f-venue-5d32b1e14f",
-              "city": "牛久",
-              "name": "南部珈琲 エスカード牛久店",
-              "address": null,
-              "start_date": "2026-12-26",
-              "end_date": "2027-01-11",
-              "rounds": [
-                {
-                  "id": "auto-08c563097ce88b6f-round-0",
-                  "label": "官方参加方式",
-                  "method": "尚未公布",
-                  "kind": "unannounced",
-                  "opens_at": null,
-                  "closes_at": null,
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
-                  "note": "正文未公布预约方式，详情请查南部珈琲官网；不能据此认定无需预约或有库存。"
-                }
-              ]
-            }
-          ],
-          "sources": [
-            {
-              "id": "auto-08c563097ce88b6f-source",
-              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
-              "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-17T14:23:00.000Z"
-            }
-          ]
-        },
-        {
           "id": "auto-81848aee066a3525",
           "slug": "official-81848aee066a3525",
           "title_ja": "Ave Mujica「Vertigo」リリース記念ライブ「Anima Incorrupta」",
@@ -18756,6 +18533,385 @@
               "url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6907",
               "label": "官方正文 · 机器辅助整理",
               "checked_at": "2026-12-17T14:23:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-1c1071d3e690470e",
+          "slug": "official-1c1071d3e690470e",
+          "title_ja": "ANISAMA FUKUOKA 2027",
+          "title_zh": "ANISAMA FUKUOKA 2027（MyGO!!!!!、Ave Mujica、夢限大みゅーたいぷ出演）",
+          "category": "音乐和声优活动",
+          "summary": "ANISAMA FUKUOKA 2027 将于2027年3月13日（周六）、14日（周日）在みずほPayPayドーム福岡举行。BanG Dream! 旗下 MyGO!!!!! 与夢限大みゅーたいぷ于3月13日出演，Ave Mujica 于3月14日出演。正文未公布票价与报名方式，详情见 ANISAMA FUKUOKA 2027 官方网站。",
+          "image": {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
+            "alt": "ANISAMA FUKUOKA 2027（MyGO!!!!!、Ave Mujica、夢限大みゅーたいぷ出演）",
+            "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+            "checked_on": "2026-12-18"
+          },
+          "gallery": [
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
+              "alt": "ANISAMA FUKUOKA 2027",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/09141046/d0a3d557-5ea2f301-996e6402-7535e781.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/22152726/db392dd7-ee086180-1823f11a-1bc8b643.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/25102810/1b53ad57-5622dcb7-25c9c849-114aacb3.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/15162105/bd9c6156-0777c54e-cffa76b9-de6de56a-1024x576.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/11/18125822/d5ecf778-12aca813-140a8b55-6f77fc19-1024x576.jpeg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "checked_on": "2026-12-18"
+            }
+          ],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-1c1071d3e690470e-rule-0",
+              "kind": "参加",
+              "title": "出演日程",
+              "text_zh": "2027年3月13日（周六）MyGO!!!!! 与夢限大みゅーたいぷ出演；3月14日（周日）Ave Mujica 出演。",
+              "evidence_ja": "日程\n2027年3月13日(土)・14日(日)\n3月13日(土)にMyGO!!!!!と夢限大みゅーたいぷが出演！\n3月14日(日)にAve Mujicaが出演！",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            },
+            {
+              "id": "auto-1c1071d3e690470e-rule-1",
+              "kind": "参加",
+              "title": "票务信息",
+              "text_zh": "正文未公布票价、报名方式与报名期限，详情请查 ANISAMA FUKUOKA 2027 官方网站；不能据此认定正在受理报名或有余票。",
+              "evidence_ja": "「ANISAMA FUKUOKA 2027」公式サイト\nhttps://anisama.tv/2027/fukuoka/",
+              "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布报名方式与报名期限，详情请查 ANISAMA FUKUOKA 2027 官方网站；不能据此认定无需预约、正在受理或有余票。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-18T13:56:42.733Z",
+          "updated_at": "2026-12-18T13:56:42.733Z",
+          "franchise_ids": [
+            "bang-dream",
+            "mygo",
+            "ave-mujica",
+            "yumemita"
+          ],
+          "venues": [
+            {
+              "id": "auto-1c1071d3e690470e-venue-74ad52fe41",
+              "city": "福冈",
+              "name": "みずほPayPayドーム福岡",
+              "address": null,
+              "start_date": "2027-03-13",
+              "end_date": "2027-03-14",
+              "rounds": [
+                {
+                  "id": "auto-1c1071d3e690470e-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+                  "note": "正文未公布报名方式与报名期限，详情请查 ANISAMA FUKUOKA 2027 官方网站；不能据此认定无需预约、正在受理或有余票。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-1c1071d3e690470e-source",
+              "url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-18T13:56:42.733Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-46d20662094be40c",
+          "slug": "official-46d20662094be40c",
+          "title_ja": "「ラブライブ！サンシャイン!!」POP UP SHOP in 東京キャラクターストリート開催決定！",
+          "title_zh": "「Love Live! Sunshine!!」POP UP SHOP in 東京キャラクターストリート",
+          "category": "快闪店",
+          "summary": "「Love Live! Sunshine!!」POP UP SHOP 将于2026年12月26日至2027年1月8日在東京キャラクターストリート いちばんプラザ（东京都千代田区丸之内1-9-1 东京站一番街地下1层）举行，营业时间10:00至20:30，最后一日到18:00。自由入场，混杂时可能限流或发整理券。销售新绘插画周边与既有周边；含税满2,000日元赠特典明信片（全9种）随机1张，送完为止。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-46d20662094be40c-rule-0",
+              "kind": "参加",
+              "title": "期间与营业时间",
+              "text_zh": "2026年12月26日至2027年1月8日，营业时间10:00至20:30，最后一日到18:00；营业时间可能变更，最新信息请查東京キャラクターストリート官方网站。",
+              "evidence_ja": "■開催期間\n2026年12月26日（土）～2027年1月8日（金）\n■開催場所\n東京キャラクターストリート いちばんプラザ\n（東京都千代田区丸の内1-9-1 東京駅一番街 地下1階）\n■営業時間\n10:00～20:30\n※最終日は18:00まで",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            },
+            {
+              "id": "auto-46d20662094be40c-rule-1",
+              "kind": "参加",
+              "title": "入场方式",
+              "text_zh": "自由入场；混杂时可能实施入场限制或发放整理券。",
+              "evidence_ja": "■入場方法\nフリー入場\n※混雑状況により、入場制限・整理券配布を行う場合がございます。",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            },
+            {
+              "id": "auto-46d20662094be40c-rule-2",
+              "kind": "参加",
+              "title": "销售商品与特典",
+              "text_zh": "销售新绘插画周边与既有周边，商品阵容详情请查官方网站。含税满2,000日元赠特典明信片（全9种）随机1张，送完为止；商品数量限定，售完请见谅。",
+              "evidence_ja": "■販売商品\n・描き下ろしイラスト使用グッズ各種\n・既存グッズ各種\n※商品ラインナップの詳細は、公式HPをご確認ください。\n■購入特典\n税込2,000円以上お買い上げごとに、特典ブロマイド（全9種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "自由入场；混杂时可能限流或发整理券。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-18T14:09:00.000Z",
+          "updated_at": "2026-12-18T14:09:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "aqours"
+          ],
+          "venues": [
+            {
+              "id": "auto-46d20662094be40c-venue-f67f897a6e",
+              "city": "东京",
+              "name": "東京キャラクターストリート いちばんプラザ",
+              "address": null,
+              "start_date": "2026-12-26",
+              "end_date": "2027-01-08",
+              "rounds": [
+                {
+                  "id": "auto-46d20662094be40c-round-0",
+                  "label": "官方参加方式",
+                  "method": "无需预约",
+                  "kind": "none",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+                  "note": "自由入场；混杂时可能限流或发整理券。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-46d20662094be40c-source",
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-18T14:09:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-564358b45f6a4547",
+          "slug": "official-564358b45f6a4547",
+          "title_ja": "「浦の星女学院キッチンカー」より新メニュー発売のお知らせ",
+          "title_zh": "「浦の星女学院キッチンカー」新菜单",
+          "category": "联动咖啡厅",
+          "summary": "浦の星女学院キッチンカー将于2026年12月19日至2027年1月31日销售新菜单，地点为静冈县沼津市千本港町128-1 沼津港大型展望水门びゅうお前，营业时间10:00至17:00（最后点单16:30）。新菜单为 Aqours 冬日暖汤800日元、千歌的蜜柑热饮600日元、曜的海洋蓝苏打600日元（均含税）；每点1份新菜单赠特典杯垫（全9种）随机1张，送完为止。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-564358b45f6a4547-rule-0",
+              "kind": "参加",
+              "title": "销售期间与营业时间",
+              "text_zh": "2026年12月19日至2027年1月31日，营业时间10:00至17:00，最后点单16:30；恶劣天气可能停业，营业时间与休业日可能变更，最新信息请查官方SNS。",
+              "evidence_ja": "■販売期間\n2026年12月19日（土）～2027年1月31日（日）\n■販売場所\n浦の星女学院キッチンカー\n（静岡県沼津市千本港町128-1 沼津港大型展望水門びゅうお前）\n■営業時間\n10:00～17:00\n※ラストオーダーは16:30\n※荒天時は休業する場合がございます。",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6915",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            },
+            {
+              "id": "auto-564358b45f6a4547-rule-1",
+              "kind": "参加",
+              "title": "新菜单与特典",
+              "text_zh": "新菜单：Aqours 冬日暖汤800日元、千歌的蜜柑热饮600日元、曜的海洋蓝苏打600日元（均含税）。每点1份新菜单赠特典杯垫（全9种）随机1张，送完为止；菜单数量限定，售完请见谅。",
+              "evidence_ja": "■新メニュー\n・Aqours冬のあったかスープ　800円（税込）\n・千歌ちゃんのみかんホットドリンク　600円（税込）\n・曜ちゃんのマリンブルーソーダ　600円（税込）\n■特典\n新メニューを1点ご注文ごとに、特典コースター（全9種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6915",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布预约或参加方式，最新信息请查官方SNS；不能据此认定无需预约。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-18T14:09:00.000Z",
+          "updated_at": "2026-12-18T14:09:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "aqours"
+          ],
+          "venues": [
+            {
+              "id": "auto-564358b45f6a4547-venue-20d6b7a415",
+              "city": "沼津",
+              "name": "浦の星女学院キッチンカー",
+              "address": null,
+              "start_date": "2026-12-19",
+              "end_date": "2027-01-31",
+              "rounds": [
+                {
+                  "id": "auto-564358b45f6a4547-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6915",
+                  "note": "正文未公布预约或参加方式，最新信息请查官方SNS；不能据此认定无需预约。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-564358b45f6a4547-source",
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6915",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-18T14:09:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-95a2f4396d646ba5",
+          "slug": "official-95a2f4396d646ba5",
+          "title_ja": "「結ヶ丘女子高等学校キッチンカー」より新メニュー発売のお知らせ",
+          "title_zh": "「結ヶ丘女子高等学校キッチンカー」新菜单",
+          "category": "联动咖啡厅",
+          "summary": "結ヶ丘女子高等学校キッチンカー将于2026年12月19日至2027年1月31日销售新菜单，地点为东京都涩谷区神宫前1-1-1，营业时间10:00至17:00（最后点单16:30）。新菜单为 Liella! 冬日暖汤800日元、香音的热巧克力600日元、堇的蜜瓜奶油苏打600日元（均含税）；每点1份新菜单赠特典杯垫（全11种）随机1张，送完为止。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-95a2f4396d646ba5-rule-0",
+              "kind": "参加",
+              "title": "销售期间与营业时间",
+              "text_zh": "2026年12月19日至2027年1月31日，营业时间10:00至17:00，最后点单16:30；恶劣天气可能停业，营业时间与休业日可能变更，最新信息请查官方SNS。",
+              "evidence_ja": "■販売期間\n2026年12月19日（土）～2027年1月31日（日）\n■販売場所\n結ヶ丘女子高等学校キッチンカー\n（東京都渋谷区神宮前1-1-1）\n■営業時間\n10:00～17:00\n※ラストオーダーは16:30\n※荒天時は休業する場合がございます。",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6923",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            },
+            {
+              "id": "auto-95a2f4396d646ba5-rule-1",
+              "kind": "参加",
+              "title": "新菜单与特典",
+              "text_zh": "新菜单：Liella! 冬日暖汤800日元、香音的热巧克力600日元、堇的蜜瓜奶油苏打600日元（均含税）。每点1份新菜单赠特典杯垫（全11种）随机1张，送完为止；菜单数量限定，售完请见谅。",
+              "evidence_ja": "■新メニュー\n・Liella!冬のあったかスープ　800円（税込）\n・かのんちゃんのホットチョコレート　600円（税込）\n・すみれちゃんのメロンクリームソーダ　600円（税込）\n■特典\n新メニューを1点ご注文ごとに、特典コースター（全11種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6923",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-18"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布预约或参加方式，最新信息请查官方SNS；不能据此认定无需预约。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-18T14:09:00.000Z",
+          "updated_at": "2026-12-18T14:09:00.000Z",
+          "franchise_ids": [
+            "lovelive",
+            "liella"
+          ],
+          "venues": [
+            {
+              "id": "auto-95a2f4396d646ba5-venue-962c8491d4",
+              "city": "东京",
+              "name": "結ヶ丘女子高等学校キッチンカー",
+              "address": null,
+              "start_date": "2026-12-19",
+              "end_date": "2027-01-31",
+              "rounds": [
+                {
+                  "id": "auto-95a2f4396d646ba5-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6923",
+                  "note": "正文未公布预约或参加方式，最新信息请查官方SNS；不能据此认定无需预约。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-95a2f4396d646ba5-source",
+              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6923",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-18T14:09:00.000Z"
             }
           ]
         }
@@ -25337,32 +25493,210 @@
         "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
         "title": "【牛久】ラブライブ！スーパースター!! × 南部珈琲 コラボ商品「鬼塚冬毬ハッピーバースデーケーキセット」発売のお知らせ",
         "first_seen_at": "2026-12-17T14:23:00.000Z",
-        "last_seen_at": "2026-12-17T14:23:00.000Z",
-        "changed_at": "2026-12-17T14:23:00.000Z",
-        "content_hash": "362fdf2009c7adf70fc12fe877a51a0b2b548643067289bc727640add72805fb",
+        "last_seen_at": "2026-12-18T14:09:00.000Z",
+        "changed_at": "2026-12-18T14:09:00.000Z",
+        "content_hash": "5cb345a0652df428a1cfa7b2f385c7547e83ee6621f98f5bd8b1358f6d72b5d6",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "【牛久】Love Live! Superstar!! × 南部珈琲「鬼冢冬毬生日蛋糕套餐」",
+          "summary_zh": "茨城县牛久市的南部珈琲エスカード牛久店与同市洋菓子店カマンベール合作，为纪念初代牛久宣传大使鬼冢冬毬生日（12月28日），自2026年12月26日起销售「鬼冢冬毬生日蛋糕套餐」，售价1,700日元（含税），附生日纪念设计纸餐垫（A3、数量限定）。销售期间为12月26日起暂时一段时间（年末年初休业除外，期间每日数量限定、售完为止），正文未公布结束日期，故保留待核、不生成确定行程期间。销售地点为南部珈琲エスカード牛久店（牛久市牛久町280 エスカード牛久ビル2层），南部珈琲本店不销售；详情与最新信息请查店铺SNS与官网。",
+          "source_hash": "b29ccbdbb7b45a930120a1701e70c2fe12424d64c57c63afab9b296407028d0c",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；店铺现场联动商品销售，标题、摘要、分类与企划归属忠实；价格、特典、每日数量限定、年末年初休业及本店不销售等限制均已保留。原文只给出开始日期而未公布结束日期，候选以 uncertain=true、venues=[] 保留待核，未把发售日混作完整活动期间，也未推断预约方式。",
+          "rules": [
+            {
+              "title": "商品与价格",
+              "text_zh": "鬼冢冬毬生日蛋糕套餐，售价1,700日元（含税），特典为生日纪念设计纸餐垫（A3尺寸、数量限定）。",
+              "evidence_ja": "■商品内容\n鬼塚冬毬ハッピーバースデーケーキセット\n販売価格：1,700円（税込）\n特典：バースデー記念デザイン 紙ランチョンマット（A3サイズ・数量限定）"
+            },
+            {
+              "title": "销售期间与地点",
+              "text_zh": "2026年12月26日起暂时销售（年末年初休业除外，期间每日数量限定、售完为止），正文未公布结束日期。销售地点为南部珈琲エスカード牛久店（牛久市牛久町280 エスカード牛久ビル2层），南部珈琲本店（牛久市荣町1-21）不销售。",
+              "evidence_ja": "販売期間：2026年12月26日（土）から当面の間（年末年始の休業を除き、期間中毎日数量限定・なくなり次第終了）\n販売場所：南部珈琲エスカード牛久店（牛久市牛久町２８０エスカード牛久ビル２階）\n※南部珈琲本店（牛久市栄町１－２１）での販売はございません。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "46d20662094be40c62697e4a",
+        "source_id": "aqours-official",
+        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6917",
+        "title": "「ラブライブ！サンシャイン!!」POP UP SHOP in 東京キャラクターストリート開催決定！",
+        "first_seen_at": "2026-12-18T14:09:00.000Z",
+        "last_seen_at": "2026-12-18T14:09:00.000Z",
+        "changed_at": "2026-12-18T14:09:00.000Z",
+        "content_hash": "875a0ee1a9796f2edcc54f099946c140970ce3b136922ab9c68bc8cf7a67afa6",
         "related_event_ids": [
-          "auto-08c563097ce88b6f"
+          "auto-46d20662094be40c"
         ],
         "images": [],
         "image_readings": [],
         "activity": {
           "kind": "offline",
           "state": "ready",
-          "title_zh": "【牛久】Love Live! Superstar!!×南部珈琲 鬼冢冬毬生日蛋糕套餐",
-          "summary_zh": "茨城县牛久市南部珈琲为纪念鬼冢冬毬生日（12月28日），自2026年12月26日起销售「鬼塚冬毬ハッピーバースデーケーキセット」。销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店（茨城县牛久市牛久町280 エスカード牛久2F），套餐1,650日元含税，含蛋糕、饮品与原创杯垫；杯垫数量限定，送完即止。",
-          "source_hash": "68d7ec4fa7a1c0fda9ecbc3928493d7439fa893a14f0d82efebc028e5a6942d2",
+          "title_zh": "「Love Live! Sunshine!!」POP UP SHOP in 東京キャラクターストリート",
+          "summary_zh": "「Love Live! Sunshine!!」POP UP SHOP 将于2026年12月26日至2027年1月8日在東京キャラクターストリート いちばんプラザ（东京都千代田区丸之内1-9-1 东京站一番街地下1层）举行，营业时间10:00至20:30，最后一日到18:00。自由入场，混杂时可能限流或发整理券。销售新绘插画周边与既有周边；含税满2,000日元赠特典明信片（全9种）随机1张，送完为止。",
+          "source_hash": "6895e4b24c1c4f1d6d8be2f2718a765ab78a441bf609a23cd259ed82e8607781",
           "model": "source-reviewed",
           "reason": "正文日期、地点及规则证据通过校验",
           "rules": [
             {
-              "title": "销售期间与店铺",
-              "text_zh": "销售期2026年12月26日至2027年1月11日，销售店铺为南部珈琲 エスカード牛久店，地址茨城县牛久市牛久町280 エスカード牛久2F。",
-              "evidence_ja": "■販売期間\n2026年12月26日(土)～2027年1月11日(月・祝)\n■販売店舗\n南部珈琲 エスカード牛久店\n茨城県牛久市牛久町280 エスカード牛久 2F"
+              "title": "期间与营业时间",
+              "text_zh": "2026年12月26日至2027年1月8日，营业时间10:00至20:30，最后一日到18:00；营业时间可能变更，最新信息请查東京キャラクターストリート官方网站。",
+              "evidence_ja": "■開催期間\n2026年12月26日（土）～2027年1月8日（金）\n■開催場所\n東京キャラクターストリート いちばんプラザ\n（東京都千代田区丸の内1-9-1 東京駅一番街 地下1階）\n■営業時間\n10:00～20:30\n※最終日は18:00まで"
             },
             {
-              "title": "套餐内容与价格",
-              "text_zh": "鬼冢冬毬生日蛋糕套餐1,650日元含税，含蛋糕、饮品与原创杯垫；原创杯垫数量限定，送完即止。详情请查南部珈琲官网。",
-              "evidence_ja": "■商品内容\n鬼塚冬毬ハッピーバースデーケーキセット\n価格：1,650円（税込）\n内容：ケーキ、ドリンク、オリジナルコースター\n※オリジナルコースターは数量限定となります。なくなり次第終了となります。\n※詳細は南部珈琲公式サイトをご確認ください。\nhttps://www.nanbucoffee.com/"
+              "title": "入场方式",
+              "text_zh": "自由入场；混杂时可能实施入场限制或发放整理券。",
+              "evidence_ja": "■入場方法\nフリー入場\n※混雑状況により、入場制限・整理券配布を行う場合がございます。"
+            },
+            {
+              "title": "销售商品与特典",
+              "text_zh": "销售新绘插画周边与既有周边，商品阵容详情请查官方网站。含税满2,000日元赠特典明信片（全9种）随机1张，送完为止；商品数量限定，售完请见谅。",
+              "evidence_ja": "■販売商品\n・描き下ろしイラスト使用グッズ各種\n・既存グッズ各種\n※商品ラインナップの詳細は、公式HPをご確認ください。\n■購入特典\n税込2,000円以上お買い上げごとに、特典ブロマイド（全9種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "564358b45f6a45473ea5e02c",
+        "source_id": "aqours-official",
+        "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6915",
+        "title": "「浦の星女学院キッチンカー」より新メニュー発売のお知らせ",
+        "first_seen_at": "2026-12-18T14:09:00.000Z",
+        "last_seen_at": "2026-12-18T14:09:00.000Z",
+        "changed_at": "2026-12-18T14:09:00.000Z",
+        "content_hash": "10c35993422bebf621c14c3e216a985be8071b97d707bbd7cfdec2cd188e2740",
+        "related_event_ids": [
+          "auto-564358b45f6a4547"
+        ],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "ready",
+          "title_zh": "「浦の星女学院キッチンカー」新菜单",
+          "summary_zh": "浦の星女学院キッチンカー将于2026年12月19日至2027年1月31日销售新菜单，地点为静冈县沼津市千本港町128-1 沼津港大型展望水门びゅうお前，营业时间10:00至17:00（最后点单16:30）。新菜单为 Aqours 冬日暖汤800日元、千歌的蜜柑热饮600日元、曜的海洋蓝苏打600日元（均含税）；每点1份新菜单赠特典杯垫（全9种）随机1张，送完为止。",
+          "source_hash": "86f85026a58218c811d4d73817f71f729b76e8267837c10af75a8e9be15a47c9",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "销售期间与营业时间",
+              "text_zh": "2026年12月19日至2027年1月31日，营业时间10:00至17:00，最后点单16:30；恶劣天气可能停业，营业时间与休业日可能变更，最新信息请查官方SNS。",
+              "evidence_ja": "■販売期間\n2026年12月19日（土）～2027年1月31日（日）\n■販売場所\n浦の星女学院キッチンカー\n（静岡県沼津市千本港町128-1 沼津港大型展望水門びゅうお前）\n■営業時間\n10:00～17:00\n※ラストオーダーは16:30\n※荒天時は休業する場合がございます。"
+            },
+            {
+              "title": "新菜单与特典",
+              "text_zh": "新菜单：Aqours 冬日暖汤800日元、千歌的蜜柑热饮600日元、曜的海洋蓝苏打600日元（均含税）。每点1份新菜单赠特典杯垫（全9种）随机1张，送完为止；菜单数量限定，售完请见谅。",
+              "evidence_ja": "■新メニュー\n・Aqours冬のあったかスープ　800円（税込）\n・千歌ちゃんのみかんホットドリンク　600円（税込）\n・曜ちゃんのマリンブルーソーダ　600円（税込）\n■特典\n新メニューを1点ご注文ごとに、特典コースター（全9種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "95a2f4396d646ba5be08f9c8",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6923",
+        "title": "「結ヶ丘女子高等学校キッチンカー」より新メニュー発売のお知らせ",
+        "first_seen_at": "2026-12-18T14:09:00.000Z",
+        "last_seen_at": "2026-12-18T14:09:00.000Z",
+        "changed_at": "2026-12-18T14:09:00.000Z",
+        "content_hash": "8ebd0ef1ad1e0bb87e7e64b14be0b7ace4e0c273e82b3b6f9777391b2a95cba3",
+        "related_event_ids": [
+          "auto-95a2f4396d646ba5"
+        ],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "ready",
+          "title_zh": "「結ヶ丘女子高等学校キッチンカー」新菜单",
+          "summary_zh": "結ヶ丘女子高等学校キッチンカー将于2026年12月19日至2027年1月31日销售新菜单，地点为东京都涩谷区神宫前1-1-1，营业时间10:00至17:00（最后点单16:30）。新菜单为 Liella! 冬日暖汤800日元、香音的热巧克力600日元、堇的蜜瓜奶油苏打600日元（均含税）；每点1份新菜单赠特典杯垫（全11种）随机1张，送完为止。",
+          "source_hash": "abbf41d84120d9f0eef64b18f54f41e8bd4dfb647cb6286d9107a2c6df9de46f",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "销售期间与营业时间",
+              "text_zh": "2026年12月19日至2027年1月31日，营业时间10:00至17:00，最后点单16:30；恶劣天气可能停业，营业时间与休业日可能变更，最新信息请查官方SNS。",
+              "evidence_ja": "■販売期間\n2026年12月19日（土）～2027年1月31日（日）\n■販売場所\n結ヶ丘女子高等学校キッチンカー\n（東京都渋谷区神宮前1-1-1）\n■営業時間\n10:00～17:00\n※ラストオーダーは16:30\n※荒天時は休業する場合がございます。"
+            },
+            {
+              "title": "新菜单与特典",
+              "text_zh": "新菜单：Liella! 冬日暖汤800日元、香音的热巧克力600日元、堇的蜜瓜奶油苏打600日元（均含税）。每点1份新菜单赠特典杯垫（全11种）随机1张，送完为止；菜单数量限定，售完请见谅。",
+              "evidence_ja": "■新メニュー\n・Liella!冬のあったかスープ　800円（税込）\n・かのんちゃんのホットチョコレート　600円（税込）\n・すみれちゃんのメロンクリームソーダ　600円（税込）\n■特典\n新メニューを1点ご注文ごとに、特典コースター（全11種）をランダムで1枚プレゼントいたします。\n※特典はなくなり次第終了となります。"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1c1071d3e690470ee88cc8a1",
+        "source_id": "bang-dream-live",
+        "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
+        "title": "ANISAMA FUKUOKA 2027",
+        "first_seen_at": "2026-11-04T15:44:10.921Z",
+        "last_seen_at": "2026-12-18T13:56:42.733Z",
+        "changed_at": "2026-12-18T13:56:42.733Z",
+        "content_hash": "f2c9c00455a6f3eff8d4c2caa3464e44d1ecd25378d478d070b9d2e0db9254cc",
+        "related_event_ids": [
+          "auto-1c1071d3e690470e"
+        ],
+        "images": [
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
+            "alt": "ANISAMA FUKUOKA 2027",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/09141046/d0a3d557-5ea2f301-996e6402-7535e781.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/22152726/db392dd7-ee086180-1823f11a-1bc8b643.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/25102810/1b53ad57-5622dcb7-25c9c849-114aacb3.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/12/15162105/bd9c6156-0777c54e-cffa76b9-de6de56a-1024x576.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/11/18125822/d5ecf778-12aca813-140a8b55-6f77fc19-1024x576.jpeg",
+            "alt": "",
+            "kind": "unknown"
+          }
+        ],
+        "image_readings": [],
+        "activity": {
+          "kind": "live",
+          "state": "ready",
+          "title_zh": "ANISAMA FUKUOKA 2027（MyGO!!!!!、Ave Mujica、夢限大みゅーたいぷ出演）",
+          "summary_zh": "ANISAMA FUKUOKA 2027 将于2027年3月13日（周六）、14日（周日）在みずほPayPayドーム福岡举行。BanG Dream! 旗下 MyGO!!!!! 与夢限大みゅーたいぷ于3月13日出演，Ave Mujica 于3月14日出演。正文未公布票价与报名方式，详情见 ANISAMA FUKUOKA 2027 官方网站。",
+          "source_hash": "6de92a7a531a99cbc381603555de56a0fd281596c293577c0bd6e6b38ebeedee",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "出演日程",
+              "text_zh": "2027年3月13日（周六）MyGO!!!!! 与夢限大みゅーたいぷ出演；3月14日（周日）Ave Mujica 出演。",
+              "evidence_ja": "日程\n2027年3月13日(土)・14日(日)\n3月13日(土)にMyGO!!!!!と夢限大みゅーたいぷが出演！\n3月14日(日)にAve Mujicaが出演！"
+            },
+            {
+              "title": "票务信息",
+              "text_zh": "正文未公布票价、报名方式与报名期限，详情请查 ANISAMA FUKUOKA 2027 官方网站；不能据此认定正在受理报名或有余票。",
+              "evidence_ja": "「ANISAMA FUKUOKA 2027」公式サイト\nhttps://anisama.tv/2027/fukuoka/"
             }
           ]
         }
@@ -29297,68 +29631,6 @@
               "title": "现场须知",
               "text_zh": "奖品、赠品及兑换券禁止转让或转售，请勿触摸展品。活动可能变更、延期或取消，详情以各店公告为准。",
               "evidence_ja": "各施策の詳細は、各法人のキャンペーンページをご確認ください。\nゲーマーズ： https://www.gamers.co.jp/contents/event_fair/detail.php?id=8128\nアニメイト： https://www.animate-onlineshop.jp/contents/fair_event/detail.php?id=116792\n※施策に関わる景品・特典・引換券等は、全て第三者への譲渡・オークション等での転売を禁止とさせていただきます。\n※都合により、予告なく変更・延期・中止となる場合がございます。予めご了承ください。\n※展示物にはお手を触れないようにお願いいたします。\n※お問い合わせは各店舗へお願いいたします。"
-            }
-          ]
-        }
-      },
-      {
-        "id": "1c1071d3e690470ee88cc8a1",
-        "source_id": "bang-dream-live",
-        "source_url": "https://bang-dream.com/events/anisama-fukuoka-2027/",
-        "title": "ANISAMA FUKUOKA 2027",
-        "first_seen_at": "2026-11-04T15:44:10.921Z",
-        "last_seen_at": "2026-12-16T18:43:58.738Z",
-        "changed_at": "2026-11-04T15:44:10.921Z",
-        "content_hash": "0cd1c8884485d08ca92320bef6007d0f9dd41c4a55c0a9d40a8465076a2c9d60",
-        "related_event_ids": [
-          "auto-1c1071d3e690470e"
-        ],
-        "images": [
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172746/67020faa-a1e9d723-5b130348-fcc6fa8b.jpg",
-            "alt": "ANISAMA FUKUOKA 2027",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/09141046/d0a3d557-5ea2f301-996e6402-7535e781.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/03/25102810/1b53ad57-5622dcb7-25c9c849-114aacb3.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172653/c9228550-74c93a59-c3aa99f5-764ac7e6-1024x576.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/30172650/d0074386-30b4e6ab-4034d650-fea5b327-1024x576.jpg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ],
-        "image_readings": [],
-        "activity": {
-          "kind": "live",
-          "state": "ready",
-          "title_zh": "ANISAMA FUKUOKA 2027：MyGO!!!!!与Ave Mujica分日出演",
-          "summary_zh": "2027年3月13、14日在福冈みずほPayPayドーム福岡举行。MyGO!!!!!于3月13日出演，Ave Mujica于3月14日出演；不能据此认为两组都参加两天。该出演公告未载票价、开演时间或报名方式，须另查音乐节官网。",
-          "source_hash": "ba92ffac9f5088fe2600c9222814e6de5c6baacbb95a50b83cae0ec676438d05",
-          "model": "source-reviewed",
-          "reason": "正文日期、地点及规则证据通过校验",
-          "rules": [
-            {
-              "title": "分日出演",
-              "text_zh": "MyGO!!!!!出演2027年3月13日（周六），Ave Mujica出演3月14日（周日）；两日地点均为福冈みずほPayPayドーム福岡。",
-              "evidence_ja": "日程\n2027年3月13日(土)・14日(日)\n3月13日(土)にMyGO!!!!!が出演！\n3月14日(日)にAve Mujicaが出演！\n出演アーティスト情報\n会場\nみずほPayPayドーム福岡"
-            },
-            {
-              "title": "官方后续信息入口",
-              "text_zh": "出演公告列出的音乐节官网为 https://anisama.tv/2027/fukuoka/。此页没有公布具体票务或入场条件，未知信息保持未公布。",
-              "evidence_ja": "「ANISAMA FUKUOKA 2027」公式サイト\nhttps://anisama.tv/2027/fukuoka/"
             }
           ]
         }
@@ -36205,15 +36477,15 @@
       }
     ],
     "monitoring": {
-      "checked_at": "2026-12-17T14:27:31.140Z",
+      "checked_at": "2026-12-18T14:10:09.219Z",
       "sources": [
         {
           "id": "bang-dream-live",
           "name": "BanG Dream! Live / Event",
           "url": "https://bang-dream.com/events/",
           "state": "success",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 1,
           "discovered": 1,
           "deferred": 0,
@@ -36225,8 +36497,8 @@
           "name": "BanG Dream! 新闻",
           "url": "https://bang-dream.com/news/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36238,8 +36510,8 @@
           "name": "Bushiroad Creative",
           "url": "https://bushiroad-creative.com/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36251,7 +36523,7 @@
           "name": "虹咲官网新闻",
           "url": "https://www.lovelive-anime.jp/nijigasaki/topics.php",
           "state": "blocked",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36266,8 +36538,8 @@
           "name": "少女歌剧新闻",
           "url": "https://revuestarlight.com/news/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36292,8 +36564,8 @@
           "name": "SWEETS PARADISE",
           "url": "https://www.sweets-paradise.jp/collaboration/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36305,8 +36577,8 @@
           "name": "少女歌剧 Live / Event",
           "url": "https://revuestarlight.com/event/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36318,33 +36590,35 @@
           "name": "Aqours · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/uranohoshi/topics.php",
           "state": "partial",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 1,
-          "discovered": 1,
+          "pages": 2,
+          "discovered": 2,
           "deferred": 0,
-          "retained": 7,
+          "retained": 8,
           "issues": []
         },
         {
           "id": "muse-official",
           "name": "μ's · 新闻与演出",
           "url": "https://www.lovelive-anime.jp/otonokizaka/topics.php",
-          "state": "partial",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "state": "blocked",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 1,
-          "discovered": 1,
+          "pages": 0,
+          "discovered": 0,
           "deferred": 0,
-          "retained": 4,
-          "issues": []
+          "retained": 5,
+          "issues": [
+            "访问规则未通过核实，已停止采集。"
+          ]
         },
         {
           "id": "ikizulive-official",
           "name": "人生不易部 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/lovehigh/news/",
           "state": "blocked",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36359,7 +36633,7 @@
           "name": "Love Live! 跨企划演出",
           "url": "https://www.lovelive-anime.jp/lovehigh/live/",
           "state": "blocked",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36373,26 +36647,28 @@
           "id": "hasunosora-official",
           "name": "莲之空 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/hasunosora/news/",
-          "state": "partial",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "state": "blocked",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 2,
-          "discovered": 2,
+          "pages": 0,
+          "discovered": 0,
           "deferred": 0,
-          "retained": 16,
-          "issues": []
+          "retained": 18,
+          "issues": [
+            "访问规则未通过核实，已停止采集。"
+          ]
         },
         {
           "id": "liella-official",
           "name": "Liella! · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/yuigaoka/topics/",
           "state": "partial",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 3,
-          "discovered": 3,
+          "pages": 2,
+          "discovered": 2,
           "deferred": 0,
-          "retained": 7,
+          "retained": 8,
           "issues": []
         },
         {
@@ -36400,8 +36676,8 @@
           "name": "学园偶像大师 · 官方巡演",
           "url": "https://idolmaster-official.jp/live_event/gkmas_livetour_shirube/",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36413,8 +36689,8 @@
           "name": "学园偶像大师 · 厂牌新闻",
           "url": "https://gakuen-label.idolmaster-official.jp/news",
           "state": "empty",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
-          "last_success_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_success_at": "2026-12-18T14:10:09.219Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36426,7 +36702,7 @@
           "name": "学园偶像大师 · 综合门户新闻",
           "url": "https://idolmaster-official.jp/news?page_index=1",
           "state": "blocked",
-          "last_attempt_at": "2026-12-17T14:27:31.140Z",
+          "last_attempt_at": "2026-12-18T14:10:09.219Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36438,6 +36714,12 @@
         }
       ],
       "unread_announcement_ids": [
+        "40c6ddaa6abc1a643eb34d87",
+        "4371aac534567e8936121e18",
+        "96600561b2475fe46ffe0bb1",
+        "a5e9defd7d5ca1aabf57b719",
+        "c58c254d1315d3dcd650bbb5",
+        "81848aee066a35252bcb295f",
         "c09a0d4615311cd599a17596",
         "67f9299edc54ad47e9153bc1",
         "a86ac7299ac07946c73d4342",
@@ -36494,7 +36776,6 @@
         "a4047cd6c06d1a1fdc013003",
         "34c32074e759e14aaf4b918c",
         "9460e5aab33ea832d78b1290",
-        "1c1071d3e690470ee88cc8a1",
         "5967750a617af6af7a547eb7",
         "96f2d29dd4fe37bfdd690843",
         "48935219a39829fb3413729e",
