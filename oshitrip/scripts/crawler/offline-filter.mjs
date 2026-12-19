@@ -19,6 +19,9 @@ export function classifyOffline(title, body = '') {
   // A CD announcement matters here only when its text explicitly links a ticket
   // application to a physical show. A merchandise prize lottery is not a ticket.
   if (ticket.test(title) && live.test(body) && /会場|公演|ツアー/.test(body) && /チケット|先行抽選|申込券/.test(body)) return 'live';
+  // A single/album release event is a physical show when the body ties buying
+  // the CD to a lottery application for a venue event; plain CD sales stay out.
+  if (/(?:リリース|発売記念)イベント/.test(title) && /イベント参加抽選|応募券|申込券/.test(body) && /会場/.test(body)) return 'live';
   if (sales.test(title)) return null;
   if (/コラボ|イベント|開催/.test(title) && /会場|店舗|店頭|入場|開催場所|開催店舗/.test(body)) return 'offline';
   return null;

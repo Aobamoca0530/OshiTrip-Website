@@ -91,6 +91,8 @@ describe('expanded official project sources', () => {
     expect(classifyOffline('蓮ノ空 カラオケの鉄人')).toBe('offline');
     expect(classifyOffline('初星学園 LIVE TOUR Single「修楽旅行」発売決定！')).toBeNull();
     expect(classifyOffline('Roselia 10th Anniversary Best Album「Lehre der Rose」リリース記念ライブ')).toBe('live');
+    expect(classifyOffline('ニューシングル　リリースイベント開催決定！','会場：東京・都内某所 イベント参加応募券 イベント参加抽選')).toBe('live');
+    expect(classifyOffline('ニューシングル　リリースイベント開催決定！','オンライン通販のみ')).toBeNull();
     expect(classifyAnnouncement({id:'muse-official'},{title:'4DX上映',body_text:'全劇場の上映が終了いたしました。',source_url:'https://www.lovelive-anime.jp/otonokizaka/event/lovelive4dx/'})).toBeNull();
     expect(classifyAnnouncement({id:'gakuen-idolmaster-portal'},{title:'学マス生配信 お知らせまとめ',body_text:'全国のローソンで学マスとのコラボキャンペーン',source_url:'https://idolmaster-official.jp/news/01_20075'})).toBe('offline');
     expect(classifyAnnouncement({id:'gakuen-idolmaster-portal'},{title:'学マス生配信 お知らせまとめ',body_text:'ゲーム内のガシャと新曲を公開',source_url:'https://idolmaster-official.jp/news/01_20075'})).toBeNull();
