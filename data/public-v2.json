@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "dde38716f967c87aff756f4e1f48b67fae76a828d8e375664d0ddc43178416cc",
-  "publishedAt": "2026-12-19T14:08:59.648Z",
+  "revision": "e8ec4ada0a7e99efe667a576b65d911d9e1e187ad6ac22bcf720dfd920042457",
+  "publishedAt": "2026-12-19T14:13:20.532Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25508,6 +25508,18 @@
         "last_seen_at": "2026-12-19T14:03:00.000Z",
         "changed_at": "2026-12-19T14:03:00.000Z",
         "content_hash": "db3aa1fb1bc2f56d9e5c5876c5afe02a17191de7827b445e23ddc062b7c899e0",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "9d96e2fc4c6b5e335a4c1ef6",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6961",
+        "title": "蓮ノ空女学院スクールアイドルクラブ ニューシングル　リリースイベント開催決定！",
+        "first_seen_at": "2026-12-19T14:02:00.000Z",
+        "last_seen_at": "2026-12-19T14:02:00.000Z",
+        "changed_at": "2026-12-19T14:02:00.000Z",
+        "content_hash": "ca9c2deefd2207d75e0a2cc252423ac0044cd8ec7bf6646a0cc532700e52d642",
         "related_event_ids": [],
         "images": []
       },
