@@ -1,7 +1,7 @@
 {
   "formatVersion": 4,
-  "revision": "82b2420a1d579039fd83216272dc9100b96ee42c4377de06eea7406199991596",
-  "publishedAt": "2026-12-18T14:13:30.783Z",
+  "revision": "a0a8983458f4fe97eecc47965d4449e38b899976cf9ac1f00280ed88918feb5e",
+  "publishedAt": "2026-12-19T14:08:59.648Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25488,6 +25488,64 @@
     ],
     "announcements": [
       {
+        "id": "07566f4b43ae4f9bb41faf26",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6963",
+        "title": "蓮ノ空女学院スクールアイドルクラブ×豊島園 庭の湯　コラボが開催決定！",
+        "first_seen_at": "2026-12-19T14:04:00.000Z",
+        "last_seen_at": "2026-12-19T14:04:00.000Z",
+        "changed_at": "2026-12-19T14:04:00.000Z",
+        "content_hash": "5ccaed4f03a447114bbdb1564813f3017fb937fd56b05f75a8c57c814794c08e",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "莲之空女学院学园偶像俱乐部×豊島園 庭の湯 联动（2027年1月29日–2月28日，详情待公布）",
+          "summary_zh": "标题公布莲之空女学院学园偶像俱乐部与豊島園 庭の湯的联动决定举办，举办期间为2027年1月29日（周五）至2月28日（周日），详情日后发表。正文未写联动内容、价格与预约方式，故保留待核、不生成确定场馆；不能据此认定无需预约。",
+          "source_hash": "06a8c728408aa5d164e936417d1736b20f1fab8ba86b3e16938949931d2ba470",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；标题中的联动对象和举办期间均正确保留；正文明确详情日后发表，候选译文未推断联动内容、价格或预约方式，并以 uncertain=true、venues=[] 保留待核，处理正确。",
+          "rules": [
+            {
+              "title": "举办期间与详情",
+              "text_zh": "举办期间为2027年1月29日（周五）至2月28日（周日）；详情日后发表，正文未写联动内容、价格与预约方式。",
+              "evidence_ja": "開催期間：2027年1月29日（金）～2月28日（日）\n詳細は後日発表いたします！"
+            }
+          ]
+        }
+      },
+      {
+        "id": "2b73902e07648a79e2e6fcf3",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6964",
+        "title": "ディッパーダンコラボ開催が決定！",
+        "first_seen_at": "2026-12-19T14:03:00.000Z",
+        "last_seen_at": "2026-12-19T14:03:00.000Z",
+        "changed_at": "2026-12-19T14:03:00.000Z",
+        "content_hash": "db3aa1fb1bc2f56d9e5c5876c5afe02a17191de7827b445e23ddc062b7c899e0",
+        "related_event_ids": [],
+        "images": [],
+        "image_readings": [],
+        "activity": {
+          "kind": "offline",
+          "state": "needs_review",
+          "title_zh": "莲之空女学院学园偶像俱乐部×ディッパーダン 联动（2027年1月15日–2月14日，门店待核）",
+          "summary_zh": "莲之空女学院学园偶像俱乐部与ディッパーダン的联动决定举办，举办期间为2027年1月15日（周五）至2月14日（周日）。正文未写实施门店、菜单、价格与预约方式，只给出联动详情页链接，故保留待核、不生成确定场馆；不能据此认定无需预约或有库存。",
+          "source_hash": "65ba0e98186dff8c901b26f20aa89fd86c8687fbff6ea683fc758a87db10fd44",
+          "model": "source-reviewed",
+          "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；举办期间与原文相符；正文未公布实施门店和预约方式，候选译文保留待核且未推断城市、场馆或无需预约，处理正确。",
+          "rules": [
+            {
+              "title": "举办期间与详情入口",
+              "text_zh": "举办期间为2027年1月15日（周五）至2月14日（周日）；详情见正文给出的ディッパーダン联动页链接，正文未写实施门店、菜单、价格与预约方式。",
+              "evidence_ja": "蓮ノ空女学院スクールアイドルクラブ×ディッパーダン　コラボ開催が決定！\n開催期間：2027年1月15日（金）～2月14日（日）\n詳細はこちら！\nhttps://www.dipperdan.co.jp/collaboration/2027_lovelive_hasunosora/"
+            }
+          ]
+        }
+      },
+      {
         "id": "08c563097ce88b6f96cd6289",
         "source_id": "liella-official",
         "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
@@ -36477,19 +36535,19 @@
       }
     ],
     "monitoring": {
-      "checked_at": "2026-12-18T14:10:09.219Z",
+      "checked_at": "2026-12-19T14:06:19.551Z",
       "sources": [
         {
           "id": "bang-dream-live",
           "name": "BanG Dream! Live / Event",
           "url": "https://bang-dream.com/events/",
-          "state": "success",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
-          "pages": 1,
-          "discovered": 1,
+          "state": "empty",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
+          "pages": 0,
+          "discovered": 0,
           "deferred": 0,
-          "retained": 43,
+          "retained": 44,
           "issues": []
         },
         {
@@ -36497,8 +36555,8 @@
           "name": "BanG Dream! 新闻",
           "url": "https://bang-dream.com/news/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36510,8 +36568,8 @@
           "name": "Bushiroad Creative",
           "url": "https://bushiroad-creative.com/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36523,7 +36581,7 @@
           "name": "虹咲官网新闻",
           "url": "https://www.lovelive-anime.jp/nijigasaki/topics.php",
           "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36538,8 +36596,8 @@
           "name": "少女歌剧新闻",
           "url": "https://revuestarlight.com/news/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36564,8 +36622,8 @@
           "name": "SWEETS PARADISE",
           "url": "https://www.sweets-paradise.jp/collaboration/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36577,8 +36635,8 @@
           "name": "少女歌剧 Live / Event",
           "url": "https://revuestarlight.com/event/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36589,21 +36647,23 @@
           "id": "aqours-official",
           "name": "Aqours · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/uranohoshi/topics.php",
-          "state": "partial",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "state": "blocked",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 2,
-          "discovered": 2,
+          "pages": 0,
+          "discovered": 0,
           "deferred": 0,
-          "retained": 8,
-          "issues": []
+          "retained": 10,
+          "issues": [
+            "访问规则未通过核实，已停止采集。"
+          ]
         },
         {
           "id": "muse-official",
           "name": "μ's · 新闻与演出",
           "url": "https://www.lovelive-anime.jp/otonokizaka/topics.php",
           "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36618,7 +36678,7 @@
           "name": "人生不易部 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/lovehigh/news/",
           "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36633,7 +36693,7 @@
           "name": "Love Live! 跨企划演出",
           "url": "https://www.lovelive-anime.jp/lovehigh/live/",
           "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36647,37 +36707,37 @@
           "id": "hasunosora-official",
           "name": "莲之空 · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/hasunosora/news/",
-          "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "state": "partial",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 0,
-          "discovered": 0,
+          "pages": 3,
+          "discovered": 3,
           "deferred": 0,
           "retained": 18,
-          "issues": [
-            "访问规则未通过核实，已停止采集。"
-          ]
+          "issues": []
         },
         {
           "id": "liella-official",
           "name": "Liella! · 新闻与 Live",
           "url": "https://www.lovelive-anime.jp/yuigaoka/topics/",
-          "state": "partial",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "state": "blocked",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
-          "pages": 2,
-          "discovered": 2,
+          "pages": 0,
+          "discovered": 0,
           "deferred": 0,
-          "retained": 8,
-          "issues": []
+          "retained": 10,
+          "issues": [
+            "访问规则未通过核实，已停止采集。"
+          ]
         },
         {
           "id": "gakuen-idolmaster-live",
           "name": "学园偶像大师 · 官方巡演",
           "url": "https://idolmaster-official.jp/live_event/gkmas_livetour_shirube/",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36689,8 +36749,8 @@
           "name": "学园偶像大师 · 厂牌新闻",
           "url": "https://gakuen-label.idolmaster-official.jp/news",
           "state": "empty",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
-          "last_success_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
+          "last_success_at": "2026-12-19T14:06:19.551Z",
           "pages": 0,
           "discovered": 0,
           "deferred": 0,
@@ -36702,7 +36762,7 @@
           "name": "学园偶像大师 · 综合门户新闻",
           "url": "https://idolmaster-official.jp/news?page_index=1",
           "state": "blocked",
-          "last_attempt_at": "2026-12-18T14:10:09.219Z",
+          "last_attempt_at": "2026-12-19T14:06:19.551Z",
           "last_success_at": "2026-11-16T16:07:56.885Z",
           "pages": 0,
           "discovered": 0,
@@ -36714,6 +36774,11 @@
         }
       ],
       "unread_announcement_ids": [
+        "08c563097ce88b6f96cd6289",
+        "46d20662094be40c62697e4a",
+        "564358b45f6a45473ea5e02c",
+        "95a2f4396d646ba5be08f9c8",
+        "1c1071d3e690470ee88cc8a1",
         "40c6ddaa6abc1a643eb34d87",
         "4371aac534567e8936121e18",
         "96600561b2475fe46ffe0bb1",

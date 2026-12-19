@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "603bcf69fac1612540a02626d9b590c02999212c4e5acc8c3bf781adb5fa1e55",
-  "publishedAt": "2026-12-18T14:13:30.783Z",
+  "revision": "dde38716f967c87aff756f4e1f48b67fae76a828d8e375664d0ddc43178416cc",
+  "publishedAt": "2026-12-19T14:08:59.648Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -25487,6 +25487,30 @@
       }
     ],
     "announcements": [
+      {
+        "id": "07566f4b43ae4f9bb41faf26",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6963",
+        "title": "蓮ノ空女学院スクールアイドルクラブ×豊島園 庭の湯　コラボが開催決定！",
+        "first_seen_at": "2026-12-19T14:04:00.000Z",
+        "last_seen_at": "2026-12-19T14:04:00.000Z",
+        "changed_at": "2026-12-19T14:04:00.000Z",
+        "content_hash": "5ccaed4f03a447114bbdb1564813f3017fb937fd56b05f75a8c57c814794c08e",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "2b73902e07648a79e2e6fcf3",
+        "source_id": "hasunosora-official",
+        "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6964",
+        "title": "ディッパーダンコラボ開催が決定！",
+        "first_seen_at": "2026-12-19T14:03:00.000Z",
+        "last_seen_at": "2026-12-19T14:03:00.000Z",
+        "changed_at": "2026-12-19T14:03:00.000Z",
+        "content_hash": "db3aa1fb1bc2f56d9e5c5876c5afe02a17191de7827b445e23ddc062b7c899e0",
+        "related_event_ids": [],
+        "images": []
+      },
       {
         "id": "08c563097ce88b6f96cd6289",
         "source_id": "liella-official",

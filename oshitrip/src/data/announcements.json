@@ -1,5 +1,75 @@
 [
   {
+    "id": "07566f4b43ae4f9bb41faf26",
+    "source_id": "hasunosora-official",
+    "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6963",
+    "title": "蓮ノ空女学院スクールアイドルクラブ×豊島園 庭の湯　コラボが開催決定！",
+    "first_seen_at": "2026-12-19T14:04:00.000Z",
+    "last_seen_at": "2026-12-19T14:04:00.000Z",
+    "changed_at": "2026-12-19T14:04:00.000Z",
+    "content_hash": "5ccaed4f03a447114bbdb1564813f3017fb937fd56b05f75a8c57c814794c08e",
+    "related_event_ids": [],
+    "images": [],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "莲之空女学院学园偶像俱乐部×豊島園 庭の湯 联动（2027年1月29日–2月28日，详情待公布）",
+      "summary_zh": "标题公布莲之空女学院学园偶像俱乐部与豊島園 庭の湯的联动决定举办，举办期间为2027年1月29日（周五）至2月28日（周日），详情日后发表。正文未写联动内容、价格与预约方式，故保留待核、不生成确定场馆；不能据此认定无需预约。",
+      "rules": [
+        {
+          "title": "举办期间与详情",
+          "text_zh": "举办期间为2027年1月29日（周五）至2月28日（周日）；详情日后发表，正文未写联动内容、价格与预约方式。",
+          "evidence_ja": "開催期間：2027年1月29日（金）～2月28日（日）\n詳細は後日発表いたします！"
+        }
+      ],
+      "source_hash": "06a8c728408aa5d164e936417d1736b20f1fab8ba86b3e16938949931d2ba470",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；标题中的联动对象和举办期间均正确保留；正文明确详情日后发表，候选译文未推断联动内容、价格或预约方式，并以 uncertain=true、venues=[] 保留待核，处理正确。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "标题中的联动对象和举办期间均正确保留；正文明确详情日后发表，候选译文未推断联动内容、价格或预约方式，并以 uncertain=true、venues=[] 保留待核，处理正确。"
+      }
+    },
+    "image_readings": []
+  },
+  {
+    "id": "2b73902e07648a79e2e6fcf3",
+    "source_id": "hasunosora-official",
+    "source_url": "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6964",
+    "title": "ディッパーダンコラボ開催が決定！",
+    "first_seen_at": "2026-12-19T14:03:00.000Z",
+    "last_seen_at": "2026-12-19T14:03:00.000Z",
+    "changed_at": "2026-12-19T14:03:00.000Z",
+    "content_hash": "db3aa1fb1bc2f56d9e5c5876c5afe02a17191de7827b445e23ddc062b7c899e0",
+    "related_event_ids": [],
+    "images": [],
+    "activity": {
+      "kind": "offline",
+      "state": "needs_review",
+      "title_zh": "莲之空女学院学园偶像俱乐部×ディッパーダン 联动（2027年1月15日–2月14日，门店待核）",
+      "summary_zh": "莲之空女学院学园偶像俱乐部与ディッパーダン的联动决定举办，举办期间为2027年1月15日（周五）至2月14日（周日）。正文未写实施门店、菜单、价格与预约方式，只给出联动详情页链接，故保留待核、不生成确定场馆；不能据此认定无需预约或有库存。",
+      "rules": [
+        {
+          "title": "举办期间与详情入口",
+          "text_zh": "举办期间为2027年1月15日（周五）至2月14日（周日）；详情见正文给出的ディッパーダン联动页链接，正文未写实施门店、菜单、价格与预约方式。",
+          "evidence_ja": "蓮ノ空女学院スクールアイドルクラブ×ディッパーダン　コラボ開催が決定！\n開催期間：2027年1月15日（金）～2月14日（日）\n詳細はこちら！\nhttps://www.dipperdan.co.jp/collaboration/2027_lovelive_hasunosora/"
+        }
+      ],
+      "source_hash": "65ba0e98186dff8c901b26f20aa89fd86c8687fbff6ea683fc758a87db10fd44",
+      "model": "source-reviewed",
+      "reason": "复核仍标记有未确定信息；缺少对应场馆的完整日期原句，暂不用于行程匹配；举办期间与原文相符；正文未公布实施门店和预约方式，候选译文保留待核且未推断城市、场馆或无需预约，处理正确。",
+      "review": {
+        "state": "approved",
+        "provider": "manual",
+        "model": "source-reviewed",
+        "reason": "举办期间与原文相符；正文未公布实施门店和预约方式，候选译文保留待核且未推断城市、场馆或无需预约，处理正确。"
+      }
+    },
+    "image_readings": []
+  },
+  {
     "id": "08c563097ce88b6f96cd6289",
     "source_id": "liella-official",
     "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6921",
