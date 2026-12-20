@@ -12589,5 +12589,184 @@
       ]
     },
     "reviewed_at": "2026-12-19T14:08:49.000Z"
+  },
+  "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6706": {
+    "source_hash": "f5d82f7c1f6cdadb7cab489e5269cc35506fbf873ea73c99b7261a3bfab1940a",
+    "reading": {
+      "offline": false,
+      "kind": "offline",
+      "uncertain": false,
+      "title_zh": "莲之空106期出道单曲「BRIGHTEN UP!」店铺特典设计公开（非线下）",
+      "summary_zh": "公告公开106期出道单曲「BRIGHTEN UP!」的店铺特典设计，正文所读行只写发售日2026年12月30日、品番LACM-24838与价格2,200日元（含税），未写现场活动，故不作为线下活动收录。",
+      "category": "其他联动",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "rules": [
+        {
+          "title": "发售信息",
+          "text_zh": "发售日2026年12月30日，品番LACM-24838，价格2,200日元（含10%税）／2,000日元（未税）。",
+          "evidence_ja": "発売日：2026年12月30日(水)\n品番：LACM-24838\n価格：2,200円（10％税込）／2,000円（税抜）"
+        }
+      ],
+      "venues": [],
+      "booking": {
+        "method": "尚未公布",
+        "opens_at": null,
+        "closes_at": null,
+        "evidence_ja": "",
+        "note_zh": "正文未公布现场活动与预约方式，不能认定可到场参加。",
+        "applies_to_all_venues": true
+      },
+      "cancelled": false
+    },
+    "review": {
+      "approved": true,
+      "reason": "正文仅为单曲店铺特典设计公开与发售信息，未写现场活动；候选译文正确标为非线下、venues为空，未将发售日混淆为活动日，也未推断年份以外的日期、场地或城市。",
+      "evidence_ja": [
+        "蓮ノ空女学院スクールアイドルクラブ 106期デビューシングル「BRIGHTEN UP!」の店舗特典デザインを公開！",
+        "発売日：2026年12月30日(水)"
+      ]
+    },
+    "reviewed_at": "2026-12-20T14:18:06.000Z"
+  },
+  "https://www.lovelive-anime.jp/hasunosora/news/detail.php?p=01_6965": {
+    "source_hash": "814f5dfa658ca3561d05402dd243a04ff6193e4c1c90d293ace1c5f47fe28569",
+    "reading": {
+      "offline": false,
+      "kind": "offline",
+      "uncertain": false,
+      "title_zh": "TV动画莲之空新PV「ストーリーティザー」与配信信息公开、特番放送决定（非线下）",
+      "summary_zh": "公告为TV动画新PV与配信信息公开及特番放送决定，正文所读行未写现场活动，故不作为线下活动收录。",
+      "category": "其他联动",
+      "franchise_ids": [
+        "lovelive",
+        "hasunosora"
+      ],
+      "rules": [
+        {
+          "title": "公告内容",
+          "text_zh": "公开新PV「ストーリーティザー」与配信信息，并决定放送特番。",
+          "evidence_ja": "TVアニメ『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』 新PV「ストーリーティザー」＆配信情報を公開！ さらに、特番の放送が決定！"
+        }
+      ],
+      "venues": [],
+      "booking": {
+        "method": "尚未公布",
+        "opens_at": null,
+        "closes_at": null,
+        "evidence_ja": "",
+        "note_zh": "正文未公布现场活动与预约方式，不能认定可到场参加。",
+        "applies_to_all_venues": true
+      },
+      "cancelled": false
+    },
+    "review": {
+      "approved": true,
+      "reason": "正文仅为TV动画新PV、配信信息与特番放送决定，未写现场活动；候选译文正确标为非线下、venues为空，未推断日期、场地、城市或预约方式。",
+      "evidence_ja": [
+        "TVアニメ『ラブライブ！蓮ノ空女学院スクールアイドルクラブ』 新PV「ストーリーティザー」＆配信情報を公開！ さらに、特番の放送が決定！"
+      ]
+    },
+    "reviewed_at": "2026-12-20T14:18:06.000Z"
+  },
+  "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6949": {
+    "source_hash": "e8a7998f1474e022fdb9757defab224042010b6cc6437ea64ed79ead2fe823d0",
+    "reading": {
+      "offline": false,
+      "kind": "offline",
+      "uncertain": false,
+      "title_zh": "12月26日FM AICHI「IN OUR NIGHT」伊達さゆり、青山なぎさ留言出演（广播，非线下）",
+      "summary_zh": "伊達さゆり与青山なぎさ在FM AICHI节目「IN OUR NIGHT」留言出演，放送时间为12月26日20:30至21:00；正文未写年份与现场参加方式，属于广播节目，不作为线下活动收录。",
+      "category": "音乐和声优活动",
+      "franchise_ids": [
+        "lovelive",
+        "liella"
+      ],
+      "rules": [
+        {
+          "title": "放送时间",
+          "text_zh": "放送局FMAICHI，放送时间12月26日（周六）20:30至21:00，正文未写年份。",
+          "evidence_ja": "【放送局】FMAICHI\n【放送日時】12/26(土)20:30～21:00"
+        },
+        {
+          "title": "出演者",
+          "text_zh": "出演为伊達さゆり（澁谷かのん役）、青山なぎさ（葉月 恋役），为留言出演。",
+          "evidence_ja": "FM AICHI『IN OUR NIGHT』に、伊達さゆり、青山なぎさがコメント出演いたします！\n【番組名】IN OUR NIGHT\n【放送局】FMAICHI\n【放送日時】12/26(土)20:30～21:00\n【出演】伊達さゆり（澁谷かのん役）、青山なぎさ（葉月 恋役）"
+        }
+      ],
+      "venues": [],
+      "booking": {
+        "method": "尚未公布",
+        "opens_at": null,
+        "closes_at": null,
+        "evidence_ja": "",
+        "note_zh": "广播节目，正文未公布现场参加与预约方式，不能认定可到场参加。",
+        "applies_to_all_venues": true
+      },
+      "cancelled": false
+    },
+    "review": {
+      "approved": true,
+      "reason": "正文为FM广播节目的留言出演与放送时间，未写现场参加方式；候选译文正确标为非线下、venues为空，并明确正文未写年份，未推断年份、场地或城市。",
+      "evidence_ja": [
+        "FM AICHI『IN OUR NIGHT』に、伊達さゆり、青山なぎさがコメント出演いたします！",
+        "【放送日時】12/26(土)20:30～21:00"
+      ]
+    },
+    "reviewed_at": "2026-12-20T14:18:06.000Z"
+  },
+  "https://idolmaster-official.jp/news/01_20659": {
+    "source_hash": "7a87cc39c4bd0cf379e4135f4aa95b3aa8669902f46099ec9f5346eb829b8997",
+    "reading": {
+      "offline": true,
+      "kind": "live",
+      "uncertain": true,
+      "title_zh": "氷渡香名江1st Single「メタモルフォーゼ」发售纪念活动报名12月20日截止（场馆日期待核）",
+      "summary_zh": "公告提醒氷渡香名江1st Single「メタモルフォーゼ」发售纪念活动报名于12月20日（周日）截止，在アニメイト购买附报名序列号，另有签名插画板抽选赠送活动与各店特典。正文所读行未写活动日期、场馆与报名时刻，故保留待核、不生成确定场馆；不能据此认定可入场或有余票。",
+      "category": "音乐和声优活动",
+      "franchise_ids": [
+        "idolmaster",
+        "gakuen-idolmaster"
+      ],
+      "rules": [
+        {
+          "title": "报名截止",
+          "text_zh": "发售纪念活动报名截至12月20日（周日），正文未写截止时刻与年份以外的活动日期。",
+          "evidence_ja": "氷渡香名江 1st Single「メタモルフォーゼ」リリース記念イベントの申し込みは\n本日12月20日(日)まで！"
+        },
+        {
+          "title": "序列号与抽选赠送",
+          "text_zh": "在アニメイト购买附发售纪念活动报名序列号；另有可抽中签名插画板的抽选赠送活动，预约取货也计入对象。",
+          "evidence_ja": "アニメイトでのご購入でリリース記念イベントの申し込みシリアルが付属！ さらにサイン入りイラストパネルが当たる、抽選プレゼントキャンペーンも！\nさらに、予約引き取りも対象となる、抽選プレゼントキャンペーンの実施も決定！"
+        },
+        {
+          "title": "特典与期限",
+          "text_zh": "购买附各店原创特典；在アニメイト预约附序列号至12月20日（周日）为止，ASOBI STORE预约附手机尺寸贴纸也临近截止；特典送完即止。",
+          "evidence_ja": "📌アニメイトでのご予約でリリース記念イベントのシリアルが付属するのは、本日12/20（日）まで\n📌スマホサイズステッカーが付属する、ASOBI STOREでのご予約も間もなく締め切り\n※特典はなくなり次第終了となります"
+        }
+      ],
+      "venues": [],
+      "booking": {
+        "method": "尚未公布",
+        "opens_at": null,
+        "closes_at": null,
+        "evidence_ja": "本日12月20日(日)まで！",
+        "note_zh": "正文只写报名截至12月20日，未写截止时刻、活动日期与场馆，故报名方式与时刻保留尚未公布；不能据此认定可入场或有余票，详情查官方原文。",
+        "applies_to_all_venues": true
+      },
+      "cancelled": false
+    },
+    "review": {
+      "approved": true,
+      "reason": "候选译文与原文一致：仅确认发售纪念活动报名截至12月20日及アニメイト购买附报名序列号、抽选赠送与特典信息；原文未写活动日期、场馆、截止时刻，候选已标 uncertain=true、venues=[]、报名时刻为空，未推断年份、城市、结束日期或可入场状态，也未混淆商品与活动日期。",
+      "evidence_ja": [
+        "氷渡香名江 1st Single「メタモルフォーゼ」リリース記念イベントの申し込みは\n本日12月20日(日)まで！",
+        "アニメイトでのご購入でリリース記念イベントの申し込みシリアルが付属！ さらにサイン入りイラストパネルが当たる、抽選プレゼントキャンペーンも！",
+        "※特典はなくなり次第終了となります"
+      ]
+    },
+    "reviewed_at": "2026-12-20T14:18:06.000Z"
   }
 }
