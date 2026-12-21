@@ -96,6 +96,10 @@ describe('expanded official project sources', () => {
     expect(classifyAnnouncement({id:'muse-official'},{title:'4DX上映',body_text:'全劇場の上映が終了いたしました。',source_url:'https://www.lovelive-anime.jp/otonokizaka/event/lovelive4dx/'})).toBeNull();
     expect(classifyAnnouncement({id:'gakuen-idolmaster-portal'},{title:'学マス生配信 お知らせまとめ',body_text:'全国のローソンで学マスとのコラボキャンペーン',source_url:'https://idolmaster-official.jp/news/01_20075'})).toBe('offline');
     expect(classifyAnnouncement({id:'gakuen-idolmaster-portal'},{title:'学マス生配信 お知らせまとめ',body_text:'ゲーム内のガシャと新曲を公開',source_url:'https://idolmaster-official.jp/news/01_20075'})).toBeNull();
+    expect(classifyOffline('「THEキャラCAFÉ×ラブライブ！シリーズ」より新メニューのお知らせ')).toBe('offline');
+    expect(classifyOffline('コンテンツシードより新商品先行発売のご案内','■販売期間：2027年1月9日（土）～2027年1月24日（日）\n■販売店舗：原宿ゲーマーズ')).toBe('offline');
+    expect(classifyOffline('新商品先行発売のご案内','オンラインショップのみで販売')).toBeNull();
+    expect(classifyAnnouncement({id:'gakuen-idolmaster-portal'},{title:'学マス生配信 お知らせまとめ',body_text:'■コラボ店舗\n実施期間：2027年1月6日（水）～2027年1月26日（火）',source_url:'https://idolmaster-official.jp/news/01_20507'})).toBe('offline');
   });
   it('shares host cities and adds newly verified venue cities without duplicates',()=>{
     const choices=cityChoices([{venues:[{city:'沼津'},{city:'新潟'}]}]);

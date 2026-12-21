@@ -1,5 +1,5 @@
 // Headline is used for discovery; body evidence is checked again before publication.
-const physical = /POP[ -]?UP|ポップアップ|ポップストア|カフェ|\bCAFE\b|喫茶|キッチンカー|展示|衣裳展|パネル展|展覧|展出|展覽|展覧会|物販|出展|フェア|オンリーショップ|コラボショップ|巡回|舞台挨拶|上映|公開収録|お渡し会|サイン会|握手会|トークイベント|ファンミーティング|会場限定|店舗限定|アトレ|マルイ|ロフト|GiGO|モーリーファンタジー|STORE.*キャンペーン|コラボ.*(?:店舗|開催|ショップ)/i;
+const physical = /POP[ -]?UP|ポップアップ|ポップストア|カフェ|CAF[ÉE]|喫茶|キッチンカー|展示|衣裳展|パネル展|展覧|展出|展覽|展覧会|物販|出展|フェア|オンリーショップ|コラボショップ|巡回|舞台挨拶|上映|公開収録|お渡し会|サイン会|握手会|トークイベント|ファンミーティング|会場限定|店舗限定|アトレ|マルイ|ロフト|GiGO|モーリーファンタジー|STORE.*キャンペーン|コラボ.*(?:店舗|開催|ショップ)/i;
 const live = /\bLIVE\b|\bGIG\b|DJイベント|ライブ|コンサート|公演|舞台|ミュージカル|フェスティバル/i;
 const digital = /生配信|配信番組|ラジオ放送|ラジオ配信|放送情報|放送決定|デジタルリリース|プレイリスト|Pre-add|Pre-save|試聴|MV公開|ミュージックビデオ/i;
 const sales = /Blu[ -]?ray|ブルーレイ|DVD|CD|\b(?:single|album)\b|アルバム|シングル|通販|通信販売|受注販売|オンライン販売|グッズ.*(?:発売|販売)/i;
@@ -13,6 +13,9 @@ export function classifyOffline(title, body = '') {
   // Birthday menus can be categorized as goods by the official news site.
   // Require an actual store/address, not a mail-order birthday product.
   if (/バースデー.*メニュー|記念メニュー/.test(title) && /販売店舗|店名/.test(body) && /住所/.test(body)) return 'offline';
+  // A store pre-sale is physical only when the body names the selling store;
+  // an online-only pre-sale stays out.
+  if (/先行発売/.test(title) && /販売店舗/.test(body)) return 'offline';
   if (/カラオケ|スタンプラリー|マルシェ|地元愛まつり/.test(title)) return 'offline';
   if (/リリース記念(?:ライブ|公演)|発売記念(?:ライブ|公演)/.test(title) && !/配信|生放送/.test(title)) return 'live';
   if (live.test(title) && !sales.test(title) && !/配信|生放送/.test(title)) return 'live';
@@ -34,7 +37,7 @@ export function classifyAnnouncement(source, observation) {
   if (/全劇場の上映が終了/.test(body)) return null;
   // Broadcast recap articles can also announce real store campaigns and tickets.
   // Keep these mixed official roundups for review; pure streams remain excluded.
-  if (source.id === 'gakuen-idolmaster-portal' && /お知らせまとめ/.test(title) && /公式リセール|店頭(?:でも|と)|全国の[^。\n]{1,40}コラボ/.test(body)) return 'offline';
+  if (source.id === 'gakuen-idolmaster-portal' && /お知らせまとめ/.test(title) && /公式リセール|店頭(?:でも|と)|全国の[^。\n]{1,40}コラボ|POP UP SHOP|コラボ店舗/.test(body)) return 'offline';
   const kind = classifyOffline(title, body);
   if (kind) return kind;
   if (digital.test(title) || sales.test(title) || /開催報告|レポート|アーカイブ配信/.test(title)) return null;
