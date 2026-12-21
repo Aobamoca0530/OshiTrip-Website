@@ -1,7 +1,7 @@
 {
   "formatVersion": 2,
-  "revision": "e8ec4ada0a7e99efe667a576b65d911d9e1e187ad6ac22bcf720dfd920042457",
-  "publishedAt": "2026-12-19T14:13:20.532Z",
+  "revision": "5211cbccc061a52c1b89fa5144dc76f4fa9f9f162ddf4355cdcbce914f09c367",
+  "publishedAt": "2026-12-21T14:30:23.551Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -18914,6 +18914,177 @@
               "checked_at": "2026-12-18T14:09:00.000Z"
             }
           ]
+        },
+        {
+          "id": "auto-386122664a2f0408",
+          "slug": "official-386122664a2f0408",
+          "title_ja": "コンテンツシードより「ラブライブ！スーパースター!!」新商品先行発売のご案内",
+          "title_zh": "Liella!新商品在原宿Gamers先行发售",
+          "category": "其他联动",
+          "summary": "原宿ゲーマーズ先行发售使用Liella!成员居家服新绘Q版插画的商品：亚克力钥匙扣（全11种）、亚克力手机指环（全11种）、亚克力立牌（全11种）、马克杯（全1种）。销售期间2027年1月9日至1月24日，销售店铺为原宿ゲーマーズ。销售期间可能因库存情况未经预告变更，商品售完即止；先行发售结束后计划在Gamers线上商店销售。正文未公布价格与入店预约方式。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-386122664a2f0408-rule-0",
+              "kind": "参加",
+              "title": "销售期间与店铺",
+              "text_zh": "销售期间2027年1月9日至1月24日，销售店铺原宿ゲーマーズ；商品为亚克力钥匙扣（全11种）、亚克力手机指环（全11种）、亚克力立牌（全11种）、马克杯（全1种）。",
+              "evidence_ja": "■販売期間：2027年1月9日（土）～2027年1月24日（日）\n■販売店舗：原宿ゲーマーズ\n■販売商品：アクリルキーホルダー（全11種）／アクリルスマホリング（全11種）／アクリルスタンド（全11種）／マグカップ（全1種）",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6958",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-21"
+            },
+            {
+              "id": "auto-386122664a2f0408-rule-1",
+              "kind": "参加",
+              "title": "注意事项",
+              "text_zh": "销售期间可能因库存情况未经预告变更；先行发售结束后计划在Gamers线上商店销售；商品售完即止。",
+              "evidence_ja": "※販売期間は在庫状況により予告なく変更となる場合があります。\n※先行発売終了後、ゲーマーズオンラインショップでの販売を予定しております。\n※商品はなくなり次第終了となります。",
+              "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6958",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-21"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文未公布入店预约、整理券或受理时刻，不能认定无需预约或现场有库存；到店前请确认店铺最新通知。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-21T14:12:00.000Z",
+          "updated_at": "2026-12-21T14:12:00.000Z",
+          "franchise_ids": [
+            "liella"
+          ],
+          "venues": [
+            {
+              "id": "auto-386122664a2f0408-venue-55211742df",
+              "city": "东京",
+              "name": "原宿ゲーマーズ",
+              "address": null,
+              "start_date": "2027-01-09",
+              "end_date": "2027-01-24",
+              "rounds": [
+                {
+                  "id": "auto-386122664a2f0408-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6958",
+                  "note": "正文未公布入店预约、整理券或受理时刻，不能认定无需预约或现场有库存；到店前请确认店铺最新通知。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-386122664a2f0408-source",
+              "url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6958",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-21T14:12:00.000Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-4a35256c6ac4e98f",
+          "slug": "official-4a35256c6ac4e98f",
+          "title_ja": "「THEキャラCAFÉ×ラブライブ！シリーズ」より新メニューのお知らせ",
+          "title_zh": "THEキャラCAFÉ×Love Live! Series 新菜单",
+          "category": "联动咖啡厅",
+          "summary": "THEキャラCAFÉ スタンド池袋推出以Love Live! Series角色为主题的新菜单，期间为2027年1月15日至2月11日，场所为THEキャラCAFÉ スタンド（东京都丰岛区东池袋1-32-5 大塚ビル1F），营业时间10:30至19:00，休息日不定。菜单详情见公告下文与预约页面，正文未列菜单品名与价格；预约需LivePocket会员注册，正文未写预约方式类型与受理时刻。店内仅支持无现金支付（信用卡、电子货币、二维码支付），不能使用现金。",
+          "image": null,
+          "gallery": [],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-4a35256c6ac4e98f-rule-0",
+              "kind": "参加",
+              "title": "期间与场所",
+              "text_zh": "期间2027年1月15日至2月11日，场所THEキャラCAFÉ スタンド；地址东京都丰岛区东池袋1-32-5 大塚ビル1F，营业时间10:30至19:00，休息日不定。",
+              "evidence_ja": "■期間\n2027年1月15日(金)～2月11日(木・祝)\n■場所\nTHEキャラCAFÉ スタンド",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-21"
+            },
+            {
+              "id": "auto-4a35256c6ac4e98f-rule-1",
+              "kind": "参加",
+              "title": "预约",
+              "text_zh": "详情与预约见公告所链预约页面；预约需LivePocket会员注册，详情请查预约页面。正文未写预约是先着还是抽选，也未写受理开始与截止时刻，不能据此认定无需预约或正在受理。",
+              "evidence_ja": "■詳細・ご予約はこちら\n※ご予約にはLivePocketの会員登録が必要です。\n※詳細は上記の予約ページをご確認ください。",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-21"
+            },
+            {
+              "id": "auto-4a35256c6ac4e98f-rule-2",
+              "kind": "参加",
+              "title": "支付方式",
+              "text_zh": "仅支持无现金支付，不能使用现金；可用信用卡、电子货币、二维码支付。菜单可能未经预告变更，图片为示意图。",
+              "evidence_ja": "※お支払いはキャッシュレス決済のみとなります。現金はご利用いただけません。予めご了承ください。\n※ご利用可能決済：クレジットカード／電子マネー／QRコード決済",
+              "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-21"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "正文只给出详情与预约入口并说明预约需LivePocket会员注册，未公布预约方式类型（先着或抽选）与受理时刻；不能认定无需预约、正在受理或有余位，请查官方预约页面。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-21T14:08:00.000Z",
+          "updated_at": "2026-12-21T14:08:00.000Z",
+          "franchise_ids": [
+            "lovelive"
+          ],
+          "venues": [
+            {
+              "id": "auto-4a35256c6ac4e98f-venue-b4561f4716",
+              "city": "东京",
+              "name": "THEキャラCAFÉ スタンド",
+              "address": null,
+              "start_date": "2027-01-15",
+              "end_date": "2027-02-11",
+              "rounds": [
+                {
+                  "id": "auto-4a35256c6ac4e98f-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "unannounced",
+                  "opens_at": null,
+                  "closes_at": null,
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+                  "note": "正文只给出详情与预约入口并说明预约需LivePocket会员注册，未公布预约方式类型（先着或抽选）与受理时刻；不能认定无需预约、正在受理或有余位，请查官方预约页面。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-4a35256c6ac4e98f-source",
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-21T14:08:00.000Z"
+            }
+          ]
         }
       ]
     },
@@ -25487,6 +25658,46 @@
       }
     ],
     "announcements": [
+      {
+        "id": "bb7305d994cc29255066ad00",
+        "source_id": "gakuen-idolmaster-portal",
+        "source_url": "https://idolmaster-official.jp/news/01_20507",
+        "title": "【学マス】12/21 (月) 学マス生配信「初星学園HR ～2026年末も一度きりきりだもんねSP～」お知らせまとめ",
+        "first_seen_at": "2026-12-21T14:15:00.000Z",
+        "last_seen_at": "2026-12-21T14:15:00.000Z",
+        "changed_at": "2026-12-21T14:15:00.000Z",
+        "content_hash": "03d4e733e37a39be545362ba2a6e6eea4a14e76926f63df18d94652004d1719a",
+        "related_event_ids": [],
+        "images": []
+      },
+      {
+        "id": "386122664a2f0408473f87ec",
+        "source_id": "liella-official",
+        "source_url": "https://www.lovelive-anime.jp/yuigaoka/topics/detail.php?p=01_6958",
+        "title": "コンテンツシードより「ラブライブ！スーパースター!!」新商品先行発売のご案内",
+        "first_seen_at": "2026-12-21T14:12:00.000Z",
+        "last_seen_at": "2026-12-21T14:12:00.000Z",
+        "changed_at": "2026-12-21T14:12:00.000Z",
+        "content_hash": "bbf89524909a940be1bfeeb28b02e4f1416bd9cedccf92ecd20611e23b4480cd",
+        "related_event_ids": [
+          "auto-386122664a2f0408"
+        ],
+        "images": []
+      },
+      {
+        "id": "4a35256c6ac4e98fa2a75bc1",
+        "source_id": "nijigasaki-news",
+        "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6957",
+        "title": "「THEキャラCAFÉ×ラブライブ！シリーズ」より新メニューのお知らせ",
+        "first_seen_at": "2026-12-21T14:08:00.000Z",
+        "last_seen_at": "2026-12-21T14:08:00.000Z",
+        "changed_at": "2026-12-21T14:08:00.000Z",
+        "content_hash": "f4dab021d02549662ea75538403dc39ff0d30589d93f16921c7af726e2708dac",
+        "related_event_ids": [
+          "auto-4a35256c6ac4e98f"
+        ],
+        "images": []
+      },
       {
         "id": "07566f4b43ae4f9bb41faf26",
         "source_id": "hasunosora-official",
