@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-12-20",
+      "first_seen_on": "2026-12-21",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -1960,11 +1960,11 @@
       "projects": [
         "mygo"
       ],
-      "signature": "d50f4143b25b4230d2ba48c0c0153a8172cd0942f6efc83662c7fc336bf2737b",
-      "first_seen_on": "2026-12-16",
-      "burst_day": null,
+      "signature": "84a3fb832b0a20f3e9bb46b75f18c7da761c72a7fde339d4ad5c1925ffc143f3",
+      "first_seen_on": "2026-12-21",
+      "burst_day": "2026-12-21",
       "pending": false,
-      "reason": "列表新增且未收录"
+      "reason": "列表标题或日期变化"
     },
     "https://bushiroad-creative.com/topics/107867/": {
       "source_id": "bushiroad-creative",
@@ -2034,10 +2034,10 @@
     }
   },
   "daily_usage": {
-    "day": "2026-12-18",
+    "day": "2026-12-21",
     "projects": {
-      "bang-dream": [
-        "https://bang-dream.com/events/anisama-fukuoka-2027/"
+      "mygo": [
+        "https://bang-dream.com/news/2469/"
       ]
     }
   }
