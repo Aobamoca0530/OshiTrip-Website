@@ -19080,6 +19080,98 @@
           "checked_at": "2026-12-21T14:08:00.000Z"
         }
       ]
+    },
+    {
+      "id": "auto-35605d7e999ea41a",
+      "slug": "official-35605d7e999ea41a",
+      "title_ja": "【12月26日(土)・27日(日)開催】ラブライブ！サンシャイン!! POP UP SHOP in 東京キャラクターストリート 新商品＆特典情報",
+      "title_zh": "Aqours POP UP SHOP in 東京キャラクターストリート（2026年12月26日至27日）新商品与特典信息",
+      "category": "快闪店",
+      "summary": "Aqours POP UP SHOP于2026年12月26日至27日在東京駅一番街 東京キャラクターストリート いちばんプラザ举办，营业时间10:00至20:30（最后一天18:00闭店）。官方提示可能发放整理券并实施入场限制；购买相关商品含税满3,000日元可获随机明信卡1枚（全9种）。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "期间与营业时间",
+          "text_zh": "2026年12月26日至27日，营业时间10:00至20:30，最后一天18:00闭店。",
+          "evidence_ja": "期間：2026年12月26日(土)～12月27日(日)\n場所：東京駅一番街 東京キャラクターストリート いちばんプラザ\n営業時間：10:00～20:30（最終日は18:00閉店）",
+          "id": "auto-35605d7e999ea41a-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6951",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "title": "整理券与入场限制",
+          "text_zh": "官方提示可能发放整理券并实施入场限制，并非确定实施，入场前查官方原文。",
+          "evidence_ja": "整理券配布・入場制限を行う場合がございます",
+          "id": "auto-35605d7e999ea41a-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6951",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-22"
+        },
+        {
+          "title": "购物特典",
+          "text_zh": "购买相关商品含税满3,000日元，赠随机明信卡1枚（全9种）。",
+          "evidence_ja": "税込3,000円以上お買い上げで、ランダムポストカード（全9種）を1枚プレゼント",
+          "id": "auto-35605d7e999ea41a-rule-2",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6951",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-22"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "官方提示可能发放整理券并实施入场限制，并非确定实施；正文未写整理券发放时刻，不能据此认定可入场，入场前查官方原文。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-22T14:10:15.000Z",
+      "updated_at": "2026-12-22T14:10:15.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "aqours"
+      ],
+      "venues": [
+        {
+          "id": "auto-35605d7e999ea41a-venue-5221a03751",
+          "city": "东京",
+          "name": "東京駅一番街 東京キャラクターストリート いちばんプラザ",
+          "address": null,
+          "start_date": "2026-12-26",
+          "end_date": "2026-12-27",
+          "rounds": [
+            {
+              "id": "auto-35605d7e999ea41a-round-0",
+              "label": "官方参加方式",
+              "method": "当日整理券",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6951",
+              "note": "官方提示可能发放整理券并实施入场限制，并非确定实施；正文未写整理券发放时刻，不能据此认定可入场，入场前查官方原文。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-35605d7e999ea41a-source",
+          "url": "https://www.lovelive-anime.jp/uranohoshi/detail.php?p=01_6951",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-22T14:10:15.000Z"
+        }
+      ]
     }
   ]
 }
