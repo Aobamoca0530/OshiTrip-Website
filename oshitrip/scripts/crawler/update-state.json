@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-12-23",
+      "first_seen_on": "2026-12-24",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -2031,13 +2031,24 @@
       "burst_day": "2026-12-16",
       "pending": false,
       "reason": "列表新增且未收录"
+    },
+    "https://bushiroad-creative.com/topics/108633/": {
+      "source_id": "bushiroad-creative",
+      "projects": [
+        "bang-dream"
+      ],
+      "signature": "28bd075b96435123187931e9eae4548669aa4e037b0ae352e0f2b487f531553d",
+      "first_seen_on": "2026-12-24",
+      "burst_day": "2026-12-24",
+      "pending": false,
+      "reason": "列表新增且未收录"
     }
   },
   "daily_usage": {
-    "day": "2026-12-21",
+    "day": "2026-12-24",
     "projects": {
-      "mygo": [
-        "https://bang-dream.com/news/2469/"
+      "bang-dream": [
+        "https://bushiroad-creative.com/topics/108633/"
       ]
     }
   }

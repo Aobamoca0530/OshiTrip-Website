@@ -18909,6 +18909,449 @@
           "checked_at": "2026-12-18T14:09:00.000Z"
         }
       ]
+    },
+    {
+      "id": "auto-23e5c5838cc7d577",
+      "slug": "official-23e5c5838cc7d577",
+      "title_ja": "映画『ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章』公開記念！ 『ラブライブ！虹ヶ咲学園スクールアイドル同好会』オールナイト特別上映会実施決定！",
+      "title_zh": "电影《Love Live! 虹咲学园学园偶像同好会 完结篇 最终章》公开纪念 通宵特别上映会",
+      "category": "其他联动",
+      "summary": "为纪念2027年1月23日起公开的电影完结篇最终章，2027年1月9日深夜在全国8家剧场举办TV动画1期全13话通宵特别上映，预计翌朝结束，开场与开演时间日后公布。票价4,500日元（含税）全席指定，仅在各剧场官网在线销售，2026年12月26日0:00起售，每人最多4张，剧场窗口不售票。",
+      "image": null,
+      "gallery": [],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "实施日期与作品",
+          "text_zh": "2027年1月9日深夜上映TV动画1期全13话，预计翌朝结束；开场、开演时间日后公布。",
+          "evidence_ja": "■上映作品\n『ラブライブ！虹ヶ咲学園スクールアイドル同好会』TVアニメ1期全13話\n■実施日\n2027年1月9日（土）深夜\n※開場・開演時間は後日ご案内いたします。\n※上映終了は翌朝を予定しております。",
+          "id": "auto-23e5c5838cc7d577-rule-0",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "title": "票价与购票",
+          "text_zh": "票价4,500日元（含税）、全席指定；仅在各剧场官网在线销售，2026年12月26日0:00（即12月25日24:00）起售，剧场窗口不售票，每人最多购买4张，购票详情见各剧场官网。",
+          "evidence_ja": "料金：4,500円（税込）／全席指定\n販売方法：各劇場の公式サイトにてオンライン販売のみ\n販売開始：2026年12月26日（土）0:00～（＝12月25日（金）24:00～）\n※劇場窓口での販売はございません。\n※お一人様4枚まで購入可能です。\n※チケット購入方法の詳細は各劇場の公式サイトをご確認ください。",
+          "id": "auto-23e5c5838cc7d577-rule-1",
+          "kind": "参加",
+          "source_url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-24T14:09:00.000Z",
+      "updated_at": "2026-12-24T14:09:00.000Z",
+      "franchise_ids": [
+        "lovelive",
+        "nijigasaki"
+      ],
+      "venues": [
+        {
+          "id": "auto-23e5c5838cc7d577-venue-7420c5f9e5",
+          "city": "札幌",
+          "name": "札幌シネマフロンティア",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-d5a1f57671",
+          "city": "仙台",
+          "name": "MOVIX仙台",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-1",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-f542d9109e",
+          "city": "东京",
+          "name": "ユナイテッド・シネマ豊洲",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-2",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-24f625e05b",
+          "city": "东京",
+          "name": "ユナイテッド・シネマとしまえん",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-3",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-4f87b42ba3",
+          "city": "横浜",
+          "name": "横浜ブルク13",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-4",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-86bb8a672c",
+          "city": "名古屋",
+          "name": "ミッドランドスクエアシネマ",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-5",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-d2ea0b4d01",
+          "city": "大阪",
+          "name": "梅田ブルク7",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-6",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        },
+        {
+          "id": "auto-23e5c5838cc7d577-venue-f2ab1b10f7",
+          "city": "福冈",
+          "name": "T・ジョイ博多",
+          "address": null,
+          "start_date": "2027-01-09",
+          "end_date": "2027-01-09",
+          "rounds": [
+            {
+              "id": "auto-23e5c5838cc7d577-round-7",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+              "note": "正文只写各剧场官网在线销售、2026年12月26日0:00起售，未写抽选或先到先得；购票方式与余票以各剧场官网为准。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-23e5c5838cc7d577-source",
+          "url": "https://www.lovelive-anime.jp/nijigasaki/detail.php?p=01_6981",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-24T14:09:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "auto-886b313b906db582",
+      "slug": "official-886b313b906db582",
+      "title_ja": "TVアニメ「BanG Dream! MyGO!!!!! // Ave Mujica」放送記念 フェア in アニメイト池袋本店",
+      "title_zh": "TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出纪念 Fair in アニメイト池袋本店",
+      "category": "快闪店",
+      "summary": "为纪念TV动画播出，2027年1月8日至1月31日在アニメイト池袋本店1F 北館举办Fair，推出使用动画中Live服装插图的新商品。1月8日、1月9日入场将通过LINE应用发放入场整理券，详情见アニメイト特设页面；其余日期的入场方式正文未写。Fair期间每单笔购买对象商品满2,200日元（含税），随机赠送L判插画卡1张（全10种），送完即止。",
+      "image": {
+        "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/14162209/mygo_avm_animate_bunner_1980_8-2-1024x576.jpg",
+        "alt": "TV动画「BanG Dream! MyGO!!!!! // Ave Mujica」播出纪念 Fair in アニメイト池袋本店",
+        "source_url": "https://bushiroad-creative.com/topics/108633/",
+        "checked_on": "2026-12-24"
+      },
+      "gallery": [
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/14162209/mygo_avm_animate_bunner_1980_8-2-1024x576.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105642/BD_animate_acsta_mygo_all_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105629/BD_animate_acsta_mujica_all_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105711/BD_animate_horoCAN_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105723/BD_animate_can-acsta_mygo_all_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105731/BD_animate_can-acsta_mujica_all_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105738/BD_animate_bro_mygo_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105749/BD_animate_bro_mujica_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105755/BD_animate_Acryl_marker_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105814/MyGO_anime_ticket_ari-1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105822/mujica_anime_ticket_ari.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105828/BD_animate_kinen-key_ari.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15105836/BD_animate_clear-file_ari1.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "url": "https://bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/14162242/mygo_avm_animate_tokuten_card_ari.jpg",
+          "alt": "官方公告配图（图中文字请以原图为准）",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "benefits": [],
+      "translated_rules": [
+        {
+          "title": "举办期间与地点",
+          "text_zh": "2027年1月8日至1月31日，在アニメイト池袋本店1F 北館举办。",
+          "evidence_ja": "イベント概要\n2027年1月8日(金) ～ 1月31日(日)\nアニメイト池袋本店1F 北館",
+          "id": "auto-886b313b906db582-rule-0",
+          "kind": "参加",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "title": "1月8日、9日入场整理券",
+          "text_zh": "2027年1月8日、1月9日为缓解拥挤，入场将通过LINE应用发放入场整理券，详情见アニメイト特设页面。正文未写发放时刻，也未写其余日期的入场方式，不能据此认定其余日期无需预约。",
+          "evidence_ja": "2027年1月8日(金)・1月9日(土)の会場へのご入場につきましては、混雑緩和の為、LINEアプリを使用した入場整理券の配布をおこないます。\n詳細はアニメイト特設ページをご覧ください。",
+          "id": "auto-886b313b906db582-rule-1",
+          "kind": "参加",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "title": "新商品",
+          "text_zh": "推出使用动画中Live服装插图的新商品，包括MyGO!!!!!与Ave Mujica亚克力立牌（各1,760日元含税）、全息徽章（各660日元含税）等，售价以正文商品信息为准。",
+          "evidence_ja": "アニメ作中のライブ衣装イラストを使用した新商品が登場します。",
+          "id": "auto-886b313b906db582-rule-2",
+          "kind": "参加",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        },
+        {
+          "title": "购买特典",
+          "text_zh": "Fair期间，每单笔购买对象商品满2,200日元（含税），随机赠送L判插画卡1张（全10种），送完即止。",
+          "evidence_ja": "フェア期間中、対象商品を1会計2,200円（税込）お買い上げごとに、 L判サイズ イラストカード（全10種） をランダムで1枚プレゼント！\n※無くなり次第終了",
+          "id": "auto-886b313b906db582-rule-3",
+          "kind": "参加",
+          "source_url": "https://bushiroad-creative.com/topics/108633/",
+          "image_url": null,
+          "image_sha256": null,
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "fees": null,
+      "conditions": [
+        "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+        "仅1月8日、1月9日明确通过LINE应用发放整理券，发放时刻与领取方式见アニメイト特设页面；其余日期入场方式正文未公布，不能认定无需预约。"
+      ],
+      "status": "published",
+      "verified_at": "2026-12-24T13:56:58.186Z",
+      "updated_at": "2026-12-24T13:56:58.186Z",
+      "franchise_ids": [
+        "bang-dream",
+        "mygo",
+        "ave-mujica"
+      ],
+      "venues": [
+        {
+          "id": "auto-886b313b906db582-venue-7617a2944e",
+          "city": "东京",
+          "name": "アニメイト池袋本店1F 北館",
+          "address": null,
+          "start_date": "2027-01-08",
+          "end_date": "2027-01-31",
+          "rounds": [
+            {
+              "id": "auto-886b313b906db582-round-0",
+              "label": "官方参加方式",
+              "method": "尚未公布",
+              "kind": "unannounced",
+              "opens_at": null,
+              "closes_at": null,
+              "days_before": null,
+              "open_time": null,
+              "cutoff_days_before": null,
+              "cutoff_time": null,
+              "url": "https://bushiroad-creative.com/topics/108633/",
+              "note": "仅1月8日、1月9日明确通过LINE应用发放整理券，发放时刻与领取方式见アニメイト特设页面；其余日期入场方式正文未公布，不能认定无需预约。"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": "auto-886b313b906db582-source",
+          "url": "https://bushiroad-creative.com/topics/108633/",
+          "label": "官方正文 · 机器辅助整理",
+          "checked_at": "2026-12-24T13:56:58.186Z"
+        }
+      ]
     }
   ]
 }
