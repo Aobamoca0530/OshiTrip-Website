@@ -5798,9 +5798,9 @@
       "raise-a-suilen"
     ],
     "release_on": null,
-    "summary": "第16张单曲初回生产分封入2027巡演最速先行抽选申请券；本演出页未写商品发售日。",
+    "summary": "第16张单曲初回生产分封入2027巡演最速先行抽选申请券，该抽选已结束受理；本演出页未写商品发售日。",
     "status": "published",
-    "updated_at": "2026-12-16T18:15:11.765983Z",
+    "updated_at": "2026-12-25T14:16:45Z",
     "editions": [
       {
         "id": "enclosed-ticket",
@@ -5938,7 +5938,7 @@
       {
         "label": "官方Live页面 · 附券商品与场次已复核",
         "url": "https://bang-dream.com/events/ras-tour2027/",
-        "checked_on": "2026-12-16"
+        "checked_on": "2026-12-25"
       }
     ]
   },

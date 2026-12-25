@@ -35,11 +35,11 @@
       "projects": [
         "raise-a-suilen"
       ],
-      "signature": "9864d2077d3d7e04759d15db2b5e3cdc884872462b5cc04d5e5a4bf8caca0a8e",
-      "first_seen_on": "2026-10-31",
-      "burst_day": null,
+      "signature": "b5a15656cdc202b0c7998d07873d37de641d8ef8f16dc07e1fab58ec758320e5",
+      "first_seen_on": "2026-12-25",
+      "burst_day": "2026-12-25",
       "pending": false,
-      "reason": "列表新增且未收录"
+      "reason": "列表标题或日期变化"
     },
     "https://bang-dream.com/events/miyako_atelier/": {
       "source_id": "bang-dream-live",
@@ -916,7 +916,7 @@
         "gakuen-idolmaster"
       ],
       "signature": "1c956b12c2ad6690e41ff6f99bc1776322367c001df5508d8a3420330af8784d",
-      "first_seen_on": "2026-12-24",
+      "first_seen_on": "2026-12-25",
       "burst_day": null,
       "pending": false,
       "reason": "列表标题或日期变化"
@@ -2045,10 +2045,10 @@
     }
   },
   "daily_usage": {
-    "day": "2026-12-24",
+    "day": "2026-12-25",
     "projects": {
-      "bang-dream": [
-        "https://bushiroad-creative.com/topics/108633/"
+      "raise-a-suilen": [
+        "https://bang-dream.com/events/ras-tour2027/"
       ]
     }
   }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 3,
-  "revision": "6c7c10a802aba67df356a0445203daf1b70f9dff957543df51a8d2ef954eff39",
-  "publishedAt": "2026-12-24T14:14:38.258Z",
+  "revision": "e6bd22906f6ebd31930c7902f9807d90aea2c924435fd0650001d1c761366ec4",
+  "publishedAt": "2026-12-25T14:17:09.937Z",
   "data": {
     "catalog": {
       "franchises": [
@@ -14007,302 +14007,6 @@
           ]
         },
         {
-          "id": "auto-16ad5931165da640",
-          "slug": "official-16ad5931165da640",
-          "title_ja": "RAISE A SUILEN LIVE TOUR 2027",
-          "title_zh": "RAISE A SUILEN 2027 巡回演唱会",
-          "category": "音乐和声优活动",
-          "summary": "RAISE A SUILEN于2027年4月4日在仙台、4月10日在札幌、4月16日在东京、4月18日在大阪、5月23日在名古屋巡演。最速先行抽选于2026年11月5日12:00至12月14日23:59（日本时间）受理，须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券。",
-          "image": {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/01101412/792592a1-3953d6b8-282c8cdc-873ba4a7.png",
-            "alt": "RAISE A SUILEN 2027 巡回演唱会",
-            "source_url": "https://bang-dream.com/events/ras-tour2027/",
-            "checked_on": "2026-12-16"
-          },
-          "gallery": [
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/01101412/792592a1-3953d6b8-282c8cdc-873ba4a7.png",
-              "alt": "RAISE A SUILEN LIVE TOUR 2027",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102510/862b3489-1bcc0ef3-bc06a57c-105d4822-1024x577.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102513/f0ddb5b6-79bad3cf-7e190918-53c1c6b0-1024x577.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102516/9f22d8ea-088f27a0-8f0875e2-0fc93d2f-1024x577.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102519/acb61462-24ae2309-3bebb527-489c6a86-1024x577.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            },
-            {
-              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102521/c07919fb-d2b7019e-6869cd9e-ac7861b0-1024x577.jpg",
-              "alt": "官方公告配图（图中文字请以原图为准）",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "benefits": [],
-          "translated_rules": [
-            {
-              "id": "auto-16ad5931165da640-rule-0",
-              "kind": "参加",
-              "title": "票价、饮料费与特典",
-              "text_zh": "含税票价为1F站席S区（前方区域、附特制周边）22,000日元，1F站席一般区附特制周边14,300日元、不附周边9,900日元，2F指定席附特制周边15,400日元、不附周边11,000日元；宫城公演不设2F指定席票种。另需支付饮料费，附周边票特典内容日后公布。",
-              "evidence_ja": "料金\n1Fスタンディング Sエリア(前方エリア・特製グッズ付き)：22,000円(税込)\n1Fスタンディング 一般エリア(特製グッズ付き)：14,300円(税込)\n1Fスタンディング 一般エリア：9,900円(税込)\n2F指定席(特製グッズ付き)：15,400円(税込) ※宮城公演を除く\n2F指定席：11,000円(税込) ※宮城公演を除く\n※別途ドリンク代が必要です。\nグッズ付きチケット特典\n後日公開いたします。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-1",
-              "kind": "参加",
-              "title": "最速先行抽选资格与期限",
-              "text_zh": "最速先行抽选受理期为2026年11月5日12:00至12月14日23:59（日本时间），须凭RAISE A SUILEN第16张单曲「I AM WHO I AM」初回生产分内附申请券报名。",
-              "evidence_ja": "最速先行抽選\n受付期間：2026年11月5日(木) 12:00 ～ 12月14日(月) 23:59まで\n受付はこちら\n※ RAISE A SUILEN 16th Single「I AM WHO I AM」 初回生産分に封入の申込券でご応募いただけます。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-2",
-              "kind": "参加",
-              "title": "序列号使用规则",
-              "text_zh": "同一序列号可申请2个不同公演；希望申请多场时，须在完成一次申请后用同一序列号再次申请。重复中选不退款；系统上同一序列号对同一公演提交2次也只计1次申请。",
-              "evidence_ja": "※同一シリアルNo.にて、 異なる2公演 のお申込みが可能です。\n※複数公演申込希望のお客様はお申込み完了後、同じシリアルNo.を使用して再度お申込みください。\n※重複当選に伴う返金はございませんので、予めご了承ください。\n※システム上、シリアル1種で同一公演に2回ご応募いただくこともできますが、その場合は1回のご応募としてカウントさせていただきます。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-3",
-              "kind": "参加",
-              "title": "站席注意事项",
-              "text_zh": "禁止用手提行李占位或坐下占位；须在电子票所载区块内观看，不得在其他区块观看。区块内不按整理号指定具体位置，可在区块内自由位置观看。",
-              "evidence_ja": "・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・電子チケットに記載のブロックにてご観覧いただきます。記載以外のブロックでのご観覧はできませんのであらかじめご了承ください。\n・整理番号ごとにご観覧位置の指定はございません。ブロック内の自由な位置でご観覧ください。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-4",
-              "kind": "参加",
-              "title": "禁止转售与身份核验",
-              "text_zh": "任何情况下均严禁转售或转让门票。为防转售，入场前可能对所有观众核验本人身份，须备好1件带照片的官方身份证件或带照片的学生证。",
-              "evidence_ja": "チケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-5",
-              "kind": "参加",
-              "title": "年龄、门票有效性与退款",
-              "text_zh": "学龄前儿童不得入场。门票仅对票面所载公演日期与场馆有效，1张票仅限1人入场；除公演取消或延期外，无论何种理由均不退票。",
-              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-6",
-              "kind": "参加",
-              "title": "附周边票的领取",
-              "text_zh": "附周边票的周边原则上在会场发放，不接受事前或事后邮寄；忘记领取仅受理公演当日申报，事后联系无法处理。",
-              "evidence_ja": "・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-7",
-              "kind": "参加",
-              "title": "摄影",
-              "text_zh": "会场内原则上禁止拍照，终演后可在不打扰他人的范围内拍摄。",
-              "evidence_ja": "・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            },
-            {
-              "id": "auto-16ad5931165da640-rule-8",
-              "kind": "参加",
-              "title": "酒精与礼物",
-              "text_zh": "会场内不出售酒精饮料且禁止带入；请勿送礼物或粉丝信，会场不设礼物箱。",
-              "evidence_ja": "・会場内ではアルコールの販売はございません。また、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。",
-              "source_url": "https://bang-dream.com/events/ras-tour2027/",
-              "image_url": null,
-              "image_sha256": null,
-              "checked_on": "2026-12-16"
-            }
-          ],
-          "fees": null,
-          "conditions": [
-            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
-            "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-          ],
-          "status": "published",
-          "verified_at": "2026-12-16T18:43:58.738Z",
-          "updated_at": "2026-12-16T18:43:58.738Z",
-          "franchise_ids": [
-            "bang-dream",
-            "raise-a-suilen"
-          ],
-          "venues": [
-            {
-              "id": "auto-16ad5931165da640-venue-c6df574721",
-              "city": "仙台",
-              "name": "仙台PIT",
-              "address": null,
-              "start_date": "2027-04-04",
-              "end_date": "2027-04-04",
-              "rounds": [
-                {
-                  "id": "auto-16ad5931165da640-round-0",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2026-11-05T12:00:00+09:00",
-                  "closes_at": "2026-12-14T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/ras-tour2027/",
-                  "note": "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-                }
-              ]
-            },
-            {
-              "id": "auto-16ad5931165da640-venue-5c0b5105e8",
-              "city": "札幌",
-              "name": "Zepp Sapporo",
-              "address": null,
-              "start_date": "2027-04-10",
-              "end_date": "2027-04-10",
-              "rounds": [
-                {
-                  "id": "auto-16ad5931165da640-round-1",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2026-11-05T12:00:00+09:00",
-                  "closes_at": "2026-12-14T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/ras-tour2027/",
-                  "note": "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-                }
-              ]
-            },
-            {
-              "id": "auto-16ad5931165da640-venue-0f4d583ddd",
-              "city": "东京",
-              "name": "Zepp Haneda (TOKYO)",
-              "address": null,
-              "start_date": "2027-04-16",
-              "end_date": "2027-04-16",
-              "rounds": [
-                {
-                  "id": "auto-16ad5931165da640-round-2",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2026-11-05T12:00:00+09:00",
-                  "closes_at": "2026-12-14T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/ras-tour2027/",
-                  "note": "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-                }
-              ]
-            },
-            {
-              "id": "auto-16ad5931165da640-venue-40fe7f220e",
-              "city": "大阪",
-              "name": "Zepp Osaka Bayside",
-              "address": null,
-              "start_date": "2027-04-18",
-              "end_date": "2027-04-18",
-              "rounds": [
-                {
-                  "id": "auto-16ad5931165da640-round-3",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2026-11-05T12:00:00+09:00",
-                  "closes_at": "2026-12-14T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/ras-tour2027/",
-                  "note": "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-                }
-              ]
-            },
-            {
-              "id": "auto-16ad5931165da640-venue-e75e9d8400",
-              "city": "名古屋",
-              "name": "名古屋 COMTEC PORTBASE",
-              "address": null,
-              "start_date": "2027-05-23",
-              "end_date": "2027-05-23",
-              "rounds": [
-                {
-                  "id": "auto-16ad5931165da640-round-4",
-                  "label": "官方抽选报名",
-                  "method": "抽选报名",
-                  "kind": "fixed",
-                  "opens_at": "2026-11-05T12:00:00+09:00",
-                  "closes_at": "2026-12-14T23:59:00+09:00",
-                  "days_before": null,
-                  "open_time": null,
-                  "cutoff_days_before": null,
-                  "cutoff_time": null,
-                  "url": "https://bang-dream.com/events/ras-tour2027/",
-                  "note": "须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券；同一序列号可申请2个不同公演，同一公演重复提交只计1次，重复中选不退款。"
-                }
-              ]
-            }
-          ],
-          "sources": [
-            {
-              "id": "auto-16ad5931165da640-source",
-              "url": "https://bang-dream.com/events/ras-tour2027/",
-              "label": "官方正文 · 机器辅助整理",
-              "checked_at": "2026-12-16T18:43:58.738Z"
-            }
-          ]
-        },
-        {
           "id": "auto-574a22a1d83b735f",
           "slug": "official-574a22a1d83b735f",
           "title_ja": "集え！ゆめみた筋トレ部 ～輝け！上腕二頭筋～",
@@ -19355,6 +19059,313 @@
               "url": "https://bushiroad-creative.com/topics/108633/",
               "label": "官方正文 · 机器辅助整理",
               "checked_at": "2026-12-24T13:56:58.186Z"
+            }
+          ]
+        },
+        {
+          "id": "auto-16ad5931165da640",
+          "slug": "official-16ad5931165da640",
+          "title_ja": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」",
+          "title_zh": "RAISE A SUILEN 2027 巡回演唱会",
+          "category": "音乐和声优活动",
+          "summary": "RAISE A SUILEN于2027年4月4日在仙台、4月10日在札幌、4月16日在东京、4月18日在大阪、5月23日在名古屋巡演。プレイガイド先行于2026年12月25日17:00至2027年1月25日23:59（日本时间）受理，每人每场限申请1次，正文未明示抽选或先着类型；使用第16张单曲附申请券的最速先行抽选已结束。",
+          "image": {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/23095121/8f7e15a8-1282dced-7a82bcf9-ced982ec.png",
+            "alt": "RAISE A SUILEN 2027 巡回演唱会",
+            "source_url": "https://bang-dream.com/events/ras-tour2027/",
+            "checked_on": "2026-12-25"
+          },
+          "gallery": [
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/23095121/8f7e15a8-1282dced-7a82bcf9-ced982ec.png",
+              "alt": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102510/862b3489-1bcc0ef3-bc06a57c-105d4822-1024x577.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102513/f0ddb5b6-79bad3cf-7e190918-53c1c6b0-1024x577.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102516/9f22d8ea-088f27a0-8f0875e2-0fc93d2f-1024x577.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102519/acb61462-24ae2309-3bebb527-489c6a86-1024x577.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            },
+            {
+              "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102521/c07919fb-d2b7019e-6869cd9e-ac7861b0-1024x577.jpg",
+              "alt": "官方公告配图（图中文字请以原图为准）",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "checked_on": "2026-12-25"
+            }
+          ],
+          "benefits": [],
+          "translated_rules": [
+            {
+              "id": "auto-16ad5931165da640-rule-0",
+              "kind": "参加",
+              "title": "票价、饮料费与特典",
+              "text_zh": "含税票价为1F站席S区（前方区域、附特制周边）22,000日元，1F站席一般区附特制周边14,300日元、不附周边9,900日元，2F指定席附特制周边15,400日元、不附周边11,000日元；宫城公演不设2F指定席票种。另需支付饮料费，附周边票特典内容日后公布。",
+              "evidence_ja": "料金\n1Fスタンディング Sエリア(前方エリア・特製グッズ付き)：22,000円(税込)\n1Fスタンディング 一般エリア(特製グッズ付き)：14,300円(税込)\n1Fスタンディング 一般エリア：9,900円(税込)\n2F指定席(特製グッズ付き)：15,400円(税込) ※宮城公演を除く\n2F指定席：11,000円(税込) ※宮城公演を除く\n※別途ドリンク代が必要です。\nグッズ付きチケット特典\n後日公開いたします。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-1",
+              "kind": "参加",
+              "title": "プレイガイド先行受理期与限次",
+              "text_zh": "プレイガイド先行受理期为2026年12月25日17:00至2027年1月25日23:59（日本时间），每人每场公演限申请1次；正文未明示该先行是抽选还是先着。",
+              "evidence_ja": "プレイガイド先行\n受付期間：2026年12月25日(金) 17:00 ～ 2027年1月25日(月) 23:59まで\n※お一人様につき各公演1回ずつお申込みいただけます。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-2",
+              "kind": "参加",
+              "title": "最速先行抽选已结束",
+              "text_zh": "最速先行抽选已结束受理，原受理期为2026年11月5日12:00至12月14日23:59（日本时间），须凭RAISE A SUILEN第16张单曲「I AM WHO I AM」初回生产分内附申请券报名。",
+              "evidence_ja": "最速先行抽選 ※受付終了\n受付期間：2026年11月5日(木) 12:00 ～ 12月14日(月) 23:59まで\n※ RAISE A SUILEN 16th Single「I AM WHO I AM」 初回生産分に封入の申込券でご応募いただけます。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-3",
+              "kind": "参加",
+              "title": "序列号使用规则",
+              "text_zh": "同一序列号可申请2个不同公演；希望申请多场时，须在完成一次申请后用同一序列号再次申请。重复中选不退款；系统上同一序列号对同一公演提交2次也只计1次申请。",
+              "evidence_ja": "※同一シリアルNo.にて、 異なる2公演 のお申込みが可能です。\n※複数公演申込希望のお客様はお申込み完了後、同じシリアルNo.を使用して再度お申込みください。\n※重複当選に伴う返金はございませんので、予めご了承ください。\n※システム上、シリアル1種で同一公演に2回ご応募いただくこともできますが、その場合は1回のご応募としてカウントさせていただきます。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-4",
+              "kind": "参加",
+              "title": "站席注意事项",
+              "text_zh": "禁止用手提行李占位或坐下占位；须在电子票所载区块内观看，不得在其他区块观看。区块内不按整理号指定具体位置，可在区块内自由位置观看。",
+              "evidence_ja": "・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・電子チケットに記載のブロックにてご観覧いただきます。記載以外のブロックでのご観覧はできませんのであらかじめご了承ください。\n・整理番号ごとにご観覧位置の指定はございません。ブロック内の自由な位置でご観覧ください。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-5",
+              "kind": "参加",
+              "title": "禁止转售与身份核验",
+              "text_zh": "任何情况下均严禁转售或转让门票。为防转售，入场前可能对所有观众核验本人身份，须备好1件带照片的官方身份证件或带照片的学生证。",
+              "evidence_ja": "チケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-6",
+              "kind": "参加",
+              "title": "年龄、门票有效性与退款",
+              "text_zh": "学龄前儿童不得入场。门票仅对票面所载公演日期与场馆有效，1张票仅限1人入场；除公演取消或延期外，无论何种理由均不退票。",
+              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-7",
+              "kind": "参加",
+              "title": "附周边票的领取",
+              "text_zh": "附周边票的周边原则上在会场发放，不接受事前或事后邮寄；忘记领取仅受理公演当日申报，事后联系无法处理。",
+              "evidence_ja": "・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-8",
+              "kind": "参加",
+              "title": "摄影",
+              "text_zh": "会场内原则上禁止拍照，终演后可在不打扰他人的范围内拍摄。",
+              "evidence_ja": "・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            },
+            {
+              "id": "auto-16ad5931165da640-rule-9",
+              "kind": "参加",
+              "title": "酒精与礼物",
+              "text_zh": "会场内不出售酒精饮料且禁止带入；请勿送礼物或粉丝信，会场不设礼物箱。",
+              "evidence_ja": "・会場内ではアルコールの販売はございません。また、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。",
+              "source_url": "https://bang-dream.com/events/ras-tour2027/",
+              "image_url": null,
+              "image_sha256": null,
+              "checked_on": "2026-12-25"
+            }
+          ],
+          "fees": null,
+          "conditions": [
+            "中文内容由机器辅助整理，请结合官方原文确认；时间均为日本时间。",
+            "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+          ],
+          "status": "published",
+          "verified_at": "2026-12-25T13:56:23.104Z",
+          "updated_at": "2026-12-25T13:56:23.104Z",
+          "franchise_ids": [
+            "bang-dream",
+            "raise-a-suilen"
+          ],
+          "venues": [
+            {
+              "id": "auto-16ad5931165da640-venue-c6df574721",
+              "city": "仙台",
+              "name": "仙台PIT",
+              "address": null,
+              "start_date": "2027-04-04",
+              "end_date": "2027-04-04",
+              "rounds": [
+                {
+                  "id": "auto-16ad5931165da640-round-0",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "fixed",
+                  "opens_at": "2026-12-25T17:00:00+09:00",
+                  "closes_at": "2027-01-25T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/ras-tour2027/",
+                  "note": "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+                }
+              ]
+            },
+            {
+              "id": "auto-16ad5931165da640-venue-5c0b5105e8",
+              "city": "札幌",
+              "name": "Zepp Sapporo",
+              "address": null,
+              "start_date": "2027-04-10",
+              "end_date": "2027-04-10",
+              "rounds": [
+                {
+                  "id": "auto-16ad5931165da640-round-1",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "fixed",
+                  "opens_at": "2026-12-25T17:00:00+09:00",
+                  "closes_at": "2027-01-25T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/ras-tour2027/",
+                  "note": "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+                }
+              ]
+            },
+            {
+              "id": "auto-16ad5931165da640-venue-0f4d583ddd",
+              "city": "东京",
+              "name": "Zepp Haneda (TOKYO)",
+              "address": null,
+              "start_date": "2027-04-16",
+              "end_date": "2027-04-16",
+              "rounds": [
+                {
+                  "id": "auto-16ad5931165da640-round-2",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "fixed",
+                  "opens_at": "2026-12-25T17:00:00+09:00",
+                  "closes_at": "2027-01-25T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/ras-tour2027/",
+                  "note": "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+                }
+              ]
+            },
+            {
+              "id": "auto-16ad5931165da640-venue-40fe7f220e",
+              "city": "大阪",
+              "name": "Zepp Osaka Bayside",
+              "address": null,
+              "start_date": "2027-04-18",
+              "end_date": "2027-04-18",
+              "rounds": [
+                {
+                  "id": "auto-16ad5931165da640-round-3",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "fixed",
+                  "opens_at": "2026-12-25T17:00:00+09:00",
+                  "closes_at": "2027-01-25T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/ras-tour2027/",
+                  "note": "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+                }
+              ]
+            },
+            {
+              "id": "auto-16ad5931165da640-venue-e75e9d8400",
+              "city": "名古屋",
+              "name": "名古屋 COMTEC PORTBASE",
+              "address": null,
+              "start_date": "2027-05-23",
+              "end_date": "2027-05-23",
+              "rounds": [
+                {
+                  "id": "auto-16ad5931165da640-round-4",
+                  "label": "官方参加方式",
+                  "method": "尚未公布",
+                  "kind": "fixed",
+                  "opens_at": "2026-12-25T17:00:00+09:00",
+                  "closes_at": "2027-01-25T23:59:00+09:00",
+                  "days_before": null,
+                  "open_time": null,
+                  "cutoff_days_before": null,
+                  "cutoff_time": null,
+                  "url": "https://bang-dream.com/events/ras-tour2027/",
+                  "note": "プレイガイド先行受理中（2026年12月25日17:00至2027年1月25日23:59，日本时间），每人每场限申请1次；正文未明示抽选或先着类型，不能据此认定报名方式。最速先行抽选已结束。"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "id": "auto-16ad5931165da640-source",
+              "url": "https://bang-dream.com/events/ras-tour2027/",
+              "label": "官方正文 · 机器辅助整理",
+              "checked_at": "2026-12-25T13:56:23.104Z"
             }
           ]
         }
@@ -25160,9 +25171,9 @@
           "raise-a-suilen"
         ],
         "release_on": null,
-        "summary": "第16张单曲初回生产分封入2027巡演最速先行抽选申请券；本演出页未写商品发售日。",
+        "summary": "第16张单曲初回生产分封入2027巡演最速先行抽选申请券，该抽选已结束受理；本演出页未写商品发售日。",
         "status": "published",
-        "updated_at": "2026-12-16T18:15:11.765983Z",
+        "updated_at": "2026-12-25T14:16:45Z",
         "editions": [
           {
             "id": "enclosed-ticket",
@@ -25300,7 +25311,7 @@
           {
             "label": "官方Live页面 · 附券商品与场次已复核",
             "url": "https://bang-dream.com/events/ras-tour2027/",
-            "checked_on": "2026-12-16"
+            "checked_on": "2026-12-25"
           }
         ]
       },
@@ -25930,6 +25941,113 @@
       }
     ],
     "announcements": [
+      {
+        "id": "16ad5931165da6402598de69",
+        "source_id": "bang-dream-live",
+        "source_url": "https://bang-dream.com/events/ras-tour2027/",
+        "title": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」",
+        "first_seen_at": "2026-10-28T08:49:18.295Z",
+        "last_seen_at": "2026-12-25T13:56:23.104Z",
+        "changed_at": "2026-12-25T13:56:23.104Z",
+        "content_hash": "10ee943a87800b318e54dc4c5b2e8b236184cfe89d6c69540da91e643baeb572",
+        "related_event_ids": [
+          "auto-16ad5931165da640"
+        ],
+        "images": [
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/23095121/8f7e15a8-1282dced-7a82bcf9-ced982ec.png",
+            "alt": "RAISE A SUILEN LIVE TOUR 2027「ENERGY VORTEX」",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102510/862b3489-1bcc0ef3-bc06a57c-105d4822-1024x577.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102513/f0ddb5b6-79bad3cf-7e190918-53c1c6b0-1024x577.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102516/9f22d8ea-088f27a0-8f0875e2-0fc93d2f-1024x577.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102519/acb61462-24ae2309-3bebb527-489c6a86-1024x577.jpg",
+            "alt": "",
+            "kind": "unknown"
+          },
+          {
+            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102521/c07919fb-d2b7019e-6869cd9e-ac7861b0-1024x577.jpg",
+            "alt": "",
+            "kind": "unknown"
+          }
+        ],
+        "image_readings": [],
+        "activity": {
+          "kind": "live",
+          "state": "ready",
+          "title_zh": "RAISE A SUILEN 2027 巡回演唱会",
+          "summary_zh": "RAISE A SUILEN于2027年4月4日在仙台、4月10日在札幌、4月16日在东京、4月18日在大阪、5月23日在名古屋巡演。プレイガイド先行于2026年12月25日17:00至2027年1月25日23:59（日本时间）受理，每人每场限申请1次，正文未明示抽选或先着类型；使用第16张单曲附申请券的最速先行抽选已结束。",
+          "source_hash": "cc85e0bcbf0312287a6401f3cf727fb123c9002d1c39bfc6636c07448df42e87",
+          "model": "source-reviewed",
+          "reason": "正文日期、地点及规则证据通过校验",
+          "rules": [
+            {
+              "title": "票价、饮料费与特典",
+              "text_zh": "含税票价为1F站席S区（前方区域、附特制周边）22,000日元，1F站席一般区附特制周边14,300日元、不附周边9,900日元，2F指定席附特制周边15,400日元、不附周边11,000日元；宫城公演不设2F指定席票种。另需支付饮料费，附周边票特典内容日后公布。",
+              "evidence_ja": "料金\n1Fスタンディング Sエリア(前方エリア・特製グッズ付き)：22,000円(税込)\n1Fスタンディング 一般エリア(特製グッズ付き)：14,300円(税込)\n1Fスタンディング 一般エリア：9,900円(税込)\n2F指定席(特製グッズ付き)：15,400円(税込) ※宮城公演を除く\n2F指定席：11,000円(税込) ※宮城公演を除く\n※別途ドリンク代が必要です。\nグッズ付きチケット特典\n後日公開いたします。"
+            },
+            {
+              "title": "プレイガイド先行受理期与限次",
+              "text_zh": "プレイガイド先行受理期为2026年12月25日17:00至2027年1月25日23:59（日本时间），每人每场公演限申请1次；正文未明示该先行是抽选还是先着。",
+              "evidence_ja": "プレイガイド先行\n受付期間：2026年12月25日(金) 17:00 ～ 2027年1月25日(月) 23:59まで\n※お一人様につき各公演1回ずつお申込みいただけます。"
+            },
+            {
+              "title": "最速先行抽选已结束",
+              "text_zh": "最速先行抽选已结束受理，原受理期为2026年11月5日12:00至12月14日23:59（日本时间），须凭RAISE A SUILEN第16张单曲「I AM WHO I AM」初回生产分内附申请券报名。",
+              "evidence_ja": "最速先行抽選 ※受付終了\n受付期間：2026年11月5日(木) 12:00 ～ 12月14日(月) 23:59まで\n※ RAISE A SUILEN 16th Single「I AM WHO I AM」 初回生産分に封入の申込券でご応募いただけます。"
+            },
+            {
+              "title": "序列号使用规则",
+              "text_zh": "同一序列号可申请2个不同公演；希望申请多场时，须在完成一次申请后用同一序列号再次申请。重复中选不退款；系统上同一序列号对同一公演提交2次也只计1次申请。",
+              "evidence_ja": "※同一シリアルNo.にて、 異なる2公演 のお申込みが可能です。\n※複数公演申込希望のお客様はお申込み完了後、同じシリアルNo.を使用して再度お申込みください。\n※重複当選に伴う返金はございませんので、予めご了承ください。\n※システム上、シリアル1種で同一公演に2回ご応募いただくこともできますが、その場合は1回のご応募としてカウントさせていただきます。"
+            },
+            {
+              "title": "站席注意事项",
+              "text_zh": "禁止用手提行李占位或坐下占位；须在电子票所载区块内观看，不得在其他区块观看。区块内不按整理号指定具体位置，可在区块内自由位置观看。",
+              "evidence_ja": "・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・電子チケットに記載のブロックにてご観覧いただきます。記載以外のブロックでのご観覧はできませんのであらかじめご了承ください。\n・整理番号ごとにご観覧位置の指定はございません。ブロック内の自由な位置でご観覧ください。"
+            },
+            {
+              "title": "禁止转售与身份核验",
+              "text_zh": "任何情况下均严禁转售或转让门票。为防转售，入场前可能对所有观众核验本人身份，须备好1件带照片的官方身份证件或带照片的学生证。",
+              "evidence_ja": "チケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。"
+            },
+            {
+              "title": "年龄、门票有效性与退款",
+              "text_zh": "学龄前儿童不得入场。门票仅对票面所载公演日期与场馆有效，1张票仅限1人入场；除公演取消或延期外，无论何种理由均不退票。",
+              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。"
+            },
+            {
+              "title": "附周边票的领取",
+              "text_zh": "附周边票的周边原则上在会场发放，不接受事前或事后邮寄；忘记领取仅受理公演当日申报，事后联系无法处理。",
+              "evidence_ja": "・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。"
+            },
+            {
+              "title": "摄影",
+              "text_zh": "会场内原则上禁止拍照，终演后可在不打扰他人的范围内拍摄。",
+              "evidence_ja": "・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。"
+            },
+            {
+              "title": "酒精与礼物",
+              "text_zh": "会场内不出售酒精饮料且禁止带入；请勿送礼物或粉丝信，会场不设礼物箱。",
+              "evidence_ja": "・会場内ではアルコールの販売はございません。また、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。"
+            }
+          ]
+        }
+      },
       {
         "id": "23e5c5838cc7d5776d14be59",
         "source_id": "nijigasaki-news",
@@ -28065,108 +28183,6 @@
               "title": "礼物与粉丝来信",
               "text_zh": "不接收礼物和粉丝来信，不设礼物箱。",
               "evidence_ja": "・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。"
-            }
-          ]
-        }
-      },
-      {
-        "id": "16ad5931165da6402598de69",
-        "source_id": "bang-dream-live",
-        "source_url": "https://bang-dream.com/events/ras-tour2027/",
-        "title": "RAISE A SUILEN LIVE TOUR 2027",
-        "first_seen_at": "2026-10-28T08:49:18.295Z",
-        "last_seen_at": "2026-12-16T18:43:58.738Z",
-        "changed_at": "2026-12-16T18:07:30.422Z",
-        "content_hash": "5841d09f27b7ccbd9982bdac95ed7d516dece081279e5aaae78d5d27917d6ed2",
-        "related_event_ids": [
-          "auto-16ad5931165da640"
-        ],
-        "images": [
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/01101412/792592a1-3953d6b8-282c8cdc-873ba4a7.png",
-            "alt": "RAISE A SUILEN LIVE TOUR 2027",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102510/862b3489-1bcc0ef3-bc06a57c-105d4822-1024x577.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102513/f0ddb5b6-79bad3cf-7e190918-53c1c6b0-1024x577.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102516/9f22d8ea-088f27a0-8f0875e2-0fc93d2f-1024x577.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102519/acb61462-24ae2309-3bebb527-489c6a86-1024x577.jpg",
-            "alt": "",
-            "kind": "unknown"
-          },
-          {
-            "url": "https://bang-dream.com/wordpress/wp-content/uploads/2026/10/10102521/c07919fb-d2b7019e-6869cd9e-ac7861b0-1024x577.jpg",
-            "alt": "",
-            "kind": "unknown"
-          }
-        ],
-        "image_readings": [],
-        "activity": {
-          "kind": "live",
-          "state": "ready",
-          "title_zh": "RAISE A SUILEN 2027 巡回演唱会",
-          "summary_zh": "RAISE A SUILEN于2027年4月4日在仙台、4月10日在札幌、4月16日在东京、4月18日在大阪、5月23日在名古屋巡演。最速先行抽选于2026年11月5日12:00至12月14日23:59（日本时间）受理，须使用第16张单曲「I AM WHO I AM」初回生产分内附申请券。",
-          "source_hash": "6620728152ae295eb184719814012dbc2b84c9a1e8fa24c571fe31ea23044ff1",
-          "model": "source-reviewed",
-          "reason": "正文日期、地点及规则证据通过校验",
-          "rules": [
-            {
-              "title": "票价、饮料费与特典",
-              "text_zh": "含税票价为1F站席S区（前方区域、附特制周边）22,000日元，1F站席一般区附特制周边14,300日元、不附周边9,900日元，2F指定席附特制周边15,400日元、不附周边11,000日元；宫城公演不设2F指定席票种。另需支付饮料费，附周边票特典内容日后公布。",
-              "evidence_ja": "料金\n1Fスタンディング Sエリア(前方エリア・特製グッズ付き)：22,000円(税込)\n1Fスタンディング 一般エリア(特製グッズ付き)：14,300円(税込)\n1Fスタンディング 一般エリア：9,900円(税込)\n2F指定席(特製グッズ付き)：15,400円(税込) ※宮城公演を除く\n2F指定席：11,000円(税込) ※宮城公演を除く\n※別途ドリンク代が必要です。\nグッズ付きチケット特典\n後日公開いたします。"
-            },
-            {
-              "title": "最速先行抽选资格与期限",
-              "text_zh": "最速先行抽选受理期为2026年11月5日12:00至12月14日23:59（日本时间），须凭RAISE A SUILEN第16张单曲「I AM WHO I AM」初回生产分内附申请券报名。",
-              "evidence_ja": "最速先行抽選\n受付期間：2026年11月5日(木) 12:00 ～ 12月14日(月) 23:59まで\n受付はこちら\n※ RAISE A SUILEN 16th Single「I AM WHO I AM」 初回生産分に封入の申込券でご応募いただけます。"
-            },
-            {
-              "title": "序列号使用规则",
-              "text_zh": "同一序列号可申请2个不同公演；希望申请多场时，须在完成一次申请后用同一序列号再次申请。重复中选不退款；系统上同一序列号对同一公演提交2次也只计1次申请。",
-              "evidence_ja": "※同一シリアルNo.にて、 異なる2公演 のお申込みが可能です。\n※複数公演申込希望のお客様はお申込み完了後、同じシリアルNo.を使用して再度お申込みください。\n※重複当選に伴う返金はございませんので、予めご了承ください。\n※システム上、シリアル1種で同一公演に2回ご応募いただくこともできますが、その場合は1回のご応募としてカウントさせていただきます。"
-            },
-            {
-              "title": "站席注意事项",
-              "text_zh": "禁止用手提行李占位或坐下占位；须在电子票所载区块内观看，不得在其他区块观看。区块内不按整理号指定具体位置，可在区块内自由位置观看。",
-              "evidence_ja": "・手荷物による場所取り行為や座り込みは禁止とさせていただきます。\n・電子チケットに記載のブロックにてご観覧いただきます。記載以外のブロックでのご観覧はできませんのであらかじめご了承ください。\n・整理番号ごとにご観覧位置の指定はございません。ブロック内の自由な位置でご観覧ください。"
-            },
-            {
-              "title": "禁止转售与身份核验",
-              "text_zh": "任何情况下均严禁转售或转让门票。为防转售，入场前可能对所有观众核验本人身份，须备好1件带照片的官方身份证件或带照片的学生证。",
-              "evidence_ja": "チケットの転売・譲渡は、いかなる場合も固く禁止しております。\n転売対策のため、入場前に全てのお客様についてご本人様確認を実施させていただく場合がございますので、公的な顔写真付身分証明書1点（免許証・パスポート・在留カード・障害者手帳・顔写真付クレジットカード・顔写真付住民基本台帳カード・マイナンバーカードなど）または顔写真付学生証（生徒手帳・学生手帳）1点を必ずご準備ください。"
-            },
-            {
-              "title": "年龄、门票有效性与退款",
-              "text_zh": "学龄前儿童不得入场。门票仅对票面所载公演日期与场馆有效，1张票仅限1人入场；除公演取消或延期外，无论何种理由均不退票。",
-              "evidence_ja": "・未就学児の入場はできません。\n・チケットは券面に記載の公演日、会場でのみ有効となります。\n・1枚のチケットを複数のお客様で使用することはできません（チケット1枚につきお客様1名様のみのご入場となります）。\n・公演中止、延期の場合以外でのチケットの払い戻しはいかなる理由でも行いません。予めご了承ください。"
-            },
-            {
-              "title": "附周边票的领取",
-              "text_zh": "附周边票的周边原则上在会场发放，不接受事前或事后邮寄；忘记领取仅受理公演当日申报，事后联系无法处理。",
-              "evidence_ja": "・グッズ付きチケットをご購入された場合、グッズは原則として会場でのお渡しとなります。いかなる理由でも事前または事後の発送は受け付けておりませんので予めご了承ください。グッズのお受け取り忘れにつきましても、開催当日のご申告のみ対応させていただきます。後日のご連絡にはお応えいたしかねますので、グッズはお忘れなくお受け取りください。"
-            },
-            {
-              "title": "摄影",
-              "text_zh": "会场内原则上禁止拍照，终演后可在不打扰他人的范围内拍摄。",
-              "evidence_ja": "・会場内での写真撮影は原則として禁止しておりますが、終演後に限り、他のお客様のご迷惑にならない範囲で撮影いただくことが可能です。"
-            },
-            {
-              "title": "酒精与礼物",
-              "text_zh": "会场内不出售酒精饮料且禁止带入；请勿送礼物或粉丝信，会场不设礼物箱。",
-              "evidence_ja": "・会場内ではアルコールの販売はございません。また、アルコールの持ち込みは禁止とさせていただきます。\n・プレゼント・ファンレターはお控えください。プレゼントボックスも設置は致しません。"
             }
           ]
         }
